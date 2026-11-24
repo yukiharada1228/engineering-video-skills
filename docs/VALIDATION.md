@@ -12,3 +12,9 @@
 - Pythonの構文検査に成功。
 
 残る内容確認は [REVIEW_STATUS.md](REVIEW_STATUS.md)。未実施の音声付き全編視聴を、この検証結果で置き換えません。
+
+GitHub作成後の追加確認:
+
+- privateの公開範囲をAPIで確認。
+- GitHubから一時ディレクトリへ新規cloneし、動画や研究用仮想環境がない状態でvalidationと10個の導入に成功。
+- [GitHub Actionsの初回実行](https://github.com/yukiharada1228/engineering-video-skills/actions/runs/45359104636) は、アカウントの支払い失敗またはspending limitを理由にジョブ開始前に停止。stepsは未実行であり、コードの検証成功・失敗を示すものではない。課金設定の変更は行っていない。
