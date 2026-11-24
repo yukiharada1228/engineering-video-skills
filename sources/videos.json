@@ -237,7 +237,8 @@
         0,
         1269
       ],
-      "reviewed_on": "2026-11-25"
+      "reviewed_on": "2026-11-25",
+      "caption_transcript_sha256": "65a0f29a2a68daf0a1cc54253ed6b61022aa58055f2051bbdf4fee6aa5ff6f6d"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200417"
@@ -264,7 +265,8 @@
         0,
         1486
       ],
-      "reviewed_on": "2026-11-25"
+      "reviewed_on": "2026-11-25",
+      "caption_transcript_sha256": "ce0870ddb2a5bd144dbd413b021799fc28ddede19f993f056bd42e2350bc11f9"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200424"
@@ -295,7 +297,8 @@
         280,
         950
       ],
-      "reviewed_on": "2026-11-25"
+      "reviewed_on": "2026-11-25",
+      "caption_transcript_sha256": "0fc97a1687fde770f1682d6ee9811bb9288c14e833edac0b62b0ab1195acd922"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200501"
@@ -325,7 +328,8 @@
       "representative_frames_seconds": [
         850
       ],
-      "reviewed_on": "2026-11-25"
+      "reviewed_on": "2026-11-25",
+      "caption_transcript_sha256": "18a863c1e8c7d669fefb72234e25120b9486b98e750e8118a0cb1a1e42982ec4"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200517"
@@ -352,7 +356,8 @@
         1,
         1638
       ],
-      "reviewed_on": "2026-11-25"
+      "reviewed_on": "2026-11-25",
+      "caption_transcript_sha256": "243f2c7b7b75ab0a0f7af47eed483c0467d442120e01d1705dd765bb56530545"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200612"
@@ -379,7 +384,8 @@
         0,
         1499
       ],
-      "reviewed_on": "2026-11-25"
+      "reviewed_on": "2026-11-25",
+      "caption_transcript_sha256": "b60b152b2b8a984ce6d0a918bf8d03d28a77347f9f73c2716f5965aca4e692d5"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200626"
@@ -406,7 +412,8 @@
         0,
         1520
       ],
-      "reviewed_on": "2026-11-25"
+      "reviewed_on": "2026-11-25",
+      "caption_transcript_sha256": "5afbb013a1511a71b7d03558293eec18a918edfe633d3b897f1e2478510506cc"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200710"
@@ -434,7 +441,8 @@
         0,
         1065
       ],
-      "reviewed_on": "2026-11-25"
+      "reviewed_on": "2026-11-25",
+      "caption_transcript_sha256": "9de6a2cfc81ff9412981c92a5aa5be3da92080bc76f92b5f6e5137c0b6d4c2c6"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200828"
@@ -462,7 +470,8 @@
         0,
         1696
       ],
-      "reviewed_on": "2026-11-25"
+      "reviewed_on": "2026-11-25",
+      "caption_transcript_sha256": "c7e57a0072f13211f69113dc6fd46935fc9513b6d01b689d422452e0c3c54c3c"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200911"
@@ -490,7 +499,8 @@
         0,
         1822
       ],
-      "reviewed_on": "2026-11-25"
+      "reviewed_on": "2026-11-25",
+      "caption_transcript_sha256": "41de00010e0e454d583825a8dbc129c20cd5136e758b687156089464c766dc60"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200918"
@@ -518,7 +528,8 @@
         0,
         1013
       ],
-      "reviewed_on": "2026-11-25"
+      "reviewed_on": "2026-11-25",
+      "caption_transcript_sha256": "56e20b190351c706db4c132bac34866b0f57e70dd61ee9306e97efd9cdfc4713"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200925"
@@ -530,17 +541,23 @@
     "duration": 530,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "Deep Learning の世界",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        528
+      ],
+      "reviewed_on": "2026-11-25",
+      "caption_transcript_sha256": "d5636c8b09c651e319a3590c5de4b83e3c6aa58e4682d246d2e5059cff83a3c4"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200422"
@@ -552,17 +569,23 @@
     "duration": 1025,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "Deep Learning の世界",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1021
+      ],
+      "reviewed_on": "2026-11-25",
+      "caption_transcript_sha256": "7b4603bdbe5770cea607f72e8b41dff798172f170a1dbe9d42b833b09a08aa8f"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200429"
@@ -574,17 +597,23 @@
     "duration": 1286,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "Deep Learning の世界",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1282
+      ],
+      "reviewed_on": "2026-11-25",
+      "caption_transcript_sha256": "270cb2eb9ab651d60d10ba3b08e1385efddbfc05ad08e7b929a975e6cee33a9e"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200506"
@@ -596,17 +625,23 @@
     "duration": 1080,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "Deep Learning の世界",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1078
+      ],
+      "reviewed_on": "2026-11-25",
+      "caption_transcript_sha256": "3f5963cc5b385ba1b356c530f6cfb4d96b6090a2b82980ebd94ba99006152356"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200513"
@@ -618,17 +653,23 @@
     "duration": 1460,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "Deep Learning の世界",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1451
+      ],
+      "reviewed_on": "2026-11-25",
+      "caption_transcript_sha256": "b185ad2f3bf1c66e824859622ee046e4cd2318b2efe11f8007c02ead6776751a"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200520"
@@ -640,17 +681,23 @@
     "duration": 600,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "Deep Learning の世界",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        588
+      ],
+      "reviewed_on": "2026-11-25",
+      "caption_transcript_sha256": "aea92959648f8cc36209dcf49cc4f3ad5118b0b1c74d03b06af7abedbd12ac90"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200529"
@@ -662,17 +709,26 @@
     "duration": 564,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "Deep Learning の世界",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        561
+      ],
+      "reviewed_on": "2026-11-25",
+      "representative_frames_seconds": [
+        180
+      ],
+      "caption_transcript_sha256": "286a98b6c3c81527c880dcb109c7ea6cc0584032c9d93bb4a4d205f3b4ad855d"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200605"
@@ -1740,7 +1796,8 @@
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_transcript_sha256": "302c7917397dd175aec4c03d2cb16fef0e990aff2ec2e7c39bbbdba056d2b946"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20181119"
@@ -1936,7 +1993,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -1958,7 +2015,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -1980,7 +2037,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2002,7 +2059,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2024,7 +2081,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2046,7 +2103,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2068,7 +2125,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2090,7 +2147,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2112,7 +2169,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2134,7 +2191,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2157,7 +2214,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2180,7 +2237,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2202,7 +2259,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2224,7 +2281,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2246,7 +2303,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2268,7 +2325,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2290,7 +2347,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2312,7 +2369,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2334,7 +2391,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2356,7 +2413,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2378,7 +2435,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2400,7 +2457,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2422,7 +2479,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2444,7 +2501,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2466,7 +2523,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2488,7 +2545,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },
@@ -2510,7 +2567,7 @@
       "caption_analysis": "pending",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
-      "media_downloaded": false,
+      "media_downloaded": true,
       "metadata_downloaded": true,
       "last_acquisition_returncode": 0
     },

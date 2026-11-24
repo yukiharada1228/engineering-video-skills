@@ -4,7 +4,7 @@
 
 **現在はDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
 
-今回追加した11リストは延べ196本、重複を除いて161本・約67時間です。全件の出典を登録し、字幕・本体の取得と内容の精読を進めています。先頭の「いろんな分析シリーズ」11本の字幕全文を精読し、6個のSkillに整理しました。先行確認したベイズ第1回と合わせて追加Skillは7個です。精読済みの動画だけを根拠にしています。**161本全体のSkill化は未完了です。** [数学シリーズ一覧と確認状況](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)を参照してください。
+今回追加した11リストは延べ196本、重複を除いて161本・約67時間です。全件の出典と日本語字幕を取得しました。先頭の「いろんな分析シリーズ」11本と「Deep Learning の世界」冒頭7本、先行確認したベイズ第1回の合計19本を字幕全文で精読し、9個の追加Skillに整理しました。精読済みの動画だけを根拠にしています。**161本全体のSkill化は未完了です。** 本体の取得も進行中です。[数学シリーズ一覧と確認状況](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)を参照してください。
 
 ## 導入
 
@@ -51,6 +51,8 @@ python3 scripts/install.py --allow-drafts --target ~/.claude/skills --skill lega
 | [sem-model-design](skills/sem-model-design/SKILL.md) | 潜在変数、測定、パス図、識別と適合 | AIcia SEM導入 |
 | [bayesian-latent-model-framing](skills/bayesian-latent-model-framing/SKILL.md) | 潜在特性の生成モデルとベイズ推定の計画 | AIcia 階層ベイズ導入 |
 | [quantification-method-selection](skills/quantification-method-selection/SKILL.md) | 数量化I〜IV類の選択、得点と図の解釈 | AIcia 数量化I〜IV類 |
+| [neural-training-framing](skills/neural-training-framing/SKILL.md) | 入出力、損失、関数族、Dense、学習実験 | AIcia Deep Learning 冒頭4本 |
+| [cnn-design-check](skills/cnn-design-check/SKILL.md) | 畳み込み、pooling、形状、チャネル、比較実験 | AIcia Deep Learning 5〜7本目 |
 
 $factor-analysis-vs-pca は潜在構造の解釈と圧縮を選び分ける場面、$bayes-conditioning は逆確率の計算に使えます。
 

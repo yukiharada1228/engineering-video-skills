@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-11-25T08:09:53+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-11-25T08:14:03+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 73/161。字幕精読: 12/161。
+日本語字幕取得: 161/161。本体取得: 100/161。字幕精読: 19/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -20,6 +20,8 @@
 - [潜在変数のベイズモデル](../skills/bayesian-latent-model-framing/SKILL.md): 導入1本。
 - [数量化I〜IV類の選択](../skills/quantification-method-selection/SKILL.md): 導入4本。
 - [有限仮説のベイズ更新](../skills/bayes-conditioning/SKILL.md): 第1回のみ。
+- [ニューラルネットの学習計画](../skills/neural-training-framing/SKILL.md): 冒頭4本。
+- [CNNの設計確認](../skills/cnn-design-check/SKILL.md): 5〜7本目。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -50,17 +52,17 @@ python3 scripts/playlists.py catalog
 
 ## 2. Deep Learning の世界
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP) / 43本 / 字幕精読 0本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP) / 43本 / 字幕精読 7本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
-| 1 | [【深層学習】ディープラーニングとは関数近似器である【ディープラーニングの世界 vol. 1 】 #050 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=SyWwoMpP_P4) | 取得 | 取得 | 未精読 |
-| 2 | [【深層学習】学習 - なぜ必要なのか？何をするのか？【ディープラーニングの世界 vol. 2 】 #052 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=RLlTmbyJORM) | 取得 | 取得 | 未精読 |
-| 3 | [【深層学習】関数 - なぜ「深さ」が AI を生み出しているのか？【ディープラーニングの世界 vol. 3 】 #054 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=Mw4j4yPsFtg) | 取得 | 取得 | 未精読 |
-| 4 | [【深層学習】全結合層 - それはいちばん大事な部品のお話【ディープラーニングの世界 vol. 4 】 #055 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=FYDJ439Va_Y) | 取得 | 取得 | 未精読 |
-| 5 | [【深層学習】畳み込み層の本当の意味、あなたは説明できますか？【ディープラーニングの世界 vol. 5 】 #057 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=vU-JfZNBdYU) | 取得 | 取得 | 未精読 |
-| 6 | [【深層学習】プーリング層 - シンプルだけど大きな役割を担う層【ディープラーニングの世界 vol. 6 】 #058 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=MLixg9K6oeU) | 取得 | 取得 | 未精読 |
-| 7 | [【深層学習】CNN 実装してみた【ディープラーニングの世界 vol. 7 】 #059 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=GsofrxoAsow) | 取得 | 取得 | 未精読 |
+| 1 | [【深層学習】ディープラーニングとは関数近似器である【ディープラーニングの世界 vol. 1 】 #050 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=SyWwoMpP_P4) | 取得 | 取得 | [字幕精読](../sources/notes/SyWwoMpP_P4.md) |
+| 2 | [【深層学習】学習 - なぜ必要なのか？何をするのか？【ディープラーニングの世界 vol. 2 】 #052 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=RLlTmbyJORM) | 取得 | 取得 | [字幕精読](../sources/notes/RLlTmbyJORM.md) |
+| 3 | [【深層学習】関数 - なぜ「深さ」が AI を生み出しているのか？【ディープラーニングの世界 vol. 3 】 #054 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=Mw4j4yPsFtg) | 取得 | 取得 | [字幕精読](../sources/notes/Mw4j4yPsFtg.md) |
+| 4 | [【深層学習】全結合層 - それはいちばん大事な部品のお話【ディープラーニングの世界 vol. 4 】 #055 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=FYDJ439Va_Y) | 取得 | 取得 | [字幕精読](../sources/notes/FYDJ439Va_Y.md) |
+| 5 | [【深層学習】畳み込み層の本当の意味、あなたは説明できますか？【ディープラーニングの世界 vol. 5 】 #057 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=vU-JfZNBdYU) | 取得 | 取得 | [字幕精読](../sources/notes/vU-JfZNBdYU.md) |
+| 6 | [【深層学習】プーリング層 - シンプルだけど大きな役割を担う層【ディープラーニングの世界 vol. 6 】 #058 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=MLixg9K6oeU) | 取得 | 取得 | [字幕精読](../sources/notes/MLixg9K6oeU.md) |
+| 7 | [【深層学習】CNN 実装してみた【ディープラーニングの世界 vol. 7 】 #059 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=GsofrxoAsow) | 取得 | 取得 | [字幕精読](../sources/notes/GsofrxoAsow.md) |
 | 8 | [【深層学習】RNN の意味を徹底解説！【ディープラーニングの世界 vol. 8 】 #062 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=NJdrYvYgaPM) | 取得 | 取得 | 未精読 |
 | 9 | [【深層学習】RNN の3通りの使い方 - RNN の混乱ポイントを倒す！【ディープラーニングの世界 vol. 9 】 #064 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=IcCIu5Gx6uA) | 取得 | 取得 | 未精読 |
 | 10 | [【深層学習】GRU - RNN に記憶をもたせる試みその1【ディープラーニングの世界 vol. 10 】 #066 #VRアカデミア #DeepLearning #GatedRecurrentUnit](https://www.youtube.com/watch?v=K8ktkhAEuLM) | 取得 | 取得 | 未精読 |
@@ -149,7 +151,7 @@ python3 scripts/playlists.py catalog
 | 9 | [【深層学習】fasttext - 単語の内部構造を利用した版 word2vec 【ディープラーニングの世界 vol. 25】#097 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=3YUq_wTOo68) | 取得 | 取得 | 未精読 |
 | 10 | [【深層学習】GNMT - Google翻訳の中身を解説！(2016)【ディープラーニングの世界 vol. 26】#103 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=AByKltWQMl8) | 取得 | 取得 | 未精読 |
 | 11 | [【深層学習】SCDV - 文章ベクトルをソフトクラスタとスパース化で精度アップ！【ディープラーニングの世界 vol. 27】#104 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=gnnnB3gd_0U) | 取得 | 取得 | 未精読 |
-| 12 | [【自然言語処理】BLEU - 定義は？どういう意味？何で利用されてるの？【機械翻訳の評価指標】#105 #VRアカデミア](https://www.youtube.com/watch?v=aZJAizFSTWg) | 取得 | 未取得 | 未精読 |
+| 12 | [【自然言語処理】BLEU - 定義は？どういう意味？何で利用されてるの？【機械翻訳の評価指標】#105 #VRアカデミア](https://www.youtube.com/watch?v=aZJAizFSTWg) | 取得 | 取得 | 未精読 |
 | 13 | [【深層学習】Transformer - Multi-Head Attentionを理解してやろうじゃないの【ディープラーニングの世界vol.28】#106 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=50XvMaWhiTY) | 取得 | 取得 | 未精読 |
 | 14 | [【深層学習】忙しい人のための Transformer と Multi-Head Attention【ディープラーニングの世界 vol.29 】#107 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=FFoLqib6u-0) | 取得 | 取得 | 未精読 |
 | 15 | [【深層学習】ELMo - 複数粒度の文脈情報を持つ単語ベクトルで広範囲のタスク性能改善【ディープラーニングの世界vol.30】#108 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=hMrOcH5dcGM) | 取得 | 取得 | 未精読 |
@@ -173,15 +175,15 @@ python3 scripts/playlists.py catalog
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
-| 1 | [【ブラックショールズ方程式への道①】ランダムウォークとブラウン運動【確率微分方程式の基礎】 #VRアカデミア #039](https://www.youtube.com/watch?v=NE1W0wJH8q8) | 取得 | 未取得 | 未精読 |
-| 2 | [【ブラックショールズ方程式への道②】確率微分方程式と微分方程式との本質的な差異【確率微分方程式の基礎】 #VRアカデミア #040](https://www.youtube.com/watch?v=3rtFlKhGj3c) | 取得 | 未取得 | 未精読 |
-| 3 | [【ブラックショールズ方程式への道③】伊藤積分【確率微分方程式の基礎】 #VRアカデミア #041](https://www.youtube.com/watch?v=X2f1VsGCdDE) | 取得 | 未取得 | 未精読 |
-| 4 | [【ブラックショールズ方程式への道④】伊藤の公式【確率微分方程式の基礎】 #VRアカデミア #042](https://www.youtube.com/watch?v=mrExmReKrcM) | 取得 | 未取得 | 未精読 |
-| 5 | [【ブラックショールズ方程式への道⑤】ブラック=ショールズ方程式の導出【確率微分方程式の基礎】 #VRアカデミア #043](https://www.youtube.com/watch?v=HHOyFzn6NZ0) | 取得 | 未取得 | 未精読 |
-| 6 | [【ブラックショールズ方程式への道⑤-2】ブラック=ショールズ方程式の解法【確率微分方程式の基礎】 #VRアカデミア #044](https://www.youtube.com/watch?v=CFrochh5UOg) | 取得 | 未取得 | 未精読 |
-| 7 | [【ブラックショールズ方程式への道⑥】伊藤の公式のこころを理解する【確率微分方程式の基礎】#VRアカデミア #045](https://www.youtube.com/watch?v=H1UmUtppWg8) | 取得 | 未取得 | 未精読 |
-| 8 | [【ブラックショールズ方程式への道⑦】Dive into 伊藤積分【確率微分方程式の基礎】#VRアカデミア #047](https://www.youtube.com/watch?v=PrYPWD8nEmI) | 取得 | 未取得 | 未精読 |
-| 9 | [【ブラックショールズ方程式への道⑦-2】さいごの伊藤積分【確率微分方程式の基礎】#VRアカデミア #048](https://www.youtube.com/watch?v=_XwVB11x034) | 取得 | 未取得 | 未精読 |
+| 1 | [【ブラックショールズ方程式への道①】ランダムウォークとブラウン運動【確率微分方程式の基礎】 #VRアカデミア #039](https://www.youtube.com/watch?v=NE1W0wJH8q8) | 取得 | 取得 | 未精読 |
+| 2 | [【ブラックショールズ方程式への道②】確率微分方程式と微分方程式との本質的な差異【確率微分方程式の基礎】 #VRアカデミア #040](https://www.youtube.com/watch?v=3rtFlKhGj3c) | 取得 | 取得 | 未精読 |
+| 3 | [【ブラックショールズ方程式への道③】伊藤積分【確率微分方程式の基礎】 #VRアカデミア #041](https://www.youtube.com/watch?v=X2f1VsGCdDE) | 取得 | 取得 | 未精読 |
+| 4 | [【ブラックショールズ方程式への道④】伊藤の公式【確率微分方程式の基礎】 #VRアカデミア #042](https://www.youtube.com/watch?v=mrExmReKrcM) | 取得 | 取得 | 未精読 |
+| 5 | [【ブラックショールズ方程式への道⑤】ブラック=ショールズ方程式の導出【確率微分方程式の基礎】 #VRアカデミア #043](https://www.youtube.com/watch?v=HHOyFzn6NZ0) | 取得 | 取得 | 未精読 |
+| 6 | [【ブラックショールズ方程式への道⑤-2】ブラック=ショールズ方程式の解法【確率微分方程式の基礎】 #VRアカデミア #044](https://www.youtube.com/watch?v=CFrochh5UOg) | 取得 | 取得 | 未精読 |
+| 7 | [【ブラックショールズ方程式への道⑥】伊藤の公式のこころを理解する【確率微分方程式の基礎】#VRアカデミア #045](https://www.youtube.com/watch?v=H1UmUtppWg8) | 取得 | 取得 | 未精読 |
+| 8 | [【ブラックショールズ方程式への道⑦】Dive into 伊藤積分【確率微分方程式の基礎】#VRアカデミア #047](https://www.youtube.com/watch?v=PrYPWD8nEmI) | 取得 | 取得 | 未精読 |
+| 9 | [【ブラックショールズ方程式への道⑦-2】さいごの伊藤積分【確率微分方程式の基礎】#VRアカデミア #048](https://www.youtube.com/watch?v=_XwVB11x034) | 取得 | 取得 | 未精読 |
 
 ## 7. 時系列分析
 
@@ -189,11 +191,11 @@ python3 scripts/playlists.py catalog
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
-| 1 | [【時系列分析①】漸化式と線型代数その1【特性方程式の謎を解く！】 #VRアカデミア #023](https://www.youtube.com/watch?v=d0EGcXZlpJ4) | 取得 | 未取得 | 未精読 |
-| 2 | [【時系列分析②】漸化式と線型代数その2  ~固有値、固有ベクトル、対角化を攻略！~【めざせ線型代数マスター！】 #VRアカデミア #024](https://www.youtube.com/watch?v=P_204LIcsFk) | 取得 | 未取得 | 未精読 |
-| 3 | [【時系列分析③】ARMA過程と誤差項の意味【ついに時系列の始まり！】 #VRアカデミア #033](https://www.youtube.com/watch?v=Ja7OZzu1s7w) | 取得 | 未取得 | 未精読 |
-| 4 | [【時系列分析④】VAR過程と因果について【Granger 因果検定】 #VRアカデミア #036](https://www.youtube.com/watch?v=fTql4nO8Dnw) | 取得 | 未取得 | 未精読 |
-| 5 | [【時系列分析⑤】インパルス応答関数を用いて時系列データの関係を定量的に求める #VRアカデミア #038](https://www.youtube.com/watch?v=e3bcZQzSuIc) | 取得 | 未取得 | 未精読 |
+| 1 | [【時系列分析①】漸化式と線型代数その1【特性方程式の謎を解く！】 #VRアカデミア #023](https://www.youtube.com/watch?v=d0EGcXZlpJ4) | 取得 | 取得 | 未精読 |
+| 2 | [【時系列分析②】漸化式と線型代数その2  ~固有値、固有ベクトル、対角化を攻略！~【めざせ線型代数マスター！】 #VRアカデミア #024](https://www.youtube.com/watch?v=P_204LIcsFk) | 取得 | 取得 | 未精読 |
+| 3 | [【時系列分析③】ARMA過程と誤差項の意味【ついに時系列の始まり！】 #VRアカデミア #033](https://www.youtube.com/watch?v=Ja7OZzu1s7w) | 取得 | 取得 | 未精読 |
+| 4 | [【時系列分析④】VAR過程と因果について【Granger 因果検定】 #VRアカデミア #036](https://www.youtube.com/watch?v=fTql4nO8Dnw) | 取得 | 取得 | 未精読 |
+| 5 | [【時系列分析⑤】インパルス応答関数を用いて時系列データの関係を定量的に求める #VRアカデミア #038](https://www.youtube.com/watch?v=e3bcZQzSuIc) | 取得 | 取得 | 未精読 |
 
 ## 8. 線型代数つまみぐい
 
@@ -201,21 +203,21 @@ python3 scripts/playlists.py catalog
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
-| 1 | [【時系列分析①】漸化式と線型代数その1【特性方程式の謎を解く！】 #VRアカデミア #023](https://www.youtube.com/watch?v=d0EGcXZlpJ4) | 取得 | 未取得 | 未精読 |
-| 2 | [【時系列分析②】漸化式と線型代数その2  ~固有値、固有ベクトル、対角化を攻略！~【めざせ線型代数マスター！】 #VRアカデミア #024](https://www.youtube.com/watch?v=P_204LIcsFk) | 取得 | 未取得 | 未精読 |
+| 1 | [【時系列分析①】漸化式と線型代数その1【特性方程式の謎を解く！】 #VRアカデミア #023](https://www.youtube.com/watch?v=d0EGcXZlpJ4) | 取得 | 取得 | 未精読 |
+| 2 | [【時系列分析②】漸化式と線型代数その2  ~固有値、固有ベクトル、対角化を攻略！~【めざせ線型代数マスター！】 #VRアカデミア #024](https://www.youtube.com/watch?v=P_204LIcsFk) | 取得 | 取得 | 未精読 |
 | 3 | [【数量化II類の数理①】データの行列表現と共分散計算【数量化理論 - 数理編 vol. 1】 #099 #VRアカデミア](https://www.youtube.com/watch?v=7gy5jplHExI) | 取得 | 取得 | 未精読 |
 | 4 | [【数量化II類の数理②】実践！ Lagrange の未定乗数法と固有値・固有ベクトル【数量化理論 - 数理編 vol. 2】 #100 #VRアカデミア](https://www.youtube.com/watch?v=XjirFbccIkQ) | 取得 | 取得 | 未精読 |
 | 5 | [【数量化II類の数理③】対称行列を直交行列で対角化する←どういう意味？【数量化理論 - 数理編 vol. 3】 #101 #VRアカデミア](https://www.youtube.com/watch?v=aXx9LScCHzY) | 取得 | 取得 | 未精読 |
 | 6 | [【数量化II類の数理④】謎の固有値問題は正規化後の比率最大化なのだ【数量化理論 - 数理編 vol. 4】 #102 #VRアカデミア](https://www.youtube.com/watch?v=GCPEMJe6epY) | 取得 | 取得 | 未精読 |
-| 7 | [【行列の積の意味】行列とベクトルの積は電車の乗り継ぎ【行列②行列とベクトルの積】 #131 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=xM_fYlreWCU) | 取得 | 未取得 | 未精読 |
-| 8 | [【Axは内積なのだ】Deep Learning や数理統計の観点【行列③行列とベクトルの積と内積】 #132 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=eZWh8jMSlZM) | 取得 | 未取得 | 未精読 |
-| 9 | [【逆行列①攻略！】逆行列は縦ベクトルを1に戻すんです【行列④逆行列の基本公式】 #133 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=Sw9ph4465dg) | 取得 | 未取得 | 未精読 |
-| 10 | [【逆行列②】逆行列は成分抽出なのです【行列⑤逆行列の真髄】 #134 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=5dJAh9EzpV0) | 取得 | 未取得 | 未精読 |
-| 11 | [【対角化①】対角化は変換の表現技法なのです【行列⑥対角化】 #135 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=2FHmdkEl-jQ) | 取得 | 未取得 | 未精読 |
-| 12 | [【対角化②】Aはpiをλi倍するのです - 哲学の次は計算を学ぼう【行列⑦対角化】 #136 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=G_5qattH6Bw) | 取得 | 未取得 | 未精読 |
-| 13 | [【線形代数シリーズ開始！】行列の理解はまずここから！【行列①単位ベクトルの行き先】 #130 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=wVipLySksnE) | 取得 | 未取得 | 未精読 |
-| 14 | [【対称行列の対角化⑥】準備はできた！数式の意味を正面から捉える！【行列19対称行列の対角化の数式④】 #160 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=F1UcwlLfcfk) | 取得 | 未取得 | 未精読 |
-| 15 | [【線形代数】対称行列の直交行列での対角化の証明 - 2次関数を直交した奴らに分解するよ。幾何と代数と解析全部登場！【行列22証明】 #169 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=sLAmM48R20k) | 取得 | 未取得 | 未精読 |
+| 7 | [【行列の積の意味】行列とベクトルの積は電車の乗り継ぎ【行列②行列とベクトルの積】 #131 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=xM_fYlreWCU) | 取得 | 取得 | 未精読 |
+| 8 | [【Axは内積なのだ】Deep Learning や数理統計の観点【行列③行列とベクトルの積と内積】 #132 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=eZWh8jMSlZM) | 取得 | 取得 | 未精読 |
+| 9 | [【逆行列①攻略！】逆行列は縦ベクトルを1に戻すんです【行列④逆行列の基本公式】 #133 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=Sw9ph4465dg) | 取得 | 取得 | 未精読 |
+| 10 | [【逆行列②】逆行列は成分抽出なのです【行列⑤逆行列の真髄】 #134 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=5dJAh9EzpV0) | 取得 | 取得 | 未精読 |
+| 11 | [【対角化①】対角化は変換の表現技法なのです【行列⑥対角化】 #135 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=2FHmdkEl-jQ) | 取得 | 取得 | 未精読 |
+| 12 | [【対角化②】Aはpiをλi倍するのです - 哲学の次は計算を学ぼう【行列⑦対角化】 #136 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=G_5qattH6Bw) | 取得 | 取得 | 未精読 |
+| 13 | [【線形代数シリーズ開始！】行列の理解はまずここから！【行列①単位ベクトルの行き先】 #130 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=wVipLySksnE) | 取得 | 取得 | 未精読 |
+| 14 | [【対称行列の対角化⑥】準備はできた！数式の意味を正面から捉える！【行列19対称行列の対角化の数式④】 #160 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=F1UcwlLfcfk) | 取得 | 取得 | 未精読 |
+| 15 | [【線形代数】対称行列の直交行列での対角化の証明 - 2次関数を直交した奴らに分解するよ。幾何と代数と解析全部登場！【行列22証明】 #169 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=sLAmM48R20k) | 取得 | 取得 | 未精読 |
 
 ## 9. 強化学習の探検
 
@@ -223,9 +225,9 @@ python3 scripts/playlists.py catalog
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
-| 1 | [【強化学習】強化学習は行動選択の科学である【広大な分野だけどコアはこれ！】RL vol. 1 #151 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=jwHVLrtkt5w) | 取得 | 未取得 | 未精読 |
-| 2 | [【強化学習】教師あり学習とは何が同じで何が違う？【実は共通点も多い！】RL vol. 2 #152 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=7ACqHSZwI5M) | 取得 | 未取得 | 未精読 |
-| 3 | [【強化学習】全体像を見据えておこう【2つのループが特徴】RL vol. 3 #153 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=_DX4HoyjnNU) | 取得 | 未取得 | 未精読 |
+| 1 | [【強化学習】強化学習は行動選択の科学である【広大な分野だけどコアはこれ！】RL vol. 1 #151 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=jwHVLrtkt5w) | 取得 | 取得 | 未精読 |
+| 2 | [【強化学習】教師あり学習とは何が同じで何が違う？【実は共通点も多い！】RL vol. 2 #152 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=7ACqHSZwI5M) | 取得 | 取得 | 未精読 |
+| 3 | [【強化学習】全体像を見据えておこう【2つのループが特徴】RL vol. 3 #153 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=_DX4HoyjnNU) | 取得 | 取得 | 未精読 |
 | 4 | [【強化学習】マルコフ決定過程 - 強化学習の問題設定を決めてくれるやつ【5つのうち大事なのは2つ！】RL vol. 4 #155 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=R8CyNE8Vgg4) | 取得 | 未取得 | 未精読 |
 | 5 | [【強化学習】方策 - 行動選択の担い手【こいつを学習します】RL vol. 5 #157 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=Rlkc50IVK-w) | 取得 | 未取得 | 未精読 |
 | 6 | [【強化学習】収益 - 「期待」「割引」収益ってなんだ！？【こいつを最大化します】RL vol. 6 #159 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=kpviydgB2KQ) | 取得 | 未取得 | 未精読 |

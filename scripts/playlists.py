@@ -91,6 +91,8 @@ def catalog(playlists,videos):
         '- [潜在変数のベイズモデル](../skills/bayesian-latent-model-framing/SKILL.md): 導入1本。',
         '- [数量化I〜IV類の選択](../skills/quantification-method-selection/SKILL.md): 導入4本。',
         '- [有限仮説のベイズ更新](../skills/bayes-conditioning/SKILL.md): 第1回のみ。',
+        '- [ニューラルネットの学習計画](../skills/neural-training-framing/SKILL.md): 冒頭4本。',
+        '- [CNNの設計確認](../skills/cnn-design-check/SKILL.md): 5〜7本目。',
         '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
         '', '```sh','python3 scripts/install.py --allow-drafts --skill factor-analysis-vs-pca',
         'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']
@@ -129,7 +131,10 @@ def main():
         info=json.loads(result.stdout)
         playlist={'id':ident,'url':url,'requested_topic':args.topic,'requested_speaker':args.speaker,
             'title':info.get('title'),'entries':[{k:e.get(k) for k in ['id','title','duration','availability']} for e in info.get('entries',[]) if e and e.get('id')]}
-        playlists=[p for p in playlists if p['id']!=ident]+[playlist]
+        if any(p['id']==ident for p in playlists):
+            playlists=[playlist if p['id']==ident else p for p in playlists]
+        else:
+            playlists.append(playlist)
         # Preserve previously registered videos and their review history on refresh.
         updated=register(playlists,videos)
         write(ROOT/'sources/playlists.json',playlists);write(manifest,updated)
