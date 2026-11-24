@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-11-25T08:14:03+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-11-25T08:15:55+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 100/161。字幕精読: 19/161。
+日本語字幕取得: 161/161。本体取得: 114/161。字幕精読: 21/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -22,6 +22,7 @@
 - [有限仮説のベイズ更新](../skills/bayes-conditioning/SKILL.md): 第1回のみ。
 - [ニューラルネットの学習計画](../skills/neural-training-framing/SKILL.md): 冒頭4本。
 - [CNNの設計確認](../skills/cnn-design-check/SKILL.md): 5〜7本目。
+- [系列タスクの整理](../skills/sequence-task-framing/SKILL.md): 8〜9本目。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -52,7 +53,7 @@ python3 scripts/playlists.py catalog
 
 ## 2. Deep Learning の世界
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP) / 43本 / 字幕精読 7本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP) / 43本 / 字幕精読 9本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
@@ -63,8 +64,8 @@ python3 scripts/playlists.py catalog
 | 5 | [【深層学習】畳み込み層の本当の意味、あなたは説明できますか？【ディープラーニングの世界 vol. 5 】 #057 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=vU-JfZNBdYU) | 取得 | 取得 | [字幕精読](../sources/notes/vU-JfZNBdYU.md) |
 | 6 | [【深層学習】プーリング層 - シンプルだけど大きな役割を担う層【ディープラーニングの世界 vol. 6 】 #058 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=MLixg9K6oeU) | 取得 | 取得 | [字幕精読](../sources/notes/MLixg9K6oeU.md) |
 | 7 | [【深層学習】CNN 実装してみた【ディープラーニングの世界 vol. 7 】 #059 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=GsofrxoAsow) | 取得 | 取得 | [字幕精読](../sources/notes/GsofrxoAsow.md) |
-| 8 | [【深層学習】RNN の意味を徹底解説！【ディープラーニングの世界 vol. 8 】 #062 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=NJdrYvYgaPM) | 取得 | 取得 | 未精読 |
-| 9 | [【深層学習】RNN の3通りの使い方 - RNN の混乱ポイントを倒す！【ディープラーニングの世界 vol. 9 】 #064 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=IcCIu5Gx6uA) | 取得 | 取得 | 未精読 |
+| 8 | [【深層学習】RNN の意味を徹底解説！【ディープラーニングの世界 vol. 8 】 #062 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=NJdrYvYgaPM) | 取得 | 取得 | [字幕精読](../sources/notes/NJdrYvYgaPM.md) |
+| 9 | [【深層学習】RNN の3通りの使い方 - RNN の混乱ポイントを倒す！【ディープラーニングの世界 vol. 9 】 #064 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=IcCIu5Gx6uA) | 取得 | 取得 | [字幕精読](../sources/notes/IcCIu5Gx6uA.md) |
 | 10 | [【深層学習】GRU - RNN に記憶をもたせる試みその1【ディープラーニングの世界 vol. 10 】 #066 #VRアカデミア #DeepLearning #GatedRecurrentUnit](https://www.youtube.com/watch?v=K8ktkhAEuLM) | 取得 | 取得 | 未精読 |
 | 11 | [【深層学習】LSTM - RNN に記憶をもたせる試みその2【ディープラーニングの世界 vol. 11 】 #067 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=oxygME2UBFc) | 取得 | 取得 | 未精読 |
 | 12 | [【深層学習】bi-LSTM - 前後の文脈を利用する Recurrent layer【ディープラーニングの世界 vol. 12 】 #070 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=O1PCh_aaprE) | 取得 | 取得 | 未精読 |
@@ -228,21 +229,21 @@ python3 scripts/playlists.py catalog
 | 1 | [【強化学習】強化学習は行動選択の科学である【広大な分野だけどコアはこれ！】RL vol. 1 #151 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=jwHVLrtkt5w) | 取得 | 取得 | 未精読 |
 | 2 | [【強化学習】教師あり学習とは何が同じで何が違う？【実は共通点も多い！】RL vol. 2 #152 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=7ACqHSZwI5M) | 取得 | 取得 | 未精読 |
 | 3 | [【強化学習】全体像を見据えておこう【2つのループが特徴】RL vol. 3 #153 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=_DX4HoyjnNU) | 取得 | 取得 | 未精読 |
-| 4 | [【強化学習】マルコフ決定過程 - 強化学習の問題設定を決めてくれるやつ【5つのうち大事なのは2つ！】RL vol. 4 #155 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=R8CyNE8Vgg4) | 取得 | 未取得 | 未精読 |
-| 5 | [【強化学習】方策 - 行動選択の担い手【こいつを学習します】RL vol. 5 #157 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=Rlkc50IVK-w) | 取得 | 未取得 | 未精読 |
-| 6 | [【強化学習】収益 - 「期待」「割引」収益ってなんだ！？【こいつを最大化します】RL vol. 6 #159 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=kpviydgB2KQ) | 取得 | 未取得 | 未精読 |
-| 7 | [【強化学習】価値関数 - 最適化の主役はこいつ！【価値関数を通して収益最大化】RL vol. 7 #161 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=SI6CfIzEMF8) | 取得 | 未取得 | 未精読 |
-| 8 | [【強化学習】GPIと構造図 - 4つの対象の関係を図示して混乱と決別する！【強化学習は、探索と学習のループ】RL vol. 8 #164 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=vvtURKlaVos) | 取得 | 未取得 | 未精読 |
-| 9 | [【強化学習】ベルマン期待方程式 - 2手先を読んで価値を算出【強化学習の基礎方程式】RL vol. 9 #166 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=7nRgyYjMpas) | 取得 | 未取得 | 未精読 |
-| 10 | [【強化学習】ベルマン最適方程式 - 最適方策は収益が最大なのだ【強化学習の基礎方程式②】RL vol. 10 #168 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=BWcXCecwLcI) | 取得 | 未取得 | 未精読 |
-| 11 | [【強化学習】方策反復法 - 方策評価と方策更新の繰り返しで最適方策を見つけよう！【GPIの元ネタ】RL vol. 11 #170 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=iMqByZlwHvA) | 取得 | 未取得 | 未精読 |
-| 12 | [【強化学習】価値反復法 - いきなり最適方策を推定！【GPIの元ネタ】RL vol. 12 #172 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=BYh4uwRgNnk) | 取得 | 未取得 | 未精読 |
-| 13 | [【強化学習】TD法 - 期待と不安が交じるベルマン作用素のデータ近似【強化学習の基礎アルゴリズム】RL vol. 13 #174 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=Mv62VMRczUo) | 取得 | 未取得 | 未精読 |
-| 14 | [【強化学習】Q学習 - データを用いて最適方策を学習【強化学習の基礎アルゴリズム】RL vol. 14 #176 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=JPt5JYmcngc) | 取得 | 未取得 | 未精読 |
-| 15 | [【強化学習】SARSA - こいつもデータを用いて最適方策を学習！【強化学習の基礎アルゴリズム】RL vol. 15 #178 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=K69r80Ih544) | 取得 | 未取得 | 未精読 |
-| 16 | [【強化学習】On-policy と Off-policy - 実は定義が曖昧な概念【強化学習の基礎概念】RL vol. 16 #180 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=iRhxxRB_TKI) | 取得 | 未取得 | 未精読 |
+| 4 | [【強化学習】マルコフ決定過程 - 強化学習の問題設定を決めてくれるやつ【5つのうち大事なのは2つ！】RL vol. 4 #155 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=R8CyNE8Vgg4) | 取得 | 取得 | 未精読 |
+| 5 | [【強化学習】方策 - 行動選択の担い手【こいつを学習します】RL vol. 5 #157 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=Rlkc50IVK-w) | 取得 | 取得 | 未精読 |
+| 6 | [【強化学習】収益 - 「期待」「割引」収益ってなんだ！？【こいつを最大化します】RL vol. 6 #159 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=kpviydgB2KQ) | 取得 | 取得 | 未精読 |
+| 7 | [【強化学習】価値関数 - 最適化の主役はこいつ！【価値関数を通して収益最大化】RL vol. 7 #161 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=SI6CfIzEMF8) | 取得 | 取得 | 未精読 |
+| 8 | [【強化学習】GPIと構造図 - 4つの対象の関係を図示して混乱と決別する！【強化学習は、探索と学習のループ】RL vol. 8 #164 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=vvtURKlaVos) | 取得 | 取得 | 未精読 |
+| 9 | [【強化学習】ベルマン期待方程式 - 2手先を読んで価値を算出【強化学習の基礎方程式】RL vol. 9 #166 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=7nRgyYjMpas) | 取得 | 取得 | 未精読 |
+| 10 | [【強化学習】ベルマン最適方程式 - 最適方策は収益が最大なのだ【強化学習の基礎方程式②】RL vol. 10 #168 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=BWcXCecwLcI) | 取得 | 取得 | 未精読 |
+| 11 | [【強化学習】方策反復法 - 方策評価と方策更新の繰り返しで最適方策を見つけよう！【GPIの元ネタ】RL vol. 11 #170 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=iMqByZlwHvA) | 取得 | 取得 | 未精読 |
+| 12 | [【強化学習】価値反復法 - いきなり最適方策を推定！【GPIの元ネタ】RL vol. 12 #172 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=BYh4uwRgNnk) | 取得 | 取得 | 未精読 |
+| 13 | [【強化学習】TD法 - 期待と不安が交じるベルマン作用素のデータ近似【強化学習の基礎アルゴリズム】RL vol. 13 #174 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=Mv62VMRczUo) | 取得 | 取得 | 未精読 |
+| 14 | [【強化学習】Q学習 - データを用いて最適方策を学習【強化学習の基礎アルゴリズム】RL vol. 14 #176 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=JPt5JYmcngc) | 取得 | 取得 | 未精読 |
+| 15 | [【強化学習】SARSA - こいつもデータを用いて最適方策を学習！【強化学習の基礎アルゴリズム】RL vol. 15 #178 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=K69r80Ih544) | 取得 | 取得 | 未精読 |
+| 16 | [【強化学習】On-policy と Off-policy - 実は定義が曖昧な概念【強化学習の基礎概念】RL vol. 16 #180 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=iRhxxRB_TKI) | 取得 | 取得 | 未精読 |
 | 17 | [【強化学習】n-step TD 法 - 一番使われる基礎的手法だよ【強化学習の基礎アルゴリズム】RL vol. 17 #182 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=oHm0eNd1yvE) | 取得 | 未取得 | 未精読 |
-| 18 | [【強化学習】TD(λ) - 短期と長期の目線の合せ技。【強化学習の基礎アルゴリズム】RL vol. 18 #185 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=TfoOugDRajM) | 取得 | 未取得 | 未精読 |
+| 18 | [【強化学習】TD(λ) - 短期と長期の目線の合せ技。【強化学習の基礎アルゴリズム】RL vol. 18 #185 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=TfoOugDRajM) | 取得 | 取得 | 未精読 |
 | 19 | [【強化学習】後方観測TD(λ) と eligibility trace【強化学習の基礎アルゴリズム】RL vol. 19 #187 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=uvxmmIWnJS4) | 取得 | 未取得 | 未精読 |
 | 20 | [【強化学習】eligibility trace - 前方から後方観測へ！【強化学習の基礎アルゴリズム】RL vol. 20-1 #188 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=E1r0vkv4lkk) | 取得 | 未取得 | 未精読 |
 | 21 | [【強化学習】eligibility trace 後半 - 数式徹底解説！【強化学習の基礎アルゴリズム】RL vol. 20-2 #188 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=LdL3UrYSDLw) | 取得 | 未取得 | 未精読 |
