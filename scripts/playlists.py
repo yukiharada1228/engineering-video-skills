@@ -1,0 +1,157 @@
+#!/usr/bin/env python3
+"""Inventory playlists and fetch research inputs with per-video status; no review inference."""
+import argparse, concurrent.futures, datetime, json, pathlib, re, subprocess
+ROOT=pathlib.Path(__file__).resolve().parents[1]
+
+def read(path):return json.loads(path.read_text())
+def write(path,value):
+    temp=path.with_suffix(path.suffix+'.tmp')
+    temp.write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n')
+    temp.replace(path)
+
+def register(playlists, videos):
+    by={v['id']:v for v in videos}
+    for playlist in playlists:
+        for entry in playlist.get('entries',[]):
+            ident=entry['id']
+            if not re.fullmatch(r'[\w-]{11}',ident):raise ValueError(f'Invalid video ID: {ident}')
+            if ident not in by:
+                by[ident]={'id':ident,'url':f'https://www.youtube.com/watch?v={ident}',
+                    'title':entry['title'],'duration':entry.get('duration'),
+                    'requested_speaker':playlist.get('requested_speaker','AIcia Solid Project'),'requested_topic':playlist['requested_topic'],
+                    'status':'pending','playlist_ids':[],
+                    'review':{'caption_analysis':'pending','full_audiovisual_review':False}}
+                videos.append(by[ident])
+            if playlist['id'] not in by[ident].setdefault('playlist_ids',[]):
+                by[ident]['playlist_ids'].append(playlist['id'])
+    return videos
+
+def fetch(ident, executable, media):
+    directory=ROOT/'local/raw'/ident;directory.mkdir(parents=True,exist_ok=True)
+    captions=list(directory.glob('*.ja-orig.json3')) or list(directory.glob('*.ja.json3'))
+    complete=(directory/f'{ident}.info.json').is_file() and bool(captions)
+    if not complete or (media and not (directory/f'{ident}.mp4').exists()):
+        cmd=[executable,'--continue','--no-progress','--write-info-json','--write-auto-subs','--write-subs',
+            '--sub-langs','ja-orig,ja','--sub-format','json3','--retries','2','--extractor-retries','1',
+            '--sleep-requests','1','--extractor-args','youtube:lang=ja',
+            '-o',str(directory/'%(id)s.%(ext)s')]
+        if media:cmd+=['-f','bv*[height<=480]+ba/b[height<=480]','--merge-output-format','mp4']
+        else:cmd+=['--skip-download']
+        try:
+            with (directory/'download.log').open('a') as log:
+                result=subprocess.run(cmd+['--',f'https://www.youtube.com/watch?v={ident}'],stdout=log,stderr=log,timeout=3600 if media else 180)
+            code=result.returncode
+        except subprocess.TimeoutExpired:code=124
+    else:code=0
+    captions=list(directory.glob('*.ja-orig.json3')) or list(directory.glob('*.ja.json3'))
+    status={'id':ident,'metadata':(directory/f'{ident}.info.json').is_file(),
+        'captions_downloaded':bool(captions),'media_downloaded':(directory/f'{ident}.mp4').is_file(),'returncode':code}
+    if captions:
+        lines=[]
+        for event in read(captions[0]).get('events',[]):
+            value=''.join(s.get('utf8','') for s in event.get('segs',[])).strip().replace('\n',' ')
+            if value:lines.append(f"[{event['tStartMs']//1000:05d}] {value}")
+        (directory/'transcript.txt').write_text('\n'.join(lines)+'\n');status['caption_lines']=len(lines)
+    write(directory/'intake.json',status)
+    return status
+
+def merge(videos):
+    for video in videos:
+        if not video.get('playlist_ids'):continue
+        directory=ROOT/'local/raw'/video['id'];metadata=directory/f'{video["id"]}.info.json'
+        if metadata.exists():
+            info=read(metadata)
+            for key in ['title','duration','channel','upload_date']:video[key]=info.get(key)
+        intake=directory/'intake.json'
+        if intake.exists():
+            data=read(intake);review=video.setdefault('review',{})
+            review.update({'automatic_japanese_captions_downloaded':data['captions_downloaded'],
+                'media_downloaded':data.get('media_downloaded',(directory/f'{video["id"]}.mp4').is_file()),
+                'metadata_downloaded':data['metadata'],'last_acquisition_returncode':data['returncode']})
+            # Downloading does not promote caption_analysis or human review status.
+    return videos
+
+def catalog(playlists,videos):
+    by={v['id']:v for v in videos}
+    selected=[v for v in videos if v.get('playlist_ids')]
+    def count(key):return sum(bool(v.get('review',{}).get(key)) for v in selected)
+    reviewed=sum(v.get('review',{}).get('caption_analysis')=='reviewed' for v in selected)
+    lines=['# AIcia Solid Project 追加記録','',
+        f"{datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).isoformat(timespec='seconds')}時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。",
+        '',f"{len(playlists)}再生リスト、延べ{sum(len(p['entries']) for p in playlists)}本、重複除外{len(selected)}本。実メタデータの総尺は約{sum(v.get('duration') or 0 for v in selected)/3600:.2f}時間。",
+        f"日本語字幕取得: {count('automatic_japanese_captions_downloaded')}/{len(selected)}。本体取得: {count('media_downloaded')}/{len(selected)}。字幕精読: {reviewed}/{len(selected)}。",
+        '', '取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。',
+        '', '## 処理する順序','',
+        'ユーザー指定により下記の提示順で内容を確認する。取得処理は先行してよい。同じ動画は一度確認し、複数のシリーズから参照する。ベイズ第1回は順序指定前に先行確認した。',
+        '', '## 導入可能な追加Skill','',
+        '- [因子分析とPCA](../skills/factor-analysis-vs-pca/SKILL.md): 因子分析・PCA・比較の3本。',
+        '- [偏相関と無向グラフ](../skills/gaussian-graphical-modeling/SKILL.md): 導入1本。',
+        '- [ベイジアンネットワークの仮定](../skills/bayesian-network-assumptions/SKILL.md): 導入1本。',
+        '- [SEMのモデル設計](../skills/sem-model-design/SKILL.md): 導入1本。',
+        '- [潜在変数のベイズモデル](../skills/bayesian-latent-model-framing/SKILL.md): 導入1本。',
+        '- [数量化I〜IV類の選択](../skills/quantification-method-selection/SKILL.md): 導入4本。',
+        '- [有限仮説のベイズ更新](../skills/bayes-conditioning/SKILL.md): 第1回のみ。',
+        '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
+        '', '```sh','python3 scripts/install.py --allow-drafts --skill factor-analysis-vs-pca',
+        'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']
+    for number,playlist in enumerate(playlists,1):
+        entries=playlist['entries']
+        done=sum(by[e['id']].get('review',{}).get('caption_analysis')=='reviewed' for e in entries)
+        lines += [f"## {number}. {playlist['requested_topic']}",'',
+            f"[再生リスト]({playlist['url']}) / {len(entries)}本 / 字幕精読 {done}本",'',
+            '| 順 | 動画 | 字幕 | 本体 | 内容確認 |','|---:|---|---|---|---|']
+        for index,entry in enumerate(entries,1):
+            video=by[entry['id']];review=video.get('review',{})
+            title=(video.get('title') or entry['title']).replace('|','／').replace('\n',' ')
+            status='[字幕精読](../sources/notes/'+video['id']+'.md)' if review.get('caption_analysis')=='reviewed' else '未精読'
+            lines.append(f"| {index} | [{title}]({video['url']}) | {'取得' if review.get('automatic_japanese_captions_downloaded') else '未取得'} | {'取得' if review.get('media_downloaded') else '未取得'} | {status} |")
+        lines.append('')
+    (ROOT/'docs/AICIA_PLAYLISTS.md').write_text('\n'.join(lines)+'\n')
+
+def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument('action',choices=['add','register','fetch','merge','report','catalog'])
+    parser.add_argument('--yt-dlp',default='yt-dlp')
+    parser.add_argument('--media',action='store_true')
+    parser.add_argument('--url')
+    parser.add_argument('--topic')
+    parser.add_argument('--speaker',default='AIcia Solid Project')
+    parser.add_argument('--workers',type=int,choices=[1,2],default=1)
+    parser.add_argument('--id',action='append')
+    args=parser.parse_args()
+    manifest=ROOT/'sources/videos.json';videos=read(manifest);playlists=read(ROOT/'sources/playlists.json')
+    if args.action=='add':
+        if not args.url or not args.topic:parser.error('add requires --url and --topic')
+        match=re.search(r'[?&]list=([A-Za-z0-9_-]+)',args.url)
+        if not match:parser.error('Missing playlist ID')
+        ident=match[1];url=f'https://www.youtube.com/playlist?list={ident}'
+        result=subprocess.run([args.yt_dlp,'--flat-playlist','--dump-single-json','--',url],capture_output=True,text=True,check=True,timeout=180)
+        info=json.loads(result.stdout)
+        playlist={'id':ident,'url':url,'requested_topic':args.topic,'requested_speaker':args.speaker,
+            'title':info.get('title'),'entries':[{k:e.get(k) for k in ['id','title','duration','availability']} for e in info.get('entries',[]) if e and e.get('id')]}
+        playlists=[p for p in playlists if p['id']!=ident]+[playlist]
+        # Preserve previously registered videos and their review history on refresh.
+        updated=register(playlists,videos)
+        write(ROOT/'sources/playlists.json',playlists);write(manifest,updated)
+        print(f'Registered {ident}: {len(playlist["entries"])} entries')
+    elif args.action=='register':write(manifest,register(playlists,videos))
+    elif args.action=='fetch':
+        ids=list(dict.fromkeys(e['id'] for p in playlists for e in p.get('entries',[])))
+        if args.id:
+            unknown=set(args.id)-set(ids)
+            if unknown:parser.error(f'Unknown IDs: {sorted(unknown)}')
+            ids=[i for i in ids if i in args.id]
+        with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
+            for result in pool.map(lambda i:fetch(i,args.yt_dlp,args.media),ids):print(json.dumps(result),flush=True)
+        write(manifest,merge(read(manifest)))
+    elif args.action=='merge':write(manifest,merge(read(manifest)))
+    elif args.action=='catalog':catalog(playlists,videos)
+    else:
+        selected=[v for v in videos if v.get('playlist_ids')]
+        print(json.dumps({'playlists':len(playlists),'playlist_entries':sum(len(p.get('entries',[])) for p in playlists),
+            'unique_videos':len(selected),'duration_seconds':sum(v.get('duration') or 0 for v in selected),
+            'captions_downloaded':sum(bool(v.get('review',{}).get('automatic_japanese_captions_downloaded')) for v in selected),
+            'media_downloaded':sum(bool(v.get('review',{}).get('media_downloaded')) for v in selected),
+            'caption_analysis_complete':sum(v.get('review',{}).get('caption_analysis')=='reviewed' for v in selected)},ensure_ascii=False,indent=2))
+
+if __name__=='__main__':main()

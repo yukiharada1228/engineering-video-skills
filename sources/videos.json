@@ -214,5 +214,3649 @@
       "visual_review": "16 representative frames; not all extracted frames",
       "full_audiovisual_review": false
     }
+  },
+  {
+    "id": "ZJfytzsqI1o",
+    "url": "https://www.youtube.com/watch?v=ZJfytzsqI1o",
+    "title": "【相関から構造を推定】因子分析の気持ちを理解する【いろんな分析 vol. 1 】#049 #VRアカデミア",
+    "duration": 1283,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "いろんな分析シリーズ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLhDAH9aTfnxJGiLwq2CRS87J51ZPU5IEM"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1269
+      ],
+      "reviewed_on": "2026-11-25"
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200417"
+  },
+  {
+    "id": "mMmTHoZKWTI",
+    "url": "https://www.youtube.com/watch?v=mMmTHoZKWTI",
+    "title": "【相関で情報を圧縮】主成分分析の気持ちを理解する【いろんな分析 vol. 2 】 #051 #VRアカデミア",
+    "duration": 1488,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "いろんな分析シリーズ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLhDAH9aTfnxJGiLwq2CRS87J51ZPU5IEM"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1486
+      ],
+      "reviewed_on": "2026-11-25"
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200424"
+  },
+  {
+    "id": "M6wCZCv28EQ",
+    "url": "https://www.youtube.com/watch?v=M6wCZCv28EQ",
+    "title": "【もう二度と迷わない】因子分析と主成分分析は何が違うの？【いろんな分析 vol. 3 】 #053 #VRアカデミア",
+    "duration": 1082,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "いろんな分析シリーズ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLhDAH9aTfnxJGiLwq2CRS87J51ZPU5IEM"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1078
+      ],
+      "representative_frames_seconds": [
+        280,
+        950
+      ],
+      "reviewed_on": "2026-11-25"
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200501"
+  },
+  {
+    "id": "hh_KPDZ1D2Y",
+    "url": "https://www.youtube.com/watch?v=hh_KPDZ1D2Y",
+    "title": "【偽物の相関を見極めろ！】グラフィカルモデリングで変数の相関関係を把握する【いろんな分析 vol. 4 】 #056 #VRアカデミア",
+    "duration": 1904,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "いろんな分析シリーズ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLhDAH9aTfnxJGiLwq2CRS87J51ZPU5IEM"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1897
+      ],
+      "representative_frames_seconds": [
+        850
+      ],
+      "reviewed_on": "2026-11-25"
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200517"
+  },
+  {
+    "id": "knCbMFQJXxY",
+    "url": "https://www.youtube.com/watch?v=knCbMFQJXxY",
+    "title": "【因果を利用した分析】ベイジアンネットワークで見る変数の因果関係【いろんな分析 vol. 5 】 #060 #VRアカデミア",
+    "duration": 1651,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "いろんな分析シリーズ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLhDAH9aTfnxJGiLwq2CRS87J51ZPU5IEM"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        1,
+        1638
+      ],
+      "reviewed_on": "2026-11-25"
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200612"
+  },
+  {
+    "id": "GCuT6NY4ins",
+    "url": "https://www.youtube.com/watch?v=GCuT6NY4ins",
+    "title": "【潜在変数の関係を探る】構造方程式モデリング - 実応用の豊富な基礎分析なのです【いろんな分析 vol. 6 】 #063 #VRアカデミア",
+    "duration": 1503,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "いろんな分析シリーズ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLhDAH9aTfnxJGiLwq2CRS87J51ZPU5IEM"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1499
+      ],
+      "reviewed_on": "2026-11-25"
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200626"
+  },
+  {
+    "id": "DOnSapmaev4",
+    "url": "https://www.youtube.com/watch?v=DOnSapmaev4",
+    "title": "【構造を仮定→本質を推定】階層ベイズモデリング - 具体例とともに紹介。面白い動画はどれ！？【いろんな分析 vol. 7 】 #065 #VRアカデミア",
+    "duration": 1528,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "いろんな分析シリーズ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLhDAH9aTfnxJGiLwq2CRS87J51ZPU5IEM"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1520
+      ],
+      "reviewed_on": "2026-11-25"
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200710"
+  },
+  {
+    "id": "ry63Qw5S69k",
+    "url": "https://www.youtube.com/watch?v=ry63Qw5S69k",
+    "title": "【質的変数の数値化】数量化I類とその数式 - カテゴリ変数を反応に合わせて数値化する【いろんな分析 vol. 8 】 #071 #VRアカデミア #またの名をカテゴリ変数の回帰分析",
+    "duration": 1074,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "いろんな分析シリーズ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLhDAH9aTfnxJGiLwq2CRS87J51ZPU5IEM",
+      "PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1065
+      ],
+      "reviewed_on": "2026-11-25"
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200828"
+  },
+  {
+    "id": "gqrrsAxM3r0",
+    "url": "https://www.youtube.com/watch?v=gqrrsAxM3r0",
+    "title": "【質的変数の数値化】数量化II類とその数式 - 判別分析を利用してカテゴリ変数をベクトル化する技術【いろんな分析 vol. 9 】 #073 #VRアカデミア",
+    "duration": 1703,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "いろんな分析シリーズ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLhDAH9aTfnxJGiLwq2CRS87J51ZPU5IEM",
+      "PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1696
+      ],
+      "reviewed_on": "2026-11-25"
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200911"
+  },
+  {
+    "id": "SfUtRvsjcqs",
+    "url": "https://www.youtube.com/watch?v=SfUtRvsjcqs",
+    "title": "【数量化理論】数量化III類とその数式 - 反応データからカテゴリ変数をベクトル化する技術【いろんな分析 vol. 10 】 #074 #VRアカデミア",
+    "duration": 1833,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "いろんな分析シリーズ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLhDAH9aTfnxJGiLwq2CRS87J51ZPU5IEM",
+      "PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1822
+      ],
+      "reviewed_on": "2026-11-25"
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200918"
+  },
+  {
+    "id": "xSoAy0wXu8s",
+    "url": "https://www.youtube.com/watch?v=xSoAy0wXu8s",
+    "title": "【数量化理論】数量化IV類とその数式 - 類似度データからベクトルデータを復元する技術【いろんな分析 vol. 11 】 #075 #VRアカデミア",
+    "duration": 1017,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "いろんな分析シリーズ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLhDAH9aTfnxJGiLwq2CRS87J51ZPU5IEM",
+      "PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1013
+      ],
+      "reviewed_on": "2026-11-25"
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200925"
+  },
+  {
+    "id": "SyWwoMpP_P4",
+    "url": "https://www.youtube.com/watch?v=SyWwoMpP_P4",
+    "title": "【深層学習】ディープラーニングとは関数近似器である【ディープラーニングの世界 vol. 1 】 #050 #VRアカデミア #DeepLearning",
+    "duration": 530,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200422"
+  },
+  {
+    "id": "RLlTmbyJORM",
+    "url": "https://www.youtube.com/watch?v=RLlTmbyJORM",
+    "title": "【深層学習】学習 - なぜ必要なのか？何をするのか？【ディープラーニングの世界 vol. 2 】 #052 #VRアカデミア #DeepLearning",
+    "duration": 1025,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200429"
+  },
+  {
+    "id": "Mw4j4yPsFtg",
+    "url": "https://www.youtube.com/watch?v=Mw4j4yPsFtg",
+    "title": "【深層学習】関数 - なぜ「深さ」が AI を生み出しているのか？【ディープラーニングの世界 vol. 3 】 #054 #VRアカデミア #DeepLearning",
+    "duration": 1286,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200506"
+  },
+  {
+    "id": "FYDJ439Va_Y",
+    "url": "https://www.youtube.com/watch?v=FYDJ439Va_Y",
+    "title": "【深層学習】全結合層 - それはいちばん大事な部品のお話【ディープラーニングの世界 vol. 4 】 #055 #VRアカデミア #DeepLearning",
+    "duration": 1080,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200513"
+  },
+  {
+    "id": "vU-JfZNBdYU",
+    "url": "https://www.youtube.com/watch?v=vU-JfZNBdYU",
+    "title": "【深層学習】畳み込み層の本当の意味、あなたは説明できますか？【ディープラーニングの世界 vol. 5 】 #057 #VRアカデミア #DeepLearning",
+    "duration": 1460,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200520"
+  },
+  {
+    "id": "MLixg9K6oeU",
+    "url": "https://www.youtube.com/watch?v=MLixg9K6oeU",
+    "title": "【深層学習】プーリング層 - シンプルだけど大きな役割を担う層【ディープラーニングの世界 vol. 6 】 #058 #VRアカデミア #DeepLearning",
+    "duration": 600,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200529"
+  },
+  {
+    "id": "GsofrxoAsow",
+    "url": "https://www.youtube.com/watch?v=GsofrxoAsow",
+    "title": "【深層学習】CNN 実装してみた【ディープラーニングの世界 vol. 7 】 #059 #VRアカデミア #DeepLearning",
+    "duration": 564,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200605"
+  },
+  {
+    "id": "NJdrYvYgaPM",
+    "url": "https://www.youtube.com/watch?v=NJdrYvYgaPM",
+    "title": "【深層学習】RNN の意味を徹底解説！【ディープラーニングの世界 vol. 8 】 #062 #VRアカデミア #DeepLearning",
+    "duration": 977,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200619"
+  },
+  {
+    "id": "IcCIu5Gx6uA",
+    "url": "https://www.youtube.com/watch?v=IcCIu5Gx6uA",
+    "title": "【深層学習】RNN の3通りの使い方 - RNN の混乱ポイントを倒す！【ディープラーニングの世界 vol. 9 】 #064 #VRアカデミア #DeepLearning",
+    "duration": 751,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200703"
+  },
+  {
+    "id": "K8ktkhAEuLM",
+    "url": "https://www.youtube.com/watch?v=K8ktkhAEuLM",
+    "title": "【深層学習】GRU - RNN に記憶をもたせる試みその1【ディープラーニングの世界 vol. 10 】 #066 #VRアカデミア #DeepLearning #GatedRecurrentUnit",
+    "duration": 1040,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200717"
+  },
+  {
+    "id": "oxygME2UBFc",
+    "url": "https://www.youtube.com/watch?v=oxygME2UBFc",
+    "title": "【深層学習】LSTM - RNN に記憶をもたせる試みその2【ディープラーニングの世界 vol. 11 】 #067 #VRアカデミア #DeepLearning",
+    "duration": 1577,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200724"
+  },
+  {
+    "id": "O1PCh_aaprE",
+    "url": "https://www.youtube.com/watch?v=O1PCh_aaprE",
+    "title": "【深層学習】bi-LSTM - 前後の文脈を利用する Recurrent layer【ディープラーニングの世界 vol. 12 】 #070 #VRアカデミア #DeepLearning",
+    "duration": 436,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200814"
+  },
+  {
+    "id": "-tWolA2WvFI",
+    "url": "https://www.youtube.com/watch?v=-tWolA2WvFI",
+    "title": "【深層学習】CNN紹介 \"LeNet\" 1990年代に活躍したCNN【ディープラーニングの世界 vol. 13 】 #076 #VRアカデミア #DeepLearning",
+    "duration": 1073,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20201002"
+  },
+  {
+    "id": "KebUnMbOGU8",
+    "url": "https://www.youtube.com/watch?v=KebUnMbOGU8",
+    "title": "【深層学習】CNN紹介 \"AlexNet\" 2012年に登場し、画像処理に革命を起こしたモデル【ディープラーニングの世界 vol. 14 】 #077 #VRアカデミア #DeepLearning",
+    "duration": 995,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20201009"
+  },
+  {
+    "id": "p-SflGf3m2Y",
+    "url": "https://www.youtube.com/watch?v=p-SflGf3m2Y",
+    "title": "【深層学習】CNN紹介 \"GoogLeNet\" ILSVRC2014をInceptionで制したモデル【ディープラーニングの世界 vol. 15】#078 #VRアカデミア #DeepLearning",
+    "duration": 1490,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20201016"
+  },
+  {
+    "id": "IANRZujgLT8",
+    "url": "https://www.youtube.com/watch?v=IANRZujgLT8",
+    "title": "【深層学習】 CNN 紹介 \"VGGNet\" シンプルで強い転移学習の味方【ディープラーニングの世界 vol. 16】#079 #VRアカデミア #DeepLearning",
+    "duration": 602,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20201023"
+  },
+  {
+    "id": "WslQrSO94qE",
+    "url": "https://www.youtube.com/watch?v=WslQrSO94qE",
+    "title": "【深層学習】 CNN 紹介 \"ResNet\" 言わずとしれた CNN の標準技術が登場！【ディープラーニングの世界 vol. 17】#080 #VRアカデミア #DeepLearning",
+    "duration": 1481,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20201030"
+  },
+  {
+    "id": "9KOb-_oy45g",
+    "url": "https://www.youtube.com/watch?v=9KOb-_oy45g",
+    "title": "【深層学習】 CNN 紹介 \"Xception\" 大胆仮説でパラメタ削減と汎化を達成【ディープラーニングの世界 vol. 18】#081 #VRアカデミア #DeepLearning",
+    "duration": 1054,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20201106"
+  },
+  {
+    "id": "vDL3Ivtef0U",
+    "url": "https://www.youtube.com/watch?v=vDL3Ivtef0U",
+    "title": "【深層学習】SENet - 「圧縮興奮機構」による性能向上【ディープラーニングの世界 vol. 19】#082 #VRアカデミア #DeepLearning",
+    "duration": 1415,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20201113"
+  },
+  {
+    "id": "__-vWa8jyVc",
+    "url": "https://www.youtube.com/watch?v=__-vWa8jyVc",
+    "title": "【深層学習】RNNLM - 自然言語処理に革命を起こした RNN について【ディープラーニングの世界 vol. 20】#087 #VRアカデミア #DeepLearning",
+    "duration": 1274,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210108"
+  },
+  {
+    "id": "0CXCqxQAKKQ",
+    "url": "https://www.youtube.com/watch?v=0CXCqxQAKKQ",
+    "title": "【深層学習】word2vec - 単語の意味を機械が理解する仕組み【ディープラーニングの世界 vol. 21】#089 #VRアカデミア #DeepLearning",
+    "duration": 2211,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210129"
+  },
+  {
+    "id": "jlmt4nY0-o0",
+    "url": "https://www.youtube.com/watch?v=jlmt4nY0-o0",
+    "title": "【深層学習】word2vec の数理 - なぜ単語の計算が可能なのか【ディープラーニングの世界 vol. 22】#090 #VRアカデミア #DeepLearning",
+    "duration": 1236,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210205"
+  },
+  {
+    "id": "lJocgM6Pa18",
+    "url": "https://www.youtube.com/watch?v=lJocgM6Pa18",
+    "title": "【深層学習】doc2vec - 文章の意味を機械が理解する仕組み【ディープラーニングの世界 vol. 23】#093 #VRアカデミア #DeepLearning",
+    "duration": 1198,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210305"
+  },
+  {
+    "id": "bPdyuIebXWM",
+    "url": "https://www.youtube.com/watch?v=bPdyuIebXWM",
+    "title": "【深層学習】Attention - 全領域に応用され最高精度を叩き出す注意機構の仕組み【ディープラーニングの世界 vol. 24】#095 #VRアカデミア #DeepLearning",
+    "duration": 2197,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210326"
+  },
+  {
+    "id": "3YUq_wTOo68",
+    "url": "https://www.youtube.com/watch?v=3YUq_wTOo68",
+    "title": "【深層学習】fasttext - 単語の内部構造を利用した版 word2vec 【ディープラーニングの世界 vol. 25】#097 #VRアカデミア #DeepLearning",
+    "duration": 1225,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210409"
+  },
+  {
+    "id": "AByKltWQMl8",
+    "url": "https://www.youtube.com/watch?v=AByKltWQMl8",
+    "title": "【深層学習】GNMT - Google翻訳の中身を解説！(2016)【ディープラーニングの世界 vol. 26】#103 #VRアカデミア #DeepLearning",
+    "duration": 2579,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210604"
+  },
+  {
+    "id": "gnnnB3gd_0U",
+    "url": "https://www.youtube.com/watch?v=gnnnB3gd_0U",
+    "title": "【深層学習】SCDV - 文章ベクトルをソフトクラスタとスパース化で精度アップ！【ディープラーニングの世界 vol. 27】#104 #VRアカデミア #DeepLearning",
+    "duration": 1439,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210611"
+  },
+  {
+    "id": "50XvMaWhiTY",
+    "url": "https://www.youtube.com/watch?v=50XvMaWhiTY",
+    "title": "【深層学習】Transformer - Multi-Head Attentionを理解してやろうじゃないの【ディープラーニングの世界vol.28】#106 #VRアカデミア #DeepLearning",
+    "duration": 2375,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210702"
+  },
+  {
+    "id": "FFoLqib6u-0",
+    "url": "https://www.youtube.com/watch?v=FFoLqib6u-0",
+    "title": "【深層学習】忙しい人のための Transformer と Multi-Head Attention【ディープラーニングの世界 vol.29 】#107 #VRアカデミア #DeepLearning",
+    "duration": 418,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210709"
+  },
+  {
+    "id": "hMrOcH5dcGM",
+    "url": "https://www.youtube.com/watch?v=hMrOcH5dcGM",
+    "title": "【深層学習】ELMo - 複数粒度の文脈情報を持つ単語ベクトルで広範囲のタスク性能改善【ディープラーニングの世界vol.30】#108 #VRアカデミア #DeepLearning",
+    "duration": 619,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210716"
+  },
+  {
+    "id": "wDXPXgn5hX4",
+    "url": "https://www.youtube.com/watch?v=wDXPXgn5hX4",
+    "title": "【深層学習】GPT - 伝説の始まり。事前学習とファインチューニングによるパラダイムシフト【ディープラーニングの世界vol.31】#109 #VRアカデミア #DeepLearning",
+    "duration": 1529,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210724"
+  },
+  {
+    "id": "IaTCGRL41_k",
+    "url": "https://www.youtube.com/watch?v=IaTCGRL41_k",
+    "title": "【深層学習】BERT - 実務家必修。実務で超応用されまくっている自然言語処理モデル【ディープラーニングの世界vol.32】#110 #VRアカデミア #DeepLearning",
+    "duration": 1855,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210730"
+  },
+  {
+    "id": "3BUk7mtf10M",
+    "url": "https://www.youtube.com/watch?v=3BUk7mtf10M",
+    "title": "【深層学習】GPT-2 - 大規模言語モデルの可能性を見せ、社会もざわつかせたモデルの仕組み【ディープラーニングの世界vol.33】#113 #VRアカデミア #DeepLearning",
+    "duration": 1329,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210827"
+  },
+  {
+    "id": "AhEb8kICwIQ",
+    "url": "https://www.youtube.com/watch?v=AhEb8kICwIQ",
+    "title": "【深層学習】XLNet 前編 - BERT の事前学習を工夫して強くなりました【ディープラーニングの世界vol.34-1】#114 #VRアカデミア #DeepLearning",
+    "duration": 1432,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210910"
+  },
+  {
+    "id": "tG-WI9qMluE",
+    "url": "https://www.youtube.com/watch?v=tG-WI9qMluE",
+    "title": "【深層学習】XLNet 後編 - 事前学習と推論時のモデルの違いを押さえよう【ディープラーニングの世界vol.34-2】#115 #VRアカデミア #DeepLearning",
+    "duration": 764,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210917"
+  },
+  {
+    "id": "T7nbrIJtYlE",
+    "url": "https://www.youtube.com/watch?v=T7nbrIJtYlE",
+    "title": "【深層学習】RoBERTa - データと学習方法だけで XLNet を超えたモデル【ディープラーニングの世界vol.35】#118 #VRアカデミア #DeepLearning",
+    "duration": 527,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20211015"
+  },
+  {
+    "id": "du-hz9SVjj8",
+    "url": "https://www.youtube.com/watch?v=du-hz9SVjj8",
+    "title": "【深層学習】ALBERT - BERT の軽量版！Multi-Head Attention の新たな可能性【ディープラーニングの世界vol.36】#119 #VRアカデミア #DeepLearning",
+    "duration": 1218,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20211022"
+  },
+  {
+    "id": "-x08lNz3Qfo",
+    "url": "https://www.youtube.com/watch?v=-x08lNz3Qfo",
+    "title": "【深層学習】T5 - 入出力をテキストにする Transformer の新利用法【ディープラーニングの世界vol.37】#122 #VRアカデミア #DeepLearning",
+    "duration": 1594,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20211126"
+  },
+  {
+    "id": "n1QYofU3_hY",
+    "url": "https://www.youtube.com/watch?v=n1QYofU3_hY",
+    "title": "【深層学習】Scaling Law - 大きい Transformer は強い【ディープラーニングの世界vol.38】#123 #VRアカデミア #DeepLearning",
+    "duration": 1325,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20211210"
+  },
+  {
+    "id": "CBZWzQVcXE4",
+    "url": "https://www.youtube.com/watch?v=CBZWzQVcXE4",
+    "title": "【深層学習】GPT-3 ①-1 モデルと Sparse Transformer について【ディープラーニングの世界vol.39】#124 #VRアカデミア #DeepLearning",
+    "duration": 1048,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20211224"
+  },
+  {
+    "id": "hMQG-oF9pgw",
+    "url": "https://www.youtube.com/watch?v=hMQG-oF9pgw",
+    "title": "【深層学習】GPT-3 ①-2 追加学習なしでタスクに対応する仕組み【ディープラーニングの世界vol.39-2】#125 #VRアカデミア #DeepLearning",
+    "duration": 1181,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20220101"
+  },
+  {
+    "id": "-rI5n5M8oSg",
+    "url": "https://www.youtube.com/watch?v=-rI5n5M8oSg",
+    "title": "【深層学習】GPT-3 ② 限界と今後の研究テーマ【ディープラーニングの世界vol.40】#126 #VRアカデミア #DeepLearning",
+    "duration": 1025,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20220121"
+  },
+  {
+    "id": "szY-gk3ANdU",
+    "url": "https://www.youtube.com/watch?v=szY-gk3ANdU",
+    "title": "【深層学習】GPT-3 ③ 社会的影響編 - AIを誤用しないために【ディープラーニングの世界vol.41】#127 #VRアカデミア #DeepLearning",
+    "duration": 1023,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "Deep Learning の世界",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20220128"
+  },
+  {
+    "id": "2-E4XiHQEcM",
+    "url": "https://www.youtube.com/watch?v=2-E4XiHQEcM",
+    "title": "【ラグランジュの未定乗数法】あの計算の意味、説明できますか？【幾何的イメージも解説】#094 #VRアカデミア",
+    "duration": 1922,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "数量化理論",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq",
+      "PLhDAH9aTfnxLRTcq54cgSKaQGAkogxsw_"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210319"
+  },
+  {
+    "id": "7gy5jplHExI",
+    "url": "https://www.youtube.com/watch?v=7gy5jplHExI",
+    "title": "【数量化II類の数理①】データの行列表現と共分散計算【数量化理論 - 数理編 vol. 1】 #099 #VRアカデミア",
+    "duration": 1868,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "数量化理論",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq",
+      "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210423"
+  },
+  {
+    "id": "XjirFbccIkQ",
+    "url": "https://www.youtube.com/watch?v=XjirFbccIkQ",
+    "title": "【数量化II類の数理②】実践！ Lagrange の未定乗数法と固有値・固有ベクトル【数量化理論 - 数理編 vol. 2】 #100 #VRアカデミア",
+    "duration": 1099,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "数量化理論",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq",
+      "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210430"
+  },
+  {
+    "id": "aXx9LScCHzY",
+    "url": "https://www.youtube.com/watch?v=aXx9LScCHzY",
+    "title": "【数量化II類の数理③】対称行列を直交行列で対角化する←どういう意味？【数量化理論 - 数理編 vol. 3】 #101 #VRアカデミア",
+    "duration": 1642,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "数量化理論",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq",
+      "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210507"
+  },
+  {
+    "id": "GCPEMJe6epY",
+    "url": "https://www.youtube.com/watch?v=GCPEMJe6epY",
+    "title": "【数量化II類の数理④】謎の固有値問題は正規化後の比率最大化なのだ【数量化理論 - 数理編 vol. 4】 #102 #VRアカデミア",
+    "duration": 1410,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "数量化理論",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq",
+      "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210514"
+  },
+  {
+    "id": "49-dUOnzyTo",
+    "url": "https://www.youtube.com/watch?v=49-dUOnzyTo",
+    "title": "【数量化III類の数理①】相関係数を選好行列から計算する - 線形代数の演舞！【数量化理論 - 数理編 vol. 5】 #116 #VRアカデミア",
+    "duration": 1577,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "数量化理論",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20211001"
+  },
+  {
+    "id": "Adm9vv61mjg",
+    "url": "https://www.youtube.com/watch?v=Adm9vv61mjg",
+    "title": "【数量化III類の数理②】Lagrange の未定乗数法による最適化【数量化理論 - 数理編 vol. 6】 #117 #VRアカデミア",
+    "duration": 1192,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "数量化理論",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20211008"
+  },
+  {
+    "id": "dWSdlX8-YMc",
+    "url": "https://www.youtube.com/watch?v=dWSdlX8-YMc",
+    "title": "【数量化III類の数理③】特異値分解とはなにか【数量化理論 - 数理編 vol. 7】 #120 #VRアカデミア",
+    "duration": 1516,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "数量化理論",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20211029"
+  },
+  {
+    "id": "pAOV6RWt-xM",
+    "url": "https://www.youtube.com/watch?v=pAOV6RWt-xM",
+    "title": "【数量化III類の数理④】謎の固有値問題は特異値分解による往復移動なのだ【数量化理論 - 数理編 vol. 8】 #121 #VRアカデミア",
+    "duration": 1618,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "数量化理論",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20211112"
+  },
+  {
+    "id": "NjS6-tleDX0",
+    "url": "https://www.youtube.com/watch?v=NjS6-tleDX0",
+    "title": "【数量化IV類の数理】対称行列を直交行列で対角化するだけです【数量化理論 - 数理編 vol. 9】 #128 #VRアカデミア",
+    "duration": 1152,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "数量化理論",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20220211"
+  },
+  {
+    "id": "mX_NpDD7wwg",
+    "url": "https://www.youtube.com/watch?v=mX_NpDD7wwg",
+    "title": "【ベイズ統計その①】条件付き確率と Bayes の定理【時間の流れを意識せよ！】 #VRアカデミア #014",
+    "duration": 882,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "ベイズ統計",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLhDAH9aTfnxIU4Hd1G1UdIVzHpgKfyEnw"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "caption_review_range_seconds": [
+        0,
+        874
+      ],
+      "reviewed_on": "2026-11-25",
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20181119"
+  },
+  {
+    "id": "5iSZqYh9wOs",
+    "url": "https://www.youtube.com/watch?v=5iSZqYh9wOs",
+    "title": "【ベイズ統計その②】この推定、もっとももっともらしいってよ…！【最尤推定のお話だよ！】 #VRアカデミア #015",
+    "duration": 1052,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "ベイズ統計",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxIU4Hd1G1UdIVzHpgKfyEnw"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20181126"
+  },
+  {
+    "id": "I3le5FVPcnw",
+    "url": "https://www.youtube.com/watch?v=I3le5FVPcnw",
+    "title": "【ベイズ統計その③】宇宙一わかりやすいベイズ推定【本気の解説】 #VRアカデミア #016",
+    "duration": 2268,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "ベイズ統計",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxIU4Hd1G1UdIVzHpgKfyEnw"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20181217"
+  },
+  {
+    "id": "S9sDKg5hWsk",
+    "url": "https://www.youtube.com/watch?v=S9sDKg5hWsk",
+    "title": "【ベイズ統計④】ベイズ推定の気持ちと、指数型分布族と、共役事前分布【本気の解説】 #VRアカデミア #017",
+    "duration": 1030,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "ベイズ統計",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxIU4Hd1G1UdIVzHpgKfyEnw"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20181224"
+  },
+  {
+    "id": "dfrZ0cBjPbs",
+    "url": "https://www.youtube.com/watch?v=dfrZ0cBjPbs",
+    "title": "【ベイズ統計⑤】ベイズの定理とベイズ統計の気持ち【ベイズってるー？】 #VRアカデミア #020",
+    "duration": 988,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "ベイズ統計",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxIU4Hd1G1UdIVzHpgKfyEnw"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20190115"
+  },
+  {
+    "id": "UjhB_qL0eLY",
+    "url": "https://www.youtube.com/watch?v=UjhB_qL0eLY",
+    "title": "【ベイズ統計⑥】最終回！階層ベイズとMCMC【してやんよ】 #VRアカデミア #021",
+    "duration": 1350,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "ベイズ統計",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxIU4Hd1G1UdIVzHpgKfyEnw"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20190121"
+  },
+  {
+    "id": "nsEbfO3U2pY",
+    "url": "https://www.youtube.com/watch?v=nsEbfO3U2pY",
+    "title": "【自然言語処理】tf-idf 単語の情報量を加味した類似度分析【Elasticsearch への道①】#084 #VRアカデミア",
+    "duration": 1010,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "自然言語処理シリーズ",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20201204"
+  },
+  {
+    "id": "_HSOX0oh2ns",
+    "url": "https://www.youtube.com/watch?v=_HSOX0oh2ns",
+    "title": "【自然言語処理】BM25 - tf-idfの進化系の実践類似度分析【Elasticsearch への道②】#085 #VRアカデミア",
+    "duration": 1419,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "自然言語処理シリーズ",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20201211"
+  },
+  {
+    "id": "V7WVdlUSOco",
+    "url": "https://www.youtube.com/watch?v=V7WVdlUSOco",
+    "title": "【自然言語処理】Elasticsearch 徹底解説 - スコアリングのロジックについて【Elasticsearch への道③】#086 #VRアカデミア",
+    "duration": 1154,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "自然言語処理シリーズ",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20201218"
+  },
+  {
+    "id": "aZJAizFSTWg",
+    "url": "https://www.youtube.com/watch?v=aZJAizFSTWg",
+    "title": "【自然言語処理】BLEU - 定義は？どういう意味？何で利用されてるの？【機械翻訳の評価指標】#105 #VRアカデミア",
+    "duration": 1359,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "自然言語処理シリーズ",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20210625"
+  },
+  {
+    "id": "NE1W0wJH8q8",
+    "url": "https://www.youtube.com/watch?v=NE1W0wJH8q8",
+    "title": "【ブラックショールズ方程式への道①】ランダムウォークとブラウン運動【確率微分方程式の基礎】 #VRアカデミア #039",
+    "duration": 2213,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "確率微分方程式",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxIhf-iRKYTVOSXPqDGgfRFP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200109"
+  },
+  {
+    "id": "3rtFlKhGj3c",
+    "url": "https://www.youtube.com/watch?v=3rtFlKhGj3c",
+    "title": "【ブラックショールズ方程式への道②】確率微分方程式と微分方程式との本質的な差異【確率微分方程式の基礎】 #VRアカデミア #040",
+    "duration": 1875,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "確率微分方程式",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxIhf-iRKYTVOSXPqDGgfRFP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200117"
+  },
+  {
+    "id": "X2f1VsGCdDE",
+    "url": "https://www.youtube.com/watch?v=X2f1VsGCdDE",
+    "title": "【ブラックショールズ方程式への道③】伊藤積分【確率微分方程式の基礎】 #VRアカデミア #041",
+    "duration": 2765,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "確率微分方程式",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxIhf-iRKYTVOSXPqDGgfRFP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200207"
+  },
+  {
+    "id": "mrExmReKrcM",
+    "url": "https://www.youtube.com/watch?v=mrExmReKrcM",
+    "title": "【ブラックショールズ方程式への道④】伊藤の公式【確率微分方程式の基礎】 #VRアカデミア #042",
+    "duration": 1949,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "確率微分方程式",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxIhf-iRKYTVOSXPqDGgfRFP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200214"
+  },
+  {
+    "id": "HHOyFzn6NZ0",
+    "url": "https://www.youtube.com/watch?v=HHOyFzn6NZ0",
+    "title": "【ブラックショールズ方程式への道⑤】ブラック=ショールズ方程式の導出【確率微分方程式の基礎】 #VRアカデミア #043",
+    "duration": 2093,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "確率微分方程式",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxIhf-iRKYTVOSXPqDGgfRFP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200222"
+  },
+  {
+    "id": "CFrochh5UOg",
+    "url": "https://www.youtube.com/watch?v=CFrochh5UOg",
+    "title": "【ブラックショールズ方程式への道⑤-2】ブラック=ショールズ方程式の解法【確率微分方程式の基礎】 #VRアカデミア #044",
+    "duration": 2550,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "確率微分方程式",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxIhf-iRKYTVOSXPqDGgfRFP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200308"
+  },
+  {
+    "id": "H1UmUtppWg8",
+    "url": "https://www.youtube.com/watch?v=H1UmUtppWg8",
+    "title": "【ブラックショールズ方程式への道⑥】伊藤の公式のこころを理解する【確率微分方程式の基礎】#VRアカデミア #045",
+    "duration": 1663,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "確率微分方程式",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxIhf-iRKYTVOSXPqDGgfRFP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200313"
+  },
+  {
+    "id": "PrYPWD8nEmI",
+    "url": "https://www.youtube.com/watch?v=PrYPWD8nEmI",
+    "title": "【ブラックショールズ方程式への道⑦】Dive into 伊藤積分【確率微分方程式の基礎】#VRアカデミア #047",
+    "duration": 1599,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "確率微分方程式",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxIhf-iRKYTVOSXPqDGgfRFP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200321"
+  },
+  {
+    "id": "_XwVB11x034",
+    "url": "https://www.youtube.com/watch?v=_XwVB11x034",
+    "title": "【ブラックショールズ方程式への道⑦-2】さいごの伊藤積分【確率微分方程式の基礎】#VRアカデミア #048",
+    "duration": 1298,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "確率微分方程式",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxIhf-iRKYTVOSXPqDGgfRFP"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20200327"
+  },
+  {
+    "id": "d0EGcXZlpJ4",
+    "url": "https://www.youtube.com/watch?v=d0EGcXZlpJ4",
+    "title": "【時系列分析①】漸化式と線型代数その1【特性方程式の謎を解く！】 #VRアカデミア #023",
+    "duration": 1662,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "時系列分析",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxJV9Az0hJs0Ralu2N81mO8R",
+      "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20190223"
+  },
+  {
+    "id": "P_204LIcsFk",
+    "url": "https://www.youtube.com/watch?v=P_204LIcsFk",
+    "title": "【時系列分析②】漸化式と線型代数その2  ~固有値、固有ベクトル、対角化を攻略！~【めざせ線型代数マスター！】 #VRアカデミア #024",
+    "duration": 1885,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "時系列分析",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxJV9Az0hJs0Ralu2N81mO8R",
+      "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20190227"
+  },
+  {
+    "id": "Ja7OZzu1s7w",
+    "url": "https://www.youtube.com/watch?v=Ja7OZzu1s7w",
+    "title": "【時系列分析③】ARMA過程と誤差項の意味【ついに時系列の始まり！】 #VRアカデミア #033",
+    "duration": 1505,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "時系列分析",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxJV9Az0hJs0Ralu2N81mO8R"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20190626"
+  },
+  {
+    "id": "fTql4nO8Dnw",
+    "url": "https://www.youtube.com/watch?v=fTql4nO8Dnw",
+    "title": "【時系列分析④】VAR過程と因果について【Granger 因果検定】 #VRアカデミア #036",
+    "duration": 1571,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "時系列分析",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxJV9Az0hJs0Ralu2N81mO8R"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20191003"
+  },
+  {
+    "id": "e3bcZQzSuIc",
+    "url": "https://www.youtube.com/watch?v=e3bcZQzSuIc",
+    "title": "【時系列分析⑤】インパルス応答関数を用いて時系列データの関係を定量的に求める #VRアカデミア #038",
+    "duration": 1776,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "時系列分析",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxJV9Az0hJs0Ralu2N81mO8R"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20191220"
+  },
+  {
+    "id": "xM_fYlreWCU",
+    "url": "https://www.youtube.com/watch?v=xM_fYlreWCU",
+    "title": "【行列の積の意味】行列とベクトルの積は電車の乗り継ぎ【行列②行列とベクトルの積】 #131 #VRアカデミア #線型代数入門",
+    "duration": 652,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "線型代数つまみぐい",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20220415"
+  },
+  {
+    "id": "eZWh8jMSlZM",
+    "url": "https://www.youtube.com/watch?v=eZWh8jMSlZM",
+    "title": "【Axは内積なのだ】Deep Learning や数理統計の観点【行列③行列とベクトルの積と内積】 #132 #VRアカデミア #線型代数入門",
+    "duration": 507,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "線型代数つまみぐい",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20220429"
+  },
+  {
+    "id": "Sw9ph4465dg",
+    "url": "https://www.youtube.com/watch?v=Sw9ph4465dg",
+    "title": "【逆行列①攻略！】逆行列は縦ベクトルを1に戻すんです【行列④逆行列の基本公式】 #133 #VRアカデミア #線型代数入門",
+    "duration": 982,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "線型代数つまみぐい",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20220513"
+  },
+  {
+    "id": "5dJAh9EzpV0",
+    "url": "https://www.youtube.com/watch?v=5dJAh9EzpV0",
+    "title": "【逆行列②】逆行列は成分抽出なのです【行列⑤逆行列の真髄】 #134 #VRアカデミア #線型代数入門",
+    "duration": 1026,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "線型代数つまみぐい",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20220527"
+  },
+  {
+    "id": "2FHmdkEl-jQ",
+    "url": "https://www.youtube.com/watch?v=2FHmdkEl-jQ",
+    "title": "【対角化①】対角化は変換の表現技法なのです【行列⑥対角化】 #135 #VRアカデミア #線型代数入門",
+    "duration": 1561,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "線型代数つまみぐい",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20220610"
+  },
+  {
+    "id": "G_5qattH6Bw",
+    "url": "https://www.youtube.com/watch?v=G_5qattH6Bw",
+    "title": "【対角化②】Aはpiをλi倍するのです - 哲学の次は計算を学ぼう【行列⑦対角化】 #136 #VRアカデミア #線型代数入門",
+    "duration": 736,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "線型代数つまみぐい",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20220624"
+  },
+  {
+    "id": "wVipLySksnE",
+    "url": "https://www.youtube.com/watch?v=wVipLySksnE",
+    "title": "【線形代数シリーズ開始！】行列の理解はまずここから！【行列①単位ベクトルの行き先】 #130 #VRアカデミア #線型代数入門",
+    "duration": 689,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "線型代数つまみぐい",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20220311"
+  },
+  {
+    "id": "F1UcwlLfcfk",
+    "url": "https://www.youtube.com/watch?v=F1UcwlLfcfk",
+    "title": "【対称行列の対角化⑥】準備はできた！数式の意味を正面から捉える！【行列19対称行列の対角化の数式④】 #160 #VRアカデミア #線型代数入門",
+    "duration": 1289,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "線型代数つまみぐい",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20231103"
+  },
+  {
+    "id": "sLAmM48R20k",
+    "url": "https://www.youtube.com/watch?v=sLAmM48R20k",
+    "title": "【線形代数】対称行列の直交行列での対角化の証明 - 2次関数を直交した奴らに分解するよ。幾何と代数と解析全部登場！【行列22証明】 #169 #VRアカデミア #線型代数入門",
+    "duration": 2240,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "線型代数つまみぐい",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20240119"
+  },
+  {
+    "id": "jwHVLrtkt5w",
+    "url": "https://www.youtube.com/watch?v=jwHVLrtkt5w",
+    "title": "【強化学習】強化学習は行動選択の科学である【広大な分野だけどコアはこれ！】RL vol. 1 #151 #VRアカデミア #ReinforcementLearning",
+    "duration": 580,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20230721"
+  },
+  {
+    "id": "7ACqHSZwI5M",
+    "url": "https://www.youtube.com/watch?v=7ACqHSZwI5M",
+    "title": "【強化学習】教師あり学習とは何が同じで何が違う？【実は共通点も多い！】RL vol. 2 #152 #VRアカデミア #ReinforcementLearning",
+    "duration": 594,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20230728"
+  },
+  {
+    "id": "_DX4HoyjnNU",
+    "url": "https://www.youtube.com/watch?v=_DX4HoyjnNU",
+    "title": "【強化学習】全体像を見据えておこう【2つのループが特徴】RL vol. 3 #153 #VRアカデミア #ReinforcementLearning",
+    "duration": 765,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20230804"
+  },
+  {
+    "id": "R8CyNE8Vgg4",
+    "url": "https://www.youtube.com/watch?v=R8CyNE8Vgg4",
+    "title": "【強化学習】マルコフ決定過程 - 強化学習の問題設定を決めてくれるやつ【5つのうち大事なのは2つ！】RL vol. 4 #155 #VRアカデミア #ReinforcementLearning",
+    "duration": 1145,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20230901"
+  },
+  {
+    "id": "Rlkc50IVK-w",
+    "url": "https://www.youtube.com/watch?v=Rlkc50IVK-w",
+    "title": "【強化学習】方策 - 行動選択の担い手【こいつを学習します】RL vol. 5 #157 #VRアカデミア #ReinforcementLearning",
+    "duration": 662,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20230922"
+  },
+  {
+    "id": "kpviydgB2KQ",
+    "url": "https://www.youtube.com/watch?v=kpviydgB2KQ",
+    "title": "【強化学習】収益 - 「期待」「割引」収益ってなんだ！？【こいつを最大化します】RL vol. 6 #159 #VRアカデミア #ReinforcementLearning",
+    "duration": 2080,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20231013"
+  },
+  {
+    "id": "SI6CfIzEMF8",
+    "url": "https://www.youtube.com/watch?v=SI6CfIzEMF8",
+    "title": "【強化学習】価値関数 - 最適化の主役はこいつ！【価値関数を通して収益最大化】RL vol. 7 #161 #VRアカデミア #ReinforcementLearning",
+    "duration": 1054,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20231117"
+  },
+  {
+    "id": "vvtURKlaVos",
+    "url": "https://www.youtube.com/watch?v=vvtURKlaVos",
+    "title": "【強化学習】GPIと構造図 - 4つの対象の関係を図示して混乱と決別する！【強化学習は、探索と学習のループ】RL vol. 8 #164 #VRアカデミア #ReinforcementLearning",
+    "duration": 976,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20231208"
+  },
+  {
+    "id": "7nRgyYjMpas",
+    "url": "https://www.youtube.com/watch?v=7nRgyYjMpas",
+    "title": "【強化学習】ベルマン期待方程式 - 2手先を読んで価値を算出【強化学習の基礎方程式】RL vol. 9 #166 #VRアカデミア #ReinforcementLearning",
+    "duration": 2403,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20231222"
+  },
+  {
+    "id": "BWcXCecwLcI",
+    "url": "https://www.youtube.com/watch?v=BWcXCecwLcI",
+    "title": "【強化学習】ベルマン最適方程式 - 最適方策は収益が最大なのだ【強化学習の基礎方程式②】RL vol. 10 #168 #VRアカデミア #ReinforcementLearning",
+    "duration": 1672,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20240112"
+  },
+  {
+    "id": "iMqByZlwHvA",
+    "url": "https://www.youtube.com/watch?v=iMqByZlwHvA",
+    "title": "【強化学習】方策反復法 - 方策評価と方策更新の繰り返しで最適方策を見つけよう！【GPIの元ネタ】RL vol. 11 #170 #VRアカデミア #ReinforcementLearning",
+    "duration": 2097,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20240126"
+  },
+  {
+    "id": "BYh4uwRgNnk",
+    "url": "https://www.youtube.com/watch?v=BYh4uwRgNnk",
+    "title": "【強化学習】価値反復法 - いきなり最適方策を推定！【GPIの元ネタ】RL vol. 12 #172 #VRアカデミア #ReinforcementLearning",
+    "duration": 1138,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20240225"
+  },
+  {
+    "id": "Mv62VMRczUo",
+    "url": "https://www.youtube.com/watch?v=Mv62VMRczUo",
+    "title": "【強化学習】TD法 - 期待と不安が交じるベルマン作用素のデータ近似【強化学習の基礎アルゴリズム】RL vol. 13 #174 #VRアカデミア #ReinforcementLearning",
+    "duration": 2259,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20240322"
+  },
+  {
+    "id": "JPt5JYmcngc",
+    "url": "https://www.youtube.com/watch?v=JPt5JYmcngc",
+    "title": "【強化学習】Q学習 - データを用いて最適方策を学習【強化学習の基礎アルゴリズム】RL vol. 14 #176 #VRアカデミア #ReinforcementLearning",
+    "duration": 2049,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20240405"
+  },
+  {
+    "id": "K69r80Ih544",
+    "url": "https://www.youtube.com/watch?v=K69r80Ih544",
+    "title": "【強化学習】SARSA - こいつもデータを用いて最適方策を学習！【強化学習の基礎アルゴリズム】RL vol. 15 #178 #VRアカデミア #ReinforcementLearning",
+    "duration": 1372,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20240504"
+  },
+  {
+    "id": "iRhxxRB_TKI",
+    "url": "https://www.youtube.com/watch?v=iRhxxRB_TKI",
+    "title": "【強化学習】On-policy と Off-policy - 実は定義が曖昧な概念【強化学習の基礎概念】RL vol. 16 #180 #VRアカデミア #ReinforcementLearning",
+    "duration": 809,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20240607"
+  },
+  {
+    "id": "oHm0eNd1yvE",
+    "url": "https://www.youtube.com/watch?v=oHm0eNd1yvE",
+    "title": "【強化学習】n-step TD 法 - 一番使われる基礎的手法だよ【強化学習の基礎アルゴリズム】RL vol. 17 #182 #VRアカデミア #ReinforcementLearning",
+    "duration": 1651,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20240726"
+  },
+  {
+    "id": "TfoOugDRajM",
+    "url": "https://www.youtube.com/watch?v=TfoOugDRajM",
+    "title": "【強化学習】TD(λ) - 短期と長期の目線の合せ技。【強化学習の基礎アルゴリズム】RL vol. 18 #185 #VRアカデミア #ReinforcementLearning",
+    "duration": 1096,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20240927"
+  },
+  {
+    "id": "uvxmmIWnJS4",
+    "url": "https://www.youtube.com/watch?v=uvxmmIWnJS4",
+    "title": "【強化学習】後方観測TD(λ) と eligibility trace【強化学習の基礎アルゴリズム】RL vol. 19 #187 #VRアカデミア #ReinforcementLearning",
+    "duration": 1706,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20241108"
+  },
+  {
+    "id": "E1r0vkv4lkk",
+    "url": "https://www.youtube.com/watch?v=E1r0vkv4lkk",
+    "title": "【強化学習】eligibility trace - 前方から後方観測へ！【強化学習の基礎アルゴリズム】RL vol. 20-1 #188 #VRアカデミア #ReinforcementLearning",
+    "duration": 2520,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20241122"
+  },
+  {
+    "id": "LdL3UrYSDLw",
+    "url": "https://www.youtube.com/watch?v=LdL3UrYSDLw",
+    "title": "【強化学習】eligibility trace 後半 - 数式徹底解説！【強化学習の基礎アルゴリズム】RL vol. 20-2 #188 #VRアカデミア #ReinforcementLearning",
+    "duration": 2193,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20241129"
+  },
+  {
+    "id": "qyzfDt84OWM",
+    "url": "https://www.youtube.com/watch?v=qyzfDt84OWM",
+    "title": "【強化学習】忙しい人のための eligibility trace RTA【強化学習の基礎アルゴリズム】RL vol. 21 #190 #VRアカデミア #ReinforcementLearning",
+    "duration": 823,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20241206"
+  },
+  {
+    "id": "2k5y3blCMbw",
+    "url": "https://www.youtube.com/watch?v=2k5y3blCMbw",
+    "title": "【強化学習】深層強化学習入門 - 全体像を見ていこう！【いざ深層強化学習】RL vol. 22 #193 #VRアカデミア #ReinforcementLearning",
+    "duration": 978,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20250110"
+  },
+  {
+    "id": "qyWev-rj5gg",
+    "url": "https://www.youtube.com/watch?v=qyWev-rj5gg",
+    "title": "【強化学習】Policy Gradient - なぜ？　のギモンに答える概要編！【方策勾配法①】RL vol. 23 #195 #VRアカデミア #ReinforcementLearning",
+    "duration": 1966,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20250126"
+  },
+  {
+    "id": "-IRybgttzMo",
+    "url": "https://www.youtube.com/watch?v=-IRybgttzMo",
+    "title": "【強化学習】Policy Gradient - 証明！　混乱の原因と証明との向き合い方【方策勾配法②】RL vol. 24-1 #197 #VRアカデミア #ReinforcementLearning",
+    "duration": 2555,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20250221"
+  },
+  {
+    "id": "0KzrjmlJ42A",
+    "url": "https://www.youtube.com/watch?v=0KzrjmlJ42A",
+    "title": "【強化学習】Policy Gradient - ガチ勢向け証明 for 無限の場合【方策勾配法③】RL vol. 24-2 #198 #VRアカデミア #ReinforcementLearning",
+    "duration": 2676,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20250307"
+  },
+  {
+    "id": "H_cx9IZseK0",
+    "url": "https://www.youtube.com/watch?v=H_cx9IZseK0",
+    "title": "【強化学習】REINFORCE - 【方策勾配法④】RL vol. 25 #200 #VRアカデミア #ReinforcementLearning",
+    "duration": 1616,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20250404"
+  },
+  {
+    "id": "JjSlfur0GvI",
+    "url": "https://www.youtube.com/watch?v=JjSlfur0GvI",
+    "title": "【強化学習】Actor-Critic - 行動者と評価者を同時に学習！【方策勾配法⑤】RL vol. 26 #202 #VRアカデミア #ReinforcementLearning",
+    "duration": 1886,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20250427"
+  },
+  {
+    "id": "pXJigtsFiaA",
+    "url": "https://www.youtube.com/watch?v=pXJigtsFiaA",
+    "title": "【強化学習】Actor-Critic と eligibility trace【方策勾配法⑥】RL vol. 27 #206 #VRアカデミア #ReinforcementLearning",
+    "duration": 2719,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20250607"
+  },
+  {
+    "id": "hE2A-IxHWc4",
+    "url": "https://www.youtube.com/watch?v=hE2A-IxHWc4",
+    "title": "【強化学習】DQN - 深層強化学習時代の到来を告げる超すごいモデル！【Atari 攻略①】RL vol. 28 #210 #VRアカデミア #ReinforcementLearning",
+    "duration": 2575,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20250822"
+  },
+  {
+    "id": "tqvOn1JZRXM",
+    "url": "https://www.youtube.com/watch?v=tqvOn1JZRXM",
+    "title": "【強化学習】決定論的方策勾配定理 - 連続な場合も勾配が計算できるよ！【深層強化学習】RL vol. 29-1 #211 #VRアカデミア #ReinforcementLearning",
+    "duration": 1719,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20251003"
+  },
+  {
+    "id": "5SgBrP4UYgQ",
+    "url": "https://www.youtube.com/watch?v=5SgBrP4UYgQ",
+    "title": "【強化学習】決定論的方策勾配定理の証明 - 一度は見てね！　気合で計算！！【深層強化学習】RL vol. 29-2 #215 #VRアカデミア #ReinforcementLearning215",
+    "duration": 2152,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20251219"
+  },
+  {
+    "id": "1pw0Fgu7y60",
+    "url": "https://www.youtube.com/watch?v=1pw0Fgu7y60",
+    "title": "【強化学習】TRPO - 近似誤差と戦う！　KL divergence で更新幅を制限【深層強化学習】RL vol. 30 #218 #VRアカデミア #ReinforcementLearning",
+    "duration": 2777,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20260123"
+  },
+  {
+    "id": "S1oZmLAvDVI",
+    "url": "https://www.youtube.com/watch?v=S1oZmLAvDVI",
+    "title": "【強化学習】DDPG - ロボット学習攻略の先駆け ← DPG x DQN【深層強化学習】RL vol. 31 #220 #VRアカデミア #ReinforcementLearning",
+    "duration": 2542,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20260228"
+  },
+  {
+    "id": "XpP2VllJhBM",
+    "url": "https://www.youtube.com/watch?v=XpP2VllJhBM",
+    "title": "【強化学習】Double DQN - 過大評価バイアスに対処して学習を安定化！【深層強化学習】RL vol. 32 #223 #VRアカデミア #ReinforcementLearning",
+    "duration": 1455,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20260323"
+  },
+  {
+    "id": "ZLt_YLUbTKI",
+    "url": "https://www.youtube.com/watch?v=ZLt_YLUbTKI",
+    "title": "【強化学習】Prioritized Experience Replay - TD誤差は驚き！【深層強化】RL vol. 33 #225 #VRアカデミア #ReinforcementLearning",
+    "duration": 911,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20260403"
+  },
+  {
+    "id": "1nVjUeY1EWU",
+    "url": "https://www.youtube.com/watch?v=1nVjUeY1EWU",
+    "title": "【強化学習】Dueling Network - Q を水準と差分に分解して学習効率爆上げ！【深層強化学習】RL vol. 34 #227 #VRアカデミア #ReinforcementLearning",
+    "duration": 1098,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20260424"
+  },
+  {
+    "id": "nIfnfN7dY0Y",
+    "url": "https://www.youtube.com/watch?v=nIfnfN7dY0Y",
+    "title": "【強化学習】AlphaGo - 非同期！深層学習！MCTS！詰め合わせて人類に勝利！【ゲームAI】RL vol. 35 #230 #VRアカデミア #ReinforcementLearning",
+    "duration": 3468,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20260607"
+  },
+  {
+    "id": "XwYKCiKT7t8",
+    "url": "https://www.youtube.com/watch?v=XwYKCiKT7t8",
+    "title": "【強化学習】A3C - 非同期処理で On-Policy アルゴリズム & 学習高速化！【ゲームAI】RL vol. 36 #233 #VRアカデミア #ReinforcementLearning",
+    "duration": 795,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20260712"
+  },
+  {
+    "id": "5xwwIwZ9--I",
+    "url": "https://www.youtube.com/watch?v=5xwwIwZ9--I",
+    "title": "【強化学習】ICM - 内発的報酬と好奇心で超絶 spaese 報酬でも OK！【ゲームAI】RL vol. 37 #237 #VRアカデミア #ReinforcementLearning",
+    "duration": 2280,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20260822"
+  },
+  {
+    "id": "TneXkV82xf8",
+    "url": "https://www.youtube.com/watch?v=TneXkV82xf8",
+    "title": "【強化学習】PPO - 現代の定番学習手法。clip で暴走を防ぎ、min で逆走を防ぐ【深層強化学習】RL vol. 38 #239 #VRアカデミア #ReinforcementLearning",
+    "duration": 2329,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20261004"
+  },
+  {
+    "id": "3lmg849YTOU",
+    "url": "https://www.youtube.com/watch?v=3lmg849YTOU",
+    "title": "【強化学習】Categorical DQN - 分布強化学習を活用しQ学習の不安定性を打破【深層強化学習】RL vol. 39 #241 #VRアカデミア #ReinforcementLearning",
+    "duration": 1482,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20261024"
+  },
+  {
+    "id": "2U4CBglQzqQ",
+    "url": "https://www.youtube.com/watch?v=2U4CBglQzqQ",
+    "title": "【強化学習】Noisy Network - パラメタにノイズを加え、探索度合いも自動調整【深層強化学習】RL vol.40 #243 #VRアカデミア #ReinforcementLearning",
+    "duration": 1189,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "強化学習の探検",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20261109"
+  },
+  {
+    "id": "gVZ5qCoRxgo",
+    "url": "https://www.youtube.com/watch?v=gVZ5qCoRxgo",
+    "title": "【あなたはS？】logistic sigmoid function について語るよ！【関数語り】 #VRアカデミア #010",
+    "duration": 1363,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "解析学つまみぐい",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxLRTcq54cgSKaQGAkogxsw_"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20181022"
+  },
+  {
+    "id": "5CwLT-IQB9E",
+    "url": "https://www.youtube.com/watch?v=5CwLT-IQB9E",
+    "title": "【機械学習に取り組むあなたにささげる】softmax function について語るよ！【関数がたり】 #VRアカデミア #011",
+    "duration": 1370,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "解析学つまみぐい",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxLRTcq54cgSKaQGAkogxsw_"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20181029"
+  },
+  {
+    "id": "yfu3_G4eyCk",
+    "url": "https://www.youtube.com/watch?v=yfu3_G4eyCk",
+    "title": "【試験対策！】ε-δ論法を使えるようになろう！【使ってみるのが大事】 #VRアカデミア #034",
+    "duration": 1211,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "解析学つまみぐい",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxLRTcq54cgSKaQGAkogxsw_"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20190715"
+  },
+  {
+    "id": "cav2X8Zd6ps",
+    "url": "https://www.youtube.com/watch?v=cav2X8Zd6ps",
+    "title": "【生成モデル】生成モデルは確率分布の創造である【この3要点をおさえるべし】GM vol. 1 #209 #VRアカデミア #GenAI #generativemodels",
+    "duration": 902,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "生成モデルに潜入",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20250811"
+  },
+  {
+    "id": "WSPhuhtlDRA",
+    "url": "https://www.youtube.com/watch?v=WSPhuhtlDRA",
+    "title": "【生成モデル】生成と識別 - 本質担当の潜在変数を活用せよ【生成モデルのパラダイム】GM vol. 2 #212 #VRアカデミア #GenAI #generativemodels",
+    "duration": 815,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "生成モデルに潜入",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20251013"
+  },
+  {
+    "id": "TpFkU6hKU9k",
+    "url": "https://www.youtube.com/watch?v=TpFkU6hKU9k",
+    "title": "【生成モデル】KL divergence - 確率分布間の距離 ← これだけ分かれば OK【Kullback-Leibler divergence】GM vol. 3 #213 #VRアカデミア",
+    "duration": 1687,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "生成モデルに潜入",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20251114"
+  },
+  {
+    "id": "shfTAx-x00c",
+    "url": "https://www.youtube.com/watch?v=shfTAx-x00c",
+    "title": "【生成モデル】変分自由エネルギー / ELBO - 不可能を可能にする神 Loss【変分下限とも言うよ】GM vol. 4 #217 #VRアカデミア",
+    "duration": 1225,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "生成モデルに潜入",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20260116"
+  },
+  {
+    "id": "4VgjKYFi2BI",
+    "url": "https://www.youtube.com/watch?v=4VgjKYFi2BI",
+    "title": "【生成モデル】変分自由エネルギーの5つの姿 - 変幻自在な数式変形。便利だが混乱の元凶 ← これを倒す！【変分下限と仲良くね】GM vol. 5 #219 #VRアカデミア",
+    "duration": 1974,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "生成モデルに潜入",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20260130"
+  },
+  {
+    "id": "FW2tEPyMc7A",
+    "url": "https://www.youtube.com/watch?v=FW2tEPyMc7A",
+    "title": "【生成モデル】Boltzmann Machine - 概要編 - エネルギー関数に情報を埋め込め！【黎明期を探訪しよう】GM vol. 6 #222 #VRアカデミア",
+    "duration": 2170,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "生成モデルに潜入",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20260313"
+  },
+  {
+    "id": "Yv5NQMLXZe4",
+    "url": "https://www.youtube.com/watch?v=Yv5NQMLXZe4",
+    "title": "【生成モデル】Boltzmann Machine - 学習編 - 統計力学で学習方法を導出【黎明期を探訪しよう】GM vol. 7 #224 #VRアカデミア",
+    "duration": 3175,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "生成モデルに潜入",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20260327"
+  },
+  {
+    "id": "ZWhOR26jge0",
+    "url": "https://www.youtube.com/watch?v=ZWhOR26jge0",
+    "title": "【生成モデル】Deep Belief Networks - 手書き数字生成に成功！　大変な学習もガチ解説【黎明期を探訪しよう】GM vol. 8 #226 #VRアカデミア",
+    "duration": 1943,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "生成モデルに潜入",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20260417"
+  },
+  {
+    "id": "wqmSkzDVKUE",
+    "url": "https://www.youtube.com/watch?v=wqmSkzDVKUE",
+    "title": "【生成モデル】VAE - 現代でも活用される基礎部品！【VAE】GM vol. 9 #228 #VRアカデミア",
+    "duration": 2201,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "生成モデルに潜入",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20260508"
+  },
+  {
+    "id": "PnwkEwccPEE",
+    "url": "https://www.youtube.com/watch?v=PnwkEwccPEE",
+    "title": "【生成モデル】GAN - めちゃシンプルなアイデアで超高品質生成が可能に！【GAN】GM vol. 10 #229 #VRアカデミア",
+    "duration": 1505,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "生成モデルに潜入",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20260522"
+  },
+  {
+    "id": "EiUx0AyyDMU",
+    "url": "https://www.youtube.com/watch?v=EiUx0AyyDMU",
+    "title": "【生成モデル】NICE - Jacobian を制御して最尤法で学習【Normalizing Flow】GM vol. 11 #231 #VRアカデミア",
+    "duration": 1957,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "生成モデルに潜入",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20260612"
+  },
+  {
+    "id": "BP8jnfFUD3E",
+    "url": "https://www.youtube.com/watch?v=BP8jnfFUD3E",
+    "title": "【生成モデル】拡散モデル - 非平衡統計力学にアイデアを得た、ノイズ除去の生成モデル！【Diffusion Models】GM vol. 12 #232 #VRアカデミア",
+    "duration": 2326,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "生成モデルに潜入",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20260626"
+  },
+  {
+    "id": "qecFyYS9qcI",
+    "url": "https://www.youtube.com/watch?v=qecFyYS9qcI",
+    "title": "【生成モデル】拡散モデルの学習 - あの計算も、数式の気持ちに寄り添えば分かる！【Diffusion Models】GM vol. 13 #234 #VRアカデミア",
+    "duration": 2998,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "生成モデルに潜入",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20260717"
+  },
+  {
+    "id": "btVMtIVRF-E",
+    "url": "https://www.youtube.com/watch?v=btVMtIVRF-E",
+    "title": "【生成モデル】PixelCNN - 自己回帰でピクセル予測で画像生成の初期モデル【Autoregressive】GM vol. 14 #236 #VRアカデミア",
+    "duration": 1084,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "生成モデルに潜入",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20260802"
+  },
+  {
+    "id": "N_DNVb97XFg",
+    "url": "https://www.youtube.com/watch?v=N_DNVb97XFg",
+    "title": "【生成モデル】RealNVP - 1次関数の単純さと可逆性をフル活用【Normalizing Flow】GM vol. 15 #238 #VRアカデミア",
+    "duration": 1542,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "生成モデルに潜入",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20260829"
+  },
+  {
+    "id": "-qmjI9wnvyQ",
+    "url": "https://www.youtube.com/watch?v=-qmjI9wnvyQ",
+    "title": "【生成モデル】Normalizing Flow - 識別の分布の表現力がボトルネックなのだ【Normalizing Flow】GM vol. 16 #240 #VRアカデミア",
+    "duration": 1318,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "生成モデルに潜入",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20261012"
+  },
+  {
+    "id": "pLTt6lTGRCI",
+    "url": "https://www.youtube.com/watch?v=pLTt6lTGRCI",
+    "title": "【生成モデル】最適輸送入門 - 距離を加味した確率分布の比較が KL divergence の限界を打ち破る！【Oitimal Transport】GM vol. 17 #242 #VRアカデミア",
+    "duration": 1513,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "生成モデルに潜入",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20261031"
+  },
+  {
+    "id": "HFpVEoYMwWk",
+    "url": "https://www.youtube.com/watch?v=HFpVEoYMwWk",
+    "title": "【生成モデル】Wasserstein GAN - GAN の学習困難性を打破！ with 最適輸送！【GAN】GM vol. 18 #245 #VRアカデミア",
+    "duration": 2710,
+    "requested_speaker": "AIcia Solid Project",
+    "requested_topic": "生成モデルに潜入",
+    "status": "pending",
+    "playlist_ids": [
+      "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
+    ],
+    "review": {
+      "caption_analysis": "pending",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0
+    },
+    "channel": "AIcia Solid Project",
+    "upload_date": "20261122"
   }
 ]

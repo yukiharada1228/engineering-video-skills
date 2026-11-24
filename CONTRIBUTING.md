@@ -21,5 +21,18 @@
 - `python3 scripts/validate.py` で配布物とリンクを検証する。
 - 一時ディレクトリへ `python3 scripts/install.py --target /tmp/my-video-skills --allow-drafts` で導入し、独立した参照を確認する。同じコマンドの再実行は既存を上書きせず停止すること。
 - 現実的な依頼でSkillを試し、判断が変わるか確認する。文章の一致をテストするだけで品質を証明しない。
-- 音声付き全編確認、誤認識の解消、重要な時刻と主張の照合、実務適用の検証が終わるまでDRAFT表示を維持する。
+- 字幕の精読、必要な映像での誤認識の解消、重要な時刻と主張の照合、実務適用の検証が終わるまでDRAFT表示を維持する。音声付き全編確認は必須条件ではなく、実施方法を正確に残す。
 - 正式化するときはSkillの状態、manifest、確認記録、導入スクリプトのdraft制御を一貫させて変更する。確認していない出典まで一括で確認済みにしない。
+
+## 再生リストを追加する
+
+```sh
+python3 scripts/playlists.py add --yt-dlp .venv/bin/yt-dlp --url 'https://www.youtube.com/playlist?list=PLAYLIST_ID' --topic 'シリーズ名' --speaker '講師名'
+python3 scripts/playlists.py fetch --yt-dlp .venv/bin/yt-dlp --workers 1
+# 動画本体も取得する場合
+python3 scripts/playlists.py fetch --yt-dlp .venv/bin/yt-dlp --media --workers 1
+python3 scripts/playlists.py merge
+python3 scripts/playlists.py report
+```
+
+動画IDで重複を除去し、同じ動画の複数リストへの所属を残す。`--id VIDEO_ID`は複数指定できる。再実行は取得済みの素材を再利用する。`merge`で取得状況だけを反映し、精読済みにはしない。内容確認後、動画ごとの`review.caption_analysis`と出典メモを更新する。未読動画を根拠にSkillを作成しない。取得中断や字幕欠落は`local/raw/<id>/download.log`を確認する。

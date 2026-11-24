@@ -7,7 +7,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--target', type=pathlib.Path, default=pathlib.Path(os.environ.get('CODEX_HOME', str(pathlib.Path.home() / '.codex'))) / 'skills')
     parser.add_argument('--skill', action='append', help='Select skill folder; repeatable')
-    parser.add_argument('--allow-drafts', action='store_true', help='Acknowledge incomplete audiovisual verification')
+    parser.add_argument('--allow-drafts', action='store_true', help='Acknowledge draft content and incomplete coverage')
     parser.add_argument('--list', action='store_true')
     args = parser.parse_args()
     available = {p.name: p for p in (ROOT / 'skills').iterdir() if p.is_dir() and (p / 'SKILL.md').is_file()}
@@ -15,7 +15,7 @@ def main():
         print('\n'.join(sorted(available)))
         return
     if not args.allow_drafts:
-        parser.error('These skills are drafts: full audiovisual review is incomplete. Pass --allow-drafts to install knowingly.')
+        parser.error('These skills are drafts: content validation and source coverage are incomplete. Pass --allow-drafts to install knowingly.')
     names = args.skill or sorted(available)
     if len(names) != len(set(names)):
         parser.error('Duplicate skill selection')

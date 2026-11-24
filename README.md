@@ -1,10 +1,10 @@
 # Engineering Video Skills
 
-日本語の技術講演12本から、設計・実装・改善の判断を助ける10個のAgent Skillsを整理するリポジトリ。独自に再構成した資料であり、登壇者による公式・監修済みのSkillsではありません。
+日本語の技術講演12本に基づく10個のAgent Skillsに、AIcia Solid Projectの数学・機械学習11再生リストを追加しています。独自に再構成した資料であり、登壇者による公式・監修済みのSkillsではありません。
 
-**現在はDRAFTです。** 全12本の動画本体と日本語自動字幕を取得し、字幕を読み、各動画から抽出した代表的な映像を確認しました。ただし、音声付きで全編を連続視聴した状態ではありません。「全部しっかり見る」という依頼の条件は未達です。完了を装わず、この点を各Skillと確認記録に残しています。
+**現在はDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
 
-動画の取得・字幕の機械処理と、人による音声・映像の全編確認を分けています。導入の検証が通っても内容確認が完了したことにはなりません。詳細は [確認記録](docs/REVIEW_STATUS.md)。
+今回追加した11リストは延べ196本、重複を除いて161本・約67時間です。全件の出典を登録し、字幕・本体の取得と内容の精読を進めています。先頭の「いろんな分析シリーズ」11本の字幕全文を精読し、6個のSkillに整理しました。先行確認したベイズ第1回と合わせて追加Skillは7個です。精読済みの動画だけを根拠にしています。**161本全体のSkill化は未完了です。** [数学シリーズ一覧と確認状況](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)を参照してください。
 
 ## 導入
 
@@ -44,6 +44,15 @@ python3 scripts/install.py --allow-drafts --target ~/.claude/skills --skill lega
 | [data-system-design](skills/data-system-design/SKILL.md) | データ量、整合性、技術選定 | りょうま DDIA紹介 |
 | [database-performance-diagnosis](skills/database-performance-diagnosis/SKILL.md) | 計測、EXPLAIN、Index、資源制約 | りょうま・ひろ |
 | [cors-diagnosis](skills/cors-diagnosis/SKILL.md) | Origin、OPTIONS、Headerの切り分け | りょうま CORS |
+| [factor-analysis-vs-pca](skills/factor-analysis-vs-pca/SKILL.md) | 潜在構造と線形圧縮の目的・評価の選択 | AIcia 因子分析と主成分分析の比較 |
+| [bayes-conditioning](skills/bayes-conditioning/SKILL.md) | 条件の向き、事前確率、尤度、正規化 | AIcia ベイズ統計 第1回 |
+| [gaussian-graphical-modeling](skills/gaussian-graphical-modeling/SKILL.md) | 偏相関、正規性、無向グラフの独立性 | AIcia グラフィカルモデリング |
+| [bayesian-network-assumptions](skills/bayesian-network-assumptions/SKILL.md) | DAG、条件付き分布、因果の仮定、時間 | AIcia ベイジアンネットワーク |
+| [sem-model-design](skills/sem-model-design/SKILL.md) | 潜在変数、測定、パス図、識別と適合 | AIcia SEM導入 |
+| [bayesian-latent-model-framing](skills/bayesian-latent-model-framing/SKILL.md) | 潜在特性の生成モデルとベイズ推定の計画 | AIcia 階層ベイズ導入 |
+| [quantification-method-selection](skills/quantification-method-selection/SKILL.md) | 数量化I〜IV類の選択、得点と図の解釈 | AIcia 数量化I〜IV類 |
+
+$factor-analysis-vs-pca は潜在構造の解釈と圧縮を選び分ける場面、$bayes-conditioning は逆確率の計算に使えます。
 
 使用例: `$legacy-tdd このハンドラーにテストがありません。既存動作を保護して仕様変更したいです。`
 
@@ -54,6 +63,7 @@ python3 scripts/install.py --allow-drafts --target ~/.claude/skills --skill lega
 ```text
 skills/<name>/SKILL.md           判断・実行手順
 skills/<name>/references/       同梱する出典メモ
+sources/playlists.json          シリーズ別一覧・重複する所属
 sources/videos.json             URL、取得タイトル、尺、元の指定
 sources/notes/<video-id>.md      独自メモ、時刻リンク、限界
 scripts/                        取得、追加、検証、導入

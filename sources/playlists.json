@@ -1,0 +1,1266 @@
+[
+  {
+    "id": "PLhDAH9aTfnxJGiLwq2CRS87J51ZPU5IEM",
+    "requested_topic": "いろんな分析シリーズ",
+    "url": "https://www.youtube.com/playlist?list=PLhDAH9aTfnxJGiLwq2CRS87J51ZPU5IEM",
+    "title": "いろんな分析シリーズ",
+    "entries": [
+      {
+        "id": "ZJfytzsqI1o",
+        "title": "[Inferring structure from correlation] Understanding the principles of factor analysis [Various A...",
+        "duration": 1283,
+        "availability": null
+      },
+      {
+        "id": "mMmTHoZKWTI",
+        "title": "[Compressing Information with Correlation] Understanding the Mindset of Principal Component Analy...",
+        "duration": 1489,
+        "availability": null
+      },
+      {
+        "id": "M6wCZCv28EQ",
+        "title": "[No More Confusion] What’s the Difference Between Factor Analysis and Principal Component Analysi...",
+        "duration": 1082,
+        "availability": null
+      },
+      {
+        "id": "hh_KPDZ1D2Y",
+        "title": "[Spot Fake Correlations!] Understanding Variable Relationships with Graphical Modeling [Various A...",
+        "duration": 1905,
+        "availability": null
+      },
+      {
+        "id": "knCbMFQJXxY",
+        "title": "【因果を利用した分析】ベイジアンネットワークで見る変数の因果関係【いろんな分析 vol. 5 】 #060 #VRアカデミア",
+        "duration": 1652,
+        "availability": null
+      },
+      {
+        "id": "GCuT6NY4ins",
+        "title": "【潜在変数の関係を探る】構造方程式モデリング - 実応用の豊富な基礎分析なのです【いろんな分析 vol. 6 】 #063 #VRアカデミア",
+        "duration": 1504,
+        "availability": null
+      },
+      {
+        "id": "DOnSapmaev4",
+        "title": "[Assume Structure → Estimate Essence] Hierarchical Bayesian Modeling - Introduction with Practica...",
+        "duration": 1528,
+        "availability": null
+      },
+      {
+        "id": "ry63Qw5S69k",
+        "title": "【質的変数の数値化】数量化I類とその数式 - カテゴリ変数を反応に合わせて数値化する【いろんな分析 vol. 8 】 #071 #VRアカデミア #またの名をカテゴリ変数の回帰分析",
+        "duration": 1075,
+        "availability": null
+      },
+      {
+        "id": "gqrrsAxM3r0",
+        "title": "[Quantifying Qualitative Variables] Quantification II and its Formulas - A Technique for Vectoriz...",
+        "duration": 1704,
+        "availability": null
+      },
+      {
+        "id": "SfUtRvsjcqs",
+        "title": "【数量化理論】数量化III類とその数式 - 反応データからカテゴリ変数をベクトル化する技術【いろんな分析 vol. 10 】 #074 #VRアカデミア",
+        "duration": 1833,
+        "availability": null
+      },
+      {
+        "id": "xSoAy0wXu8s",
+        "title": "【数量化理論】数量化IV類とその数式 - 類似度データからベクトルデータを復元する技術【いろんな分析 vol. 11 】 #075 #VRアカデミア",
+        "duration": 1017,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+    "requested_topic": "Deep Learning の世界",
+    "url": "https://www.youtube.com/playlist?list=PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
+    "title": "Deep Learning の世界",
+    "entries": [
+      {
+        "id": "SyWwoMpP_P4",
+        "title": "[Deep Learning] Deep Learning is a Function Approximator [The World of Deep Learning vol. 1] #050...",
+        "duration": 530,
+        "availability": null
+      },
+      {
+        "id": "RLlTmbyJORM",
+        "title": "【深層学習】学習 - なぜ必要なのか？何をするのか？【ディープラーニングの世界 vol. 2 】 #052 #VRアカデミア #DeepLearning",
+        "duration": 1025,
+        "availability": null
+      },
+      {
+        "id": "Mw4j4yPsFtg",
+        "title": "[Deep Learning] Functions - Why Does \"Depth\" Create AI? [The World of Deep Learning Vol. 3] #054 ...",
+        "duration": 1286,
+        "availability": null
+      },
+      {
+        "id": "FYDJ439Va_Y",
+        "title": "[Deep Learning] Fully Connected Layers - The Most Important Component [The World of Deep Learning...",
+        "duration": 1081,
+        "availability": null
+      },
+      {
+        "id": "vU-JfZNBdYU",
+        "title": "[Deep Learning] Can you explain the true meaning of convolutional layers? [The World of Deep Lear...",
+        "duration": 1460,
+        "availability": null
+      },
+      {
+        "id": "MLixg9K6oeU",
+        "title": "[Deep Learning] Pooling Layers - Simple Yet Crucial Layers [The World of Deep Learning Vol. 6] #0...",
+        "duration": 600,
+        "availability": null
+      },
+      {
+        "id": "GsofrxoAsow",
+        "title": "【深層学習】CNN 実装してみた【ディープラーニングの世界 vol. 7 】 #059 #VRアカデミア #DeepLearning",
+        "duration": 565,
+        "availability": null
+      },
+      {
+        "id": "NJdrYvYgaPM",
+        "title": "[Deep Learning] A Thorough Explanation of RNN! [The World of Deep Learning Vol. 8] #062 #VRAcadem...",
+        "duration": 978,
+        "availability": null
+      },
+      {
+        "id": "IcCIu5Gx6uA",
+        "title": "[Deep Learning] Three Ways to Use RNNs - Overcoming the Confusion Points of RNNs! [The World of D...",
+        "duration": 752,
+        "availability": null
+      },
+      {
+        "id": "K8ktkhAEuLM",
+        "title": "[Deep Learning] GRU - An Attempt to Give RNN Memory, Part 1 [The World of Deep Learning, Vol. 10]...",
+        "duration": 1041,
+        "availability": null
+      },
+      {
+        "id": "oxygME2UBFc",
+        "title": "[Deep Learning] LSTM: Giving RNNs a Memory, Part 2 [The World of Deep Learning Vol. 11] #067 #VRA...",
+        "duration": 1577,
+        "availability": null
+      },
+      {
+        "id": "O1PCh_aaprE",
+        "title": "【深層学習】bi-LSTM - 前後の文脈を利用する Recurrent layer【ディープラーニングの世界 vol. 12 】 #070 #VRアカデミア #DeepLearning",
+        "duration": 436,
+        "availability": null
+      },
+      {
+        "id": "-tWolA2WvFI",
+        "title": "【深層学習】CNN紹介 \"LeNet\" 1990年代に活躍したCNN【ディープラーニングの世界 vol. 13 】 #076 #VRアカデミア #DeepLearning",
+        "duration": 1073,
+        "availability": null
+      },
+      {
+        "id": "KebUnMbOGU8",
+        "title": "[Deep Learning] Introducing CNN \"AlexNet,\" the model that revolutionized image processing when it...",
+        "duration": 996,
+        "availability": null
+      },
+      {
+        "id": "p-SflGf3m2Y",
+        "title": "【深層学習】CNN紹介 \"GoogLeNet\" ILSVRC2014をInceptionで制したモデル【ディープラーニングの世界 vol. 15】#078 #VRアカデミア #DeepLearning",
+        "duration": 1490,
+        "availability": null
+      },
+      {
+        "id": "IANRZujgLT8",
+        "title": "【深層学習】 CNN 紹介 \"VGGNet\" シンプルで強い転移学習の味方【ディープラーニングの世界 vol. 16】#079 #VRアカデミア #DeepLearning",
+        "duration": 603,
+        "availability": null
+      },
+      {
+        "id": "WslQrSO94qE",
+        "title": "【深層学習】 CNN 紹介 \"ResNet\" 言わずとしれた CNN の標準技術が登場！【ディープラーニングの世界 vol. 17】#080 #VRアカデミア #DeepLearning",
+        "duration": 1481,
+        "availability": null
+      },
+      {
+        "id": "9KOb-_oy45g",
+        "title": "【深層学習】 CNN 紹介 \"Xception\" 大胆仮説でパラメタ削減と汎化を達成【ディープラーニングの世界 vol. 18】#081 #VRアカデミア #DeepLearning",
+        "duration": 1055,
+        "availability": null
+      },
+      {
+        "id": "vDL3Ivtef0U",
+        "title": "[Deep Learning] SENet - Improving Performance with \"Compressed Excitation Mechanism\" [The World o...",
+        "duration": 1415,
+        "availability": null
+      },
+      {
+        "id": "__-vWa8jyVc",
+        "title": "[Deep Learning] RNNLM - RNNs that revolutionized natural language processing [The World of Deep L...",
+        "duration": 1275,
+        "availability": null
+      },
+      {
+        "id": "0CXCqxQAKKQ",
+        "title": "[Deep Learning] word2vec - How Machines Understand Word Meaning [The World of Deep Learning vol. ...",
+        "duration": 2212,
+        "availability": null
+      },
+      {
+        "id": "jlmt4nY0-o0",
+        "title": "【深層学習】word2vec の数理 - なぜ単語の計算が可能なのか【ディープラーニングの世界 vol. 22】#090 #VRアカデミア #DeepLearning",
+        "duration": 1237,
+        "availability": null
+      },
+      {
+        "id": "lJocgM6Pa18",
+        "title": "【深層学習】doc2vec - 文章の意味を機械が理解する仕組み【ディープラーニングの世界 vol. 23】#093 #VRアカデミア #DeepLearning",
+        "duration": 1199,
+        "availability": null
+      },
+      {
+        "id": "bPdyuIebXWM",
+        "title": "[Deep Learning] Attention - A mechanism for attention that can be applied to all domains and achi...",
+        "duration": 2197,
+        "availability": null
+      },
+      {
+        "id": "3YUq_wTOo68",
+        "title": "【深層学習】fasttext - 単語の内部構造を利用した版 word2vec 【ディープラーニングの世界 vol. 25】#097 #VRアカデミア #DeepLearning",
+        "duration": 1225,
+        "availability": null
+      },
+      {
+        "id": "AByKltWQMl8",
+        "title": "[Deep Learning] GNMT - Explaining the Tech Behind Google Translate (2016) [The World of Deep Lear...",
+        "duration": 2579,
+        "availability": null
+      },
+      {
+        "id": "gnnnB3gd_0U",
+        "title": "【深層学習】SCDV - 文章ベクトルをソフトクラスタとスパース化で精度アップ！【ディープラーニングの世界 vol. 27】#104 #VRアカデミア #DeepLearning",
+        "duration": 1439,
+        "availability": null
+      },
+      {
+        "id": "50XvMaWhiTY",
+        "title": "【深層学習】Transformer - Multi-Head Attentionを理解してやろうじゃないの【ディープラーニングの世界vol.28】#106 #VRアカデミア #DeepLearning",
+        "duration": 2375,
+        "availability": null
+      },
+      {
+        "id": "FFoLqib6u-0",
+        "title": "[Deep Learning] Transformer and Multi-Head Attention for Busy People [The World of Deep Learning ...",
+        "duration": 418,
+        "availability": null
+      },
+      {
+        "id": "hMrOcH5dcGM",
+        "title": "【深層学習】ELMo - 複数粒度の文脈情報を持つ単語ベクトルで広範囲のタスク性能改善【ディープラーニングの世界vol.30】#108 #VRアカデミア #DeepLearning",
+        "duration": 620,
+        "availability": null
+      },
+      {
+        "id": "wDXPXgn5hX4",
+        "title": "[Deep Learning] GPT - The Legend Begins: The Paradigm Shift of Pre-training and Fine-tuning [The ...",
+        "duration": 1530,
+        "availability": null
+      },
+      {
+        "id": "IaTCGRL41_k",
+        "title": "[Deep Learning] BERT - A Must-Know for Practitioners: The NLP Model Widely Applied in the Real Wo...",
+        "duration": 1856,
+        "availability": null
+      },
+      {
+        "id": "3BUk7mtf10M",
+        "title": "[Deep Learning] GPT-2 - The Model That Showed the Potential of Large-Scale Language Modeling and ...",
+        "duration": 1330,
+        "availability": null
+      },
+      {
+        "id": "AhEb8kICwIQ",
+        "title": "[Deep Learning] XLNet Part 1 - Improved BERT pre-training for better performance [The World of De...",
+        "duration": 1433,
+        "availability": null
+      },
+      {
+        "id": "tG-WI9qMluE",
+        "title": "[Deep Learning] XLNet Part 2 - Understanding the Differences Between Pre-training and Inference M...",
+        "duration": 765,
+        "availability": null
+      },
+      {
+        "id": "T7nbrIJtYlE",
+        "title": "【深層学習】RoBERTa - データと学習方法だけで XLNet を超えたモデル【ディープラーニングの世界vol.35】#118 #VRアカデミア #DeepLearning",
+        "duration": 528,
+        "availability": null
+      },
+      {
+        "id": "du-hz9SVjj8",
+        "title": "[Deep Learning] ALBERT - A lightweight version of BERT! New possibilities of Multi-Head Attention...",
+        "duration": 1218,
+        "availability": null
+      },
+      {
+        "id": "-x08lNz3Qfo",
+        "title": "【深層学習】T5 - 入出力をテキストにする Transformer の新利用法【ディープラーニングの世界vol.37】#122 #VRアカデミア #DeepLearning",
+        "duration": 1594,
+        "availability": null
+      },
+      {
+        "id": "n1QYofU3_hY",
+        "title": "【深層学習】Scaling Law - 大きい Transformer は強い【ディープラーニングの世界vol.38】#123 #VRアカデミア #DeepLearning",
+        "duration": 1326,
+        "availability": null
+      },
+      {
+        "id": "CBZWzQVcXE4",
+        "title": "【深層学習】GPT-3 ①-1 モデルと Sparse Transformer について【ディープラーニングの世界vol.39】#124 #VRアカデミア #DeepLearning",
+        "duration": 1049,
+        "availability": null
+      },
+      {
+        "id": "hMQG-oF9pgw",
+        "title": "【深層学習】GPT-3 ①-2 追加学習なしでタスクに対応する仕組み【ディープラーニングの世界vol.39-2】#125 #VRアカデミア #DeepLearning",
+        "duration": 1182,
+        "availability": null
+      },
+      {
+        "id": "-rI5n5M8oSg",
+        "title": "【深層学習】GPT-3 ② 限界と今後の研究テーマ【ディープラーニングの世界vol.40】#126 #VRアカデミア #DeepLearning",
+        "duration": 1025,
+        "availability": null
+      },
+      {
+        "id": "szY-gk3ANdU",
+        "title": "【深層学習】GPT-3 ③ 社会的影響編 - AIを誤用しないために【ディープラーニングの世界vol.41】#127 #VRアカデミア #DeepLearning",
+        "duration": 1024,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq",
+    "requested_topic": "数量化理論",
+    "url": "https://www.youtube.com/playlist?list=PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq",
+    "title": "数量化理論",
+    "entries": [
+      {
+        "id": "ry63Qw5S69k",
+        "title": "【質的変数の数値化】数量化I類とその数式 - カテゴリ変数を反応に合わせて数値化する【いろんな分析 vol. 8 】 #071 #VRアカデミア #またの名をカテゴリ変数の回帰分析",
+        "duration": 1075,
+        "availability": null
+      },
+      {
+        "id": "gqrrsAxM3r0",
+        "title": "[Quantifying Qualitative Variables] Quantification II and its Formulas - A Technique for Vectoriz...",
+        "duration": 1704,
+        "availability": null
+      },
+      {
+        "id": "SfUtRvsjcqs",
+        "title": "【数量化理論】数量化III類とその数式 - 反応データからカテゴリ変数をベクトル化する技術【いろんな分析 vol. 10 】 #074 #VRアカデミア",
+        "duration": 1833,
+        "availability": null
+      },
+      {
+        "id": "xSoAy0wXu8s",
+        "title": "【数量化理論】数量化IV類とその数式 - 類似度データからベクトルデータを復元する技術【いろんな分析 vol. 11 】 #075 #VRアカデミア",
+        "duration": 1017,
+        "availability": null
+      },
+      {
+        "id": "2-E4XiHQEcM",
+        "title": "[Lagrange's method of undetermined multipliers] Can you explain the meaning of that calculation? ...",
+        "duration": 1922,
+        "availability": null
+      },
+      {
+        "id": "7gy5jplHExI",
+        "title": "【数量化II類の数理①】データの行列表現と共分散計算【数量化理論 - 数理編 vol. 1】 #099 #VRアカデミア",
+        "duration": 1868,
+        "availability": null
+      },
+      {
+        "id": "XjirFbccIkQ",
+        "title": "【数量化II類の数理②】実践！ Lagrange の未定乗数法と固有値・固有ベクトル【数量化理論 - 数理編 vol. 2】 #100 #VRアカデミア",
+        "duration": 1099,
+        "availability": null
+      },
+      {
+        "id": "aXx9LScCHzY",
+        "title": "【数量化II類の数理③】対称行列を直交行列で対角化する←どういう意味？【数量化理論 - 数理編 vol. 3】 #101 #VRアカデミア",
+        "duration": 1642,
+        "availability": null
+      },
+      {
+        "id": "GCPEMJe6epY",
+        "title": "【数量化II類の数理④】謎の固有値問題は正規化後の比率最大化なのだ【数量化理論 - 数理編 vol. 4】 #102 #VRアカデミア",
+        "duration": 1410,
+        "availability": null
+      },
+      {
+        "id": "49-dUOnzyTo",
+        "title": "[Quantification Theory III Mathematics ①] Calculating the correlation coefficient from a preferen...",
+        "duration": 1577,
+        "availability": null
+      },
+      {
+        "id": "Adm9vv61mjg",
+        "title": "【数量化III類の数理②】Lagrange の未定乗数法による最適化【数量化理論 - 数理編 vol. 6】 #117 #VRアカデミア",
+        "duration": 1192,
+        "availability": null
+      },
+      {
+        "id": "dWSdlX8-YMc",
+        "title": "【数量化III類の数理③】特異値分解とはなにか【数量化理論 - 数理編 vol. 7】 #120 #VRアカデミア",
+        "duration": 1517,
+        "availability": null
+      },
+      {
+        "id": "pAOV6RWt-xM",
+        "title": "【数量化III類の数理④】謎の固有値問題は特異値分解による往復移動なのだ【数量化理論 - 数理編 vol. 8】 #121 #VRアカデミア",
+        "duration": 1619,
+        "availability": null
+      },
+      {
+        "id": "NjS6-tleDX0",
+        "title": "【数量化IV類の数理】対称行列を直交行列で対角化するだけです【数量化理論 - 数理編 vol. 9】 #128 #VRアカデミア",
+        "duration": 1153,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLhDAH9aTfnxIU4Hd1G1UdIVzHpgKfyEnw",
+    "requested_topic": "ベイズ統計",
+    "url": "https://www.youtube.com/playlist?list=PLhDAH9aTfnxIU4Hd1G1UdIVzHpgKfyEnw",
+    "title": "ベイズ統計",
+    "entries": [
+      {
+        "id": "mX_NpDD7wwg",
+        "title": "【ベイズ統計その①】条件付き確率と Bayes の定理【時間の流れを意識せよ！】 #VRアカデミア #014",
+        "duration": 882,
+        "availability": null
+      },
+      {
+        "id": "5iSZqYh9wOs",
+        "title": "[Bayesian Statistics Part 2] This estimate is the most likely one, they say...! [All About Maximu...",
+        "duration": 1052,
+        "availability": null
+      },
+      {
+        "id": "I3le5FVPcnw",
+        "title": "[Bayesian Statistics Part 3] The Easiest to Understand Bayesian Estimation in the Universe [Serio...",
+        "duration": 2269,
+        "availability": null
+      },
+      {
+        "id": "S9sDKg5hWsk",
+        "title": "[Bayesian Statistics 4] The Intuition Behind Bayesian Estimation, Exponential Families, and Conju...",
+        "duration": 1030,
+        "availability": null
+      },
+      {
+        "id": "dfrZ0cBjPbs",
+        "title": "[Bayesian Statistics 5] Bayes' Theorem and the Logic Behind Bayesian Statistics [Are You Bayesian...",
+        "duration": 989,
+        "availability": null
+      },
+      {
+        "id": "UjhB_qL0eLY",
+        "title": "[Bayesian Statistics 6] Final Episode! Hierarchical Bayes and MCMC [Let's do this] #VRAcademia #021",
+        "duration": 1351,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR",
+    "requested_topic": "自然言語処理シリーズ",
+    "url": "https://www.youtube.com/playlist?list=PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR",
+    "title": "自然言語処理シリーズ",
+    "entries": [
+      {
+        "id": "nsEbfO3U2pY",
+        "title": "【自然言語処理】tf-idf 単語の情報量を加味した類似度分析【Elasticsearch への道①】#084 #VRアカデミア",
+        "duration": 1011,
+        "availability": null
+      },
+      {
+        "id": "_HSOX0oh2ns",
+        "title": "[Natural Language Processing] BM25 - Practical Similarity Analysis of an Evolution of tf-idf [The...",
+        "duration": 1419,
+        "availability": null
+      },
+      {
+        "id": "V7WVdlUSOco",
+        "title": "[Natural Language Processing] Elasticsearch Thorough Explanation - Scoring Logic [The Road to Ela...",
+        "duration": 1154,
+        "availability": null
+      },
+      {
+        "id": "__-vWa8jyVc",
+        "title": "[Deep Learning] RNNLM - RNNs that revolutionized natural language processing [The World of Deep L...",
+        "duration": 1275,
+        "availability": null
+      },
+      {
+        "id": "0CXCqxQAKKQ",
+        "title": "[Deep Learning] word2vec - How Machines Understand Word Meaning [The World of Deep Learning vol. ...",
+        "duration": 2212,
+        "availability": null
+      },
+      {
+        "id": "jlmt4nY0-o0",
+        "title": "【深層学習】word2vec の数理 - なぜ単語の計算が可能なのか【ディープラーニングの世界 vol. 22】#090 #VRアカデミア #DeepLearning",
+        "duration": 1237,
+        "availability": null
+      },
+      {
+        "id": "lJocgM6Pa18",
+        "title": "【深層学習】doc2vec - 文章の意味を機械が理解する仕組み【ディープラーニングの世界 vol. 23】#093 #VRアカデミア #DeepLearning",
+        "duration": 1199,
+        "availability": null
+      },
+      {
+        "id": "bPdyuIebXWM",
+        "title": "[Deep Learning] Attention - A mechanism for attention that can be applied to all domains and achi...",
+        "duration": 2197,
+        "availability": null
+      },
+      {
+        "id": "3YUq_wTOo68",
+        "title": "【深層学習】fasttext - 単語の内部構造を利用した版 word2vec 【ディープラーニングの世界 vol. 25】#097 #VRアカデミア #DeepLearning",
+        "duration": 1225,
+        "availability": null
+      },
+      {
+        "id": "AByKltWQMl8",
+        "title": "[Deep Learning] GNMT - Explaining the Tech Behind Google Translate (2016) [The World of Deep Lear...",
+        "duration": 2579,
+        "availability": null
+      },
+      {
+        "id": "gnnnB3gd_0U",
+        "title": "【深層学習】SCDV - 文章ベクトルをソフトクラスタとスパース化で精度アップ！【ディープラーニングの世界 vol. 27】#104 #VRアカデミア #DeepLearning",
+        "duration": 1439,
+        "availability": null
+      },
+      {
+        "id": "aZJAizFSTWg",
+        "title": "[Natural Language Processing] BLEU - What is the definition? What does it mean? What is it used f...",
+        "duration": 1360,
+        "availability": null
+      },
+      {
+        "id": "50XvMaWhiTY",
+        "title": "【深層学習】Transformer - Multi-Head Attentionを理解してやろうじゃないの【ディープラーニングの世界vol.28】#106 #VRアカデミア #DeepLearning",
+        "duration": 2375,
+        "availability": null
+      },
+      {
+        "id": "FFoLqib6u-0",
+        "title": "[Deep Learning] Transformer and Multi-Head Attention for Busy People [The World of Deep Learning ...",
+        "duration": 418,
+        "availability": null
+      },
+      {
+        "id": "hMrOcH5dcGM",
+        "title": "【深層学習】ELMo - 複数粒度の文脈情報を持つ単語ベクトルで広範囲のタスク性能改善【ディープラーニングの世界vol.30】#108 #VRアカデミア #DeepLearning",
+        "duration": 620,
+        "availability": null
+      },
+      {
+        "id": "wDXPXgn5hX4",
+        "title": "[Deep Learning] GPT - The Legend Begins: The Paradigm Shift of Pre-training and Fine-tuning [The ...",
+        "duration": 1530,
+        "availability": null
+      },
+      {
+        "id": "IaTCGRL41_k",
+        "title": "[Deep Learning] BERT - A Must-Know for Practitioners: The NLP Model Widely Applied in the Real Wo...",
+        "duration": 1856,
+        "availability": null
+      },
+      {
+        "id": "3BUk7mtf10M",
+        "title": "[Deep Learning] GPT-2 - The Model That Showed the Potential of Large-Scale Language Modeling and ...",
+        "duration": 1330,
+        "availability": null
+      },
+      {
+        "id": "AhEb8kICwIQ",
+        "title": "[Deep Learning] XLNet Part 1 - Improved BERT pre-training for better performance [The World of De...",
+        "duration": 1433,
+        "availability": null
+      },
+      {
+        "id": "tG-WI9qMluE",
+        "title": "[Deep Learning] XLNet Part 2 - Understanding the Differences Between Pre-training and Inference M...",
+        "duration": 765,
+        "availability": null
+      },
+      {
+        "id": "T7nbrIJtYlE",
+        "title": "【深層学習】RoBERTa - データと学習方法だけで XLNet を超えたモデル【ディープラーニングの世界vol.35】#118 #VRアカデミア #DeepLearning",
+        "duration": 528,
+        "availability": null
+      },
+      {
+        "id": "du-hz9SVjj8",
+        "title": "[Deep Learning] ALBERT - A lightweight version of BERT! New possibilities of Multi-Head Attention...",
+        "duration": 1218,
+        "availability": null
+      },
+      {
+        "id": "-x08lNz3Qfo",
+        "title": "【深層学習】T5 - 入出力をテキストにする Transformer の新利用法【ディープラーニングの世界vol.37】#122 #VRアカデミア #DeepLearning",
+        "duration": 1594,
+        "availability": null
+      },
+      {
+        "id": "n1QYofU3_hY",
+        "title": "【深層学習】Scaling Law - 大きい Transformer は強い【ディープラーニングの世界vol.38】#123 #VRアカデミア #DeepLearning",
+        "duration": 1326,
+        "availability": null
+      },
+      {
+        "id": "CBZWzQVcXE4",
+        "title": "【深層学習】GPT-3 ①-1 モデルと Sparse Transformer について【ディープラーニングの世界vol.39】#124 #VRアカデミア #DeepLearning",
+        "duration": 1049,
+        "availability": null
+      },
+      {
+        "id": "hMQG-oF9pgw",
+        "title": "【深層学習】GPT-3 ①-2 追加学習なしでタスクに対応する仕組み【ディープラーニングの世界vol.39-2】#125 #VRアカデミア #DeepLearning",
+        "duration": 1182,
+        "availability": null
+      },
+      {
+        "id": "-rI5n5M8oSg",
+        "title": "【深層学習】GPT-3 ② 限界と今後の研究テーマ【ディープラーニングの世界vol.40】#126 #VRアカデミア #DeepLearning",
+        "duration": 1025,
+        "availability": null
+      },
+      {
+        "id": "szY-gk3ANdU",
+        "title": "【深層学習】GPT-3 ③ 社会的影響編 - AIを誤用しないために【ディープラーニングの世界vol.41】#127 #VRアカデミア #DeepLearning",
+        "duration": 1024,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLhDAH9aTfnxIhf-iRKYTVOSXPqDGgfRFP",
+    "requested_topic": "確率微分方程式",
+    "url": "https://www.youtube.com/playlist?list=PLhDAH9aTfnxIhf-iRKYTVOSXPqDGgfRFP",
+    "title": "確率微分方程式",
+    "entries": [
+      {
+        "id": "NE1W0wJH8q8",
+        "title": "[The Road to the Black-Scholes Equation ①] Random Walk and Brownian Motion [Basics of Stochastic ...",
+        "duration": 2214,
+        "availability": null
+      },
+      {
+        "id": "3rtFlKhGj3c",
+        "title": "[The Road to the Black-Scholes Equation ②] The Fundamental Difference Between Stochastic Differen...",
+        "duration": 1875,
+        "availability": null
+      },
+      {
+        "id": "X2f1VsGCdDE",
+        "title": "【ブラックショールズ方程式への道③】伊藤積分【確率微分方程式の基礎】 #VRアカデミア #041",
+        "duration": 2766,
+        "availability": null
+      },
+      {
+        "id": "mrExmReKrcM",
+        "title": "【ブラックショールズ方程式への道④】伊藤の公式【確率微分方程式の基礎】 #VRアカデミア #042",
+        "duration": 1950,
+        "availability": null
+      },
+      {
+        "id": "HHOyFzn6NZ0",
+        "title": "【ブラックショールズ方程式への道⑤】ブラック=ショールズ方程式の導出【確率微分方程式の基礎】 #VRアカデミア #043",
+        "duration": 2093,
+        "availability": null
+      },
+      {
+        "id": "CFrochh5UOg",
+        "title": "【ブラックショールズ方程式への道⑤-2】ブラック=ショールズ方程式の解法【確率微分方程式の基礎】 #VRアカデミア #044",
+        "duration": 2551,
+        "availability": null
+      },
+      {
+        "id": "H1UmUtppWg8",
+        "title": "【ブラックショールズ方程式への道⑥】伊藤の公式のこころを理解する【確率微分方程式の基礎】#VRアカデミア #045",
+        "duration": 1664,
+        "availability": null
+      },
+      {
+        "id": "PrYPWD8nEmI",
+        "title": "【ブラックショールズ方程式への道⑦】Dive into 伊藤積分【確率微分方程式の基礎】#VRアカデミア #047",
+        "duration": 1600,
+        "availability": null
+      },
+      {
+        "id": "_XwVB11x034",
+        "title": "【ブラックショールズ方程式への道⑦-2】さいごの伊藤積分【確率微分方程式の基礎】#VRアカデミア #048",
+        "duration": 1298,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLhDAH9aTfnxJV9Az0hJs0Ralu2N81mO8R",
+    "requested_topic": "時系列分析",
+    "url": "https://www.youtube.com/playlist?list=PLhDAH9aTfnxJV9Az0hJs0Ralu2N81mO8R",
+    "title": "時系列分析",
+    "entries": [
+      {
+        "id": "d0EGcXZlpJ4",
+        "title": "【時系列分析①】漸化式と線型代数その1【特性方程式の謎を解く！】 #VRアカデミア #023",
+        "duration": 1662,
+        "availability": null
+      },
+      {
+        "id": "P_204LIcsFk",
+        "title": "【時系列分析②】漸化式と線型代数その2  ~固有値、固有ベクトル、対角化を攻略！~【めざせ線型代数マスター！】 #VRアカデミア #024",
+        "duration": 1886,
+        "availability": null
+      },
+      {
+        "id": "Ja7OZzu1s7w",
+        "title": "【時系列分析③】ARMA過程と誤差項の意味【ついに時系列の始まり！】 #VRアカデミア #033",
+        "duration": 1506,
+        "availability": null
+      },
+      {
+        "id": "fTql4nO8Dnw",
+        "title": "[Time Series Analysis ④] VAR Process and Causality [Granger Causal Test] #VRAcademia #036",
+        "duration": 1572,
+        "availability": null
+      },
+      {
+        "id": "e3bcZQzSuIc",
+        "title": "【時系列分析⑤】インパルス応答関数を用いて時系列データの関係を定量的に求める #VRアカデミア #038",
+        "duration": 1776,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1",
+    "requested_topic": "線型代数つまみぐい",
+    "url": "https://www.youtube.com/playlist?list=PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1",
+    "title": "線型代数つまみぐい",
+    "entries": [
+      {
+        "id": "d0EGcXZlpJ4",
+        "title": "【時系列分析①】漸化式と線型代数その1【特性方程式の謎を解く！】 #VRアカデミア #023",
+        "duration": 1662,
+        "availability": null
+      },
+      {
+        "id": "P_204LIcsFk",
+        "title": "【時系列分析②】漸化式と線型代数その2  ~固有値、固有ベクトル、対角化を攻略！~【めざせ線型代数マスター！】 #VRアカデミア #024",
+        "duration": 1886,
+        "availability": null
+      },
+      {
+        "id": "7gy5jplHExI",
+        "title": "【数量化II類の数理①】データの行列表現と共分散計算【数量化理論 - 数理編 vol. 1】 #099 #VRアカデミア",
+        "duration": 1868,
+        "availability": null
+      },
+      {
+        "id": "XjirFbccIkQ",
+        "title": "【数量化II類の数理②】実践！ Lagrange の未定乗数法と固有値・固有ベクトル【数量化理論 - 数理編 vol. 2】 #100 #VRアカデミア",
+        "duration": 1099,
+        "availability": null
+      },
+      {
+        "id": "aXx9LScCHzY",
+        "title": "【数量化II類の数理③】対称行列を直交行列で対角化する←どういう意味？【数量化理論 - 数理編 vol. 3】 #101 #VRアカデミア",
+        "duration": 1642,
+        "availability": null
+      },
+      {
+        "id": "GCPEMJe6epY",
+        "title": "【数量化II類の数理④】謎の固有値問題は正規化後の比率最大化なのだ【数量化理論 - 数理編 vol. 4】 #102 #VRアカデミア",
+        "duration": 1410,
+        "availability": null
+      },
+      {
+        "id": "xM_fYlreWCU",
+        "title": "【行列の積の意味】行列とベクトルの積は電車の乗り継ぎ【行列②行列とベクトルの積】 #131 #VRアカデミア #線型代数入門",
+        "duration": 652,
+        "availability": null
+      },
+      {
+        "id": "eZWh8jMSlZM",
+        "title": "[Ax is an Inner Product] From the Perspective of Deep Learning and Mathematical Statistics [Matri...",
+        "duration": 508,
+        "availability": null
+      },
+      {
+        "id": "Sw9ph4465dg",
+        "title": "[Inverse Matrix ① Strategy!] The inverse matrix returns the vertical vector to 1 [Matrix ④ Basic ...",
+        "duration": 982,
+        "availability": null
+      },
+      {
+        "id": "5dJAh9EzpV0",
+        "title": "[Inverse Matrices Part 2] Inverse Matrices Are for Component Extraction [Matrices Part 5: The Ess...",
+        "duration": 1026,
+        "availability": null
+      },
+      {
+        "id": "2FHmdkEl-jQ",
+        "title": "[Diagonalization ①] Diagonalization is a Technique for Representing Transformations [Matrices ⑥ D...",
+        "duration": 1562,
+        "availability": null
+      },
+      {
+        "id": "G_5qattH6Bw",
+        "title": "[Diagonalization②] A is pi multiplied by λi - After philosophy, let's learn calculations [Matrix⑦...",
+        "duration": 737,
+        "availability": null
+      },
+      {
+        "id": "wVipLySksnE",
+        "title": "[Linear Algebra Series Begins!] Understanding Matrices Starts Here! [Matrices ① Where Do Unit Vec...",
+        "duration": 689,
+        "availability": null
+      },
+      {
+        "id": "F1UcwlLfcfk",
+        "title": "【対称行列の対角化⑥】準備はできた！数式の意味を正面から捉える！【行列19対称行列の対角化の数式④】 #160 #VRアカデミア #線型代数入門",
+        "duration": 1290,
+        "availability": null
+      },
+      {
+        "id": "sLAmM48R20k",
+        "title": "【線形代数】対称行列の直交行列での対角化の証明 - 2次関数を直交した奴らに分解するよ。幾何と代数と解析全部登場！【行列22証明】 #169 #VRアカデミア #線型代数入門",
+        "duration": 2240,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR",
+    "requested_topic": "強化学習の探検",
+    "url": "https://www.youtube.com/playlist?list=PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR",
+    "title": "強化学習の探検",
+    "entries": [
+      {
+        "id": "jwHVLrtkt5w",
+        "title": "[Reinforcement Learning] Reinforcement Learning is the Science of Action Selection [It’s a Vast F...",
+        "duration": 580,
+        "availability": null
+      },
+      {
+        "id": "7ACqHSZwI5M",
+        "title": "[Reinforcement Learning] What is the same as supervised learning and how is it different? [In fac...",
+        "duration": 595,
+        "availability": null
+      },
+      {
+        "id": "_DX4HoyjnNU",
+        "title": "[Reinforcement Learning] Getting a Big Picture View [Featuring Two Loops] RL vol. 3 #153 #VRAcade...",
+        "duration": 765,
+        "availability": null
+      },
+      {
+        "id": "R8CyNE8Vgg4",
+        "title": "【強化学習】マルコフ決定過程 - 強化学習の問題設定を決めてくれるやつ【5つのうち大事なのは2つ！】RL vol. 4 #155 #VRアカデミア #ReinforcementLearning",
+        "duration": 1145,
+        "availability": null
+      },
+      {
+        "id": "Rlkc50IVK-w",
+        "title": "[Reinforcement Learning] Policies - Drivers of Action Selection [Let's learn this] RL vol. 5 #157...",
+        "duration": 663,
+        "availability": null
+      },
+      {
+        "id": "kpviydgB2KQ",
+        "title": "[Reinforcement Learning] Returns - What are \"Expected\" and \"Discounted\" Returns!? [We're going to...",
+        "duration": 2080,
+        "availability": null
+      },
+      {
+        "id": "SI6CfIzEMF8",
+        "title": "[Reinforcement Learning] Value Functions - The Star of Optimization! [Maximizing Returns through ...",
+        "duration": 1055,
+        "availability": null
+      },
+      {
+        "id": "vvtURKlaVos",
+        "title": "[Reinforcement Learning] GPI and Structural Diagrams - Illustrating the relationships between fou...",
+        "duration": 977,
+        "availability": null
+      },
+      {
+        "id": "7nRgyYjMpas",
+        "title": "【強化学習】ベルマン期待方程式 - 2手先を読んで価値を算出【強化学習の基礎方程式】RL vol. 9 #166 #VRアカデミア #ReinforcementLearning",
+        "duration": 2404,
+        "availability": null
+      },
+      {
+        "id": "BWcXCecwLcI",
+        "title": "[Reinforcement Learning] The Bellman Optimality Equation - Optimal Policies Maximize Return [Foun...",
+        "duration": 1673,
+        "availability": null
+      },
+      {
+        "id": "iMqByZlwHvA",
+        "title": "【強化学習】方策反復法 - 方策評価と方策更新の繰り返しで最適方策を見つけよう！【GPIの元ネタ】RL vol. 11 #170 #VRアカデミア #ReinforcementLearning",
+        "duration": 2097,
+        "availability": null
+      },
+      {
+        "id": "BYh4uwRgNnk",
+        "title": "【強化学習】価値反復法 - いきなり最適方策を推定！【GPIの元ネタ】RL vol. 12 #172 #VRアカデミア #ReinforcementLearning",
+        "duration": 1138,
+        "availability": null
+      },
+      {
+        "id": "Mv62VMRczUo",
+        "title": "[Reinforcement Learning] Time Domain Algorithm - Data Approximation of the Bellman Operator with ...",
+        "duration": 2259,
+        "availability": null
+      },
+      {
+        "id": "JPt5JYmcngc",
+        "title": "【強化学習】Q学習 - データを用いて最適方策を学習【強化学習の基礎アルゴリズム】RL vol. 14 #176 #VRアカデミア #ReinforcementLearning",
+        "duration": 2050,
+        "availability": null
+      },
+      {
+        "id": "K69r80Ih544",
+        "title": "【強化学習】SARSA - こいつもデータを用いて最適方策を学習！【強化学習の基礎アルゴリズム】RL vol. 15 #178 #VRアカデミア #ReinforcementLearning",
+        "duration": 1372,
+        "availability": null
+      },
+      {
+        "id": "iRhxxRB_TKI",
+        "title": "【強化学習】On-policy と Off-policy - 実は定義が曖昧な概念【強化学習の基礎概念】RL vol. 16 #180 #VRアカデミア #ReinforcementLearning",
+        "duration": 809,
+        "availability": null
+      },
+      {
+        "id": "oHm0eNd1yvE",
+        "title": "【強化学習】n-step TD 法 - 一番使われる基礎的手法だよ【強化学習の基礎アルゴリズム】RL vol. 17 #182 #VRアカデミア #ReinforcementLearning",
+        "duration": 1651,
+        "availability": null
+      },
+      {
+        "id": "TfoOugDRajM",
+        "title": "[Reinforcement Learning] TD(λ) - A combination of short-term and long-term perspectives. [Basic A...",
+        "duration": 1096,
+        "availability": null
+      },
+      {
+        "id": "uvxmmIWnJS4",
+        "title": "[Reinforcement Learning] Backward Observation TD(λ) and Eligibility Trace [Basic Algorithms for R...",
+        "duration": 1706,
+        "availability": null
+      },
+      {
+        "id": "E1r0vkv4lkk",
+        "title": "【強化学習】eligibility trace - 前方から後方観測へ！【強化学習の基礎アルゴリズム】RL vol. 20-1 #188 #VRアカデミア #ReinforcementLearning",
+        "duration": 2521,
+        "availability": null
+      },
+      {
+        "id": "LdL3UrYSDLw",
+        "title": "【強化学習】eligibility trace 後半 - 数式徹底解説！【強化学習の基礎アルゴリズム】RL vol. 20-2 #188 #VRアカデミア #ReinforcementLearning",
+        "duration": 2193,
+        "availability": null
+      },
+      {
+        "id": "qyzfDt84OWM",
+        "title": "[Reinforcement learning] Eligibility trace RTA for busy people [Basic algorithms for reinforcemen...",
+        "duration": 823,
+        "availability": null
+      },
+      {
+        "id": "2k5y3blCMbw",
+        "title": "[Reinforcement Learning] Introduction to Deep Reinforcement Learning - Let's take a look at the b...",
+        "duration": 978,
+        "availability": null
+      },
+      {
+        "id": "qyWev-rj5gg",
+        "title": "[Reinforcement Learning] Policy Gradient - Why? An overview that answers your questions! [Policy ...",
+        "duration": 1966,
+        "availability": null
+      },
+      {
+        "id": "-IRybgttzMo",
+        "title": "[Reinforcement Learning] Policy Gradient - Proof! How to deal with the cause of confusion and the...",
+        "duration": 2556,
+        "availability": null
+      },
+      {
+        "id": "0KzrjmlJ42A",
+        "title": "[Reinforcement Learning] Policy Gradient - Proof for serious players for the infinite case [Polic...",
+        "duration": 2676,
+        "availability": null
+      },
+      {
+        "id": "H_cx9IZseK0",
+        "title": "[Reinforcement Learning] REINFORCE - [Policy Gradient Method ④] RL vol. 25 #200 #VRAcademia #Rein...",
+        "duration": 1616,
+        "availability": null
+      },
+      {
+        "id": "JjSlfur0GvI",
+        "title": "[Reinforcement Learning] Actor-Critic - Learn the actor and the evaluator at the same time! [Poli...",
+        "duration": 1887,
+        "availability": null
+      },
+      {
+        "id": "pXJigtsFiaA",
+        "title": "[Reinforcement Learning] Actor-Critic and eligibility trace [Policy gradient method ⑥] RL vol. 27...",
+        "duration": 2719,
+        "availability": null
+      },
+      {
+        "id": "hE2A-IxHWc4",
+        "title": "[Reinforcement Learning] DQN - A super-amazing model that heralds the arrival of the era of deep ...",
+        "duration": 2576,
+        "availability": null
+      },
+      {
+        "id": "tqvOn1JZRXM",
+        "title": "[Reinforcement Learning] Deterministic Policy Gradient Theorem - Gradient can be calculated even ...",
+        "duration": 1719,
+        "availability": null
+      },
+      {
+        "id": "5SgBrP4UYgQ",
+        "title": "[Reinforcement Learning] Proof of the Deterministic Policy Gradient Theorem - Check it out! Calcu...",
+        "duration": 2152,
+        "availability": null
+      },
+      {
+        "id": "1pw0Fgu7y60",
+        "title": "[Reinforcement Learning] TRPO - Fighting approximation error! Limiting update range with KL diver...",
+        "duration": 2778,
+        "availability": null
+      },
+      {
+        "id": "S1oZmLAvDVI",
+        "title": "[Reinforcement Learning] DDPG - A pioneer in robot learning strategies ← DPG x DQN [Deep Reinforc...",
+        "duration": 2543,
+        "availability": null
+      },
+      {
+        "id": "XpP2VllJhBM",
+        "title": "[Reinforcement Learning] Double DQN - Addressing Overestimation Bias and Stabilizing Learning! [D...",
+        "duration": 1455,
+        "availability": null
+      },
+      {
+        "id": "ZLt_YLUbTKI",
+        "title": "[Reinforcement Learning] Prioritized Experience Replay - TD Error is Surprising! [Deep Reinforcem...",
+        "duration": 911,
+        "availability": null
+      },
+      {
+        "id": "1nVjUeY1EWU",
+        "title": "[Reinforcement Learning] Dueling Network - Dramatically increase learning efficiency by decomposi...",
+        "duration": 1098,
+        "availability": null
+      },
+      {
+        "id": "nIfnfN7dY0Y",
+        "title": "[Reinforcement Learning] AlphaGo - Asynchronous! Deep Learning! MCTS! Combined to defeat humanity...",
+        "duration": 3468,
+        "availability": null
+      },
+      {
+        "id": "XwYKCiKT7t8",
+        "title": "[Reinforcement Learning] A3C - On-Policy Algorithm via Asynchronous Processing & Accelerated Lear...",
+        "duration": 795,
+        "availability": null
+      },
+      {
+        "id": "5xwwIwZ9--I",
+        "title": "[Reinforcement Learning] ICM - Intrinsic Rewards and Curiosity Make Even Super Sparse Rewards Wor...",
+        "duration": 2280,
+        "availability": null
+      },
+      {
+        "id": "TneXkV82xf8",
+        "title": "[Reinforcement Learning] PPO: The Modern Standard. Preventing Instability with Clip and Preventin...",
+        "duration": 2329,
+        "availability": null
+      },
+      {
+        "id": "3lmg849YTOU",
+        "title": "[Reinforcement Learning] Categorical DQN: Overcoming Q-Learning Instability with Distributional R...",
+        "duration": 1482,
+        "availability": null
+      },
+      {
+        "id": "2U4CBglQzqQ",
+        "title": "[Reinforcement Learning] Noisy Networks: Adding Noise to Parameters for Automated Exploration Tun...",
+        "duration": 1190,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLhDAH9aTfnxLRTcq54cgSKaQGAkogxsw_",
+    "requested_topic": "解析学つまみぐい",
+    "url": "https://www.youtube.com/playlist?list=PLhDAH9aTfnxLRTcq54cgSKaQGAkogxsw_",
+    "title": "解析学つまみぐい",
+    "entries": [
+      {
+        "id": "gVZ5qCoRxgo",
+        "title": "[Are you S?] Let's talk about the logistic sigmoid function! [Function Talk] #VR Academia #010",
+        "duration": 1363,
+        "availability": null
+      },
+      {
+        "id": "5CwLT-IQB9E",
+        "title": "【機械学習に取り組むあなたにささげる】softmax function について語るよ！【関数がたり】 #VRアカデミア #011",
+        "duration": 1371,
+        "availability": null
+      },
+      {
+        "id": "yfu3_G4eyCk",
+        "title": "【試験対策！】ε-δ論法を使えるようになろう！【使ってみるのが大事】 #VRアカデミア #034",
+        "duration": 1211,
+        "availability": null
+      },
+      {
+        "id": "2-E4XiHQEcM",
+        "title": "[Lagrange's method of undetermined multipliers] Can you explain the meaning of that calculation? ...",
+        "duration": 1922,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF",
+    "requested_topic": "生成モデルに潜入",
+    "url": "https://www.youtube.com/playlist?list=PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF",
+    "title": "生成モデルに潜入",
+    "entries": [
+      {
+        "id": "cav2X8Zd6ps",
+        "title": "[Generative Models] Generative Models are the Creation of Probability Distributions [Keep These 3...",
+        "duration": 902,
+        "availability": null
+      },
+      {
+        "id": "WSPhuhtlDRA",
+        "title": "[Generative Models] Generation and Identification - Leveraging Latent Variables for Essence [Gene...",
+        "duration": 816,
+        "availability": null
+      },
+      {
+        "id": "TpFkU6hKU9k",
+        "title": "[Generative Model] KL Divergence - Distance between Probability Distributions ← All you need to k...",
+        "duration": 1688,
+        "availability": null
+      },
+      {
+        "id": "shfTAx-x00c",
+        "title": "[Generative Model] Variational Free Energy / ELBO - The God Loss that Makes the Impossible Possib...",
+        "duration": 1226,
+        "availability": null
+      },
+      {
+        "id": "4VgjKYFi2BI",
+        "title": "[Generative Model] Five Forms of Variational Free Energy - A Versatile Mathematical Model. Useful...",
+        "duration": 1975,
+        "availability": null
+      },
+      {
+        "id": "FW2tEPyMc7A",
+        "title": "[Generative Model] Boltzmann Machine - Overview - Embed information in the energy function! [Expl...",
+        "duration": 2171,
+        "availability": null
+      },
+      {
+        "id": "Yv5NQMLXZe4",
+        "title": "[Generative Model] Boltzmann Machine - Learning Edition - Deriving the Learning Method with Stati...",
+        "duration": 3176,
+        "availability": null
+      },
+      {
+        "id": "ZWhOR26jge0",
+        "title": "[Generative Model] Deep Belief Networks - Successfully Generates Handwritten Digits! A Serious Ex...",
+        "duration": 1943,
+        "availability": null
+      },
+      {
+        "id": "wqmSkzDVKUE",
+        "title": "[Generative Model] VAE - A fundamental component still used today! [VAE] GM vol. 9 #228 #VRAcademia",
+        "duration": 2201,
+        "availability": null
+      },
+      {
+        "id": "PnwkEwccPEE",
+        "title": "[Generative Models] GAN - Super High-Quality Generation Made Possible with an Incredibly Simple I...",
+        "duration": 1505,
+        "availability": null
+      },
+      {
+        "id": "EiUx0AyyDMU",
+        "title": "[Generative Models] NICE - Learning via Maximum Likelihood by Controlling the Jacobian [Normalizi...",
+        "duration": 1957,
+        "availability": null
+      },
+      {
+        "id": "BP8jnfFUD3E",
+        "title": "[Generative Models] Diffusion Models - Generative Models for Denoising Inspired by Non-Equilibriu...",
+        "duration": 2326,
+        "availability": null
+      },
+      {
+        "id": "qecFyYS9qcI",
+        "title": "【生成モデル】拡散モデルの学習 - あの計算も、数式の気持ちに寄り添えば分かる！【Diffusion Models】GM vol. 13 #234 #VRアカデミア",
+        "duration": 2999,
+        "availability": null
+      },
+      {
+        "id": "btVMtIVRF-E",
+        "title": "[Generative Models] PixelRNN - Early Image Generation Model using Autoregressive Pixel Prediction...",
+        "duration": 1084,
+        "availability": null
+      },
+      {
+        "id": "N_DNVb97XFg",
+        "title": "[Generative Models] RealNVP - Leveraging the Simplicity and Reversibility of Linear Functions [No...",
+        "duration": 1542,
+        "availability": null
+      },
+      {
+        "id": "-qmjI9wnvyQ",
+        "title": "[Generative Models] Normalizing Flow - The Representational Power of Discriminative Distributions...",
+        "duration": 1318,
+        "availability": null
+      },
+      {
+        "id": "pLTt6lTGRCI",
+        "title": "[Generative Models] Introduction to Optimal Transport: How Distance-Aware Probability Distributio...",
+        "duration": 1513,
+        "availability": null
+      },
+      {
+        "id": "HFpVEoYMwWk",
+        "title": "[Generative Models] Wasserstein GAN - Overcoming GAN Training Instability! with Optimal Transport...",
+        "duration": 2711,
+        "availability": null
+      }
+    ]
+  }
+]

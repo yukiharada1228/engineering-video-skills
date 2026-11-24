@@ -7,6 +7,22 @@ def main():
     videos = json.loads((ROOT / 'sources/videos.json').read_text())
     ids = {v['id'] for v in videos}
     assert len(ids) == len(videos), 'Duplicate source ID'
+    playlists_path = ROOT / 'sources/playlists.json'
+    if playlists_path.exists():
+        playlists = json.loads(playlists_path.read_text())
+        assert len({p['id'] for p in playlists}) == len(playlists), 'Duplicate playlist ID'
+        by_id = {v['id']: v for v in videos}
+        for playlist in playlists:
+            assert playlist['url'] == f"https://www.youtube.com/playlist?list={playlist['id']}", playlist['id']
+            for entry in playlist['entries']:
+                ident = entry['id']
+                assert re.fullmatch(r'[A-Za-z0-9_-]{11}', ident), ident
+                assert ident in by_id, ('Unregistered playlist entry', ident)
+                assert playlist['id'] in by_id[ident].get('playlist_ids', []), ('Missing membership', ident)
+        for video in videos:
+            if video.get('review', {}).get('caption_analysis') == 'reviewed':
+                note = ROOT / 'sources/notes' / f"{video['id']}.md"
+                assert note.is_file(), ('Reviewed without notes', video['id'])
     count = 0
     for path in sorted((ROOT / 'skills').glob('*/SKILL.md')):
         content = path.read_text()
