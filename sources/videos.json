@@ -1,0 +1,218 @@
+[
+  {
+    "id": "izV1h6o3hgQ",
+    "requested_topic": "ddd",
+    "requested_speaker": "伊藤直也",
+    "url": "https://www.youtube.com/watch?v=izV1h6o3hgQ",
+    "status": "draft",
+    "title": "TypeScriptによるGraphQLバックエンド開発 ─ TypeScriptの型システムとデータフローに着目した宣言的プログラミング",
+    "duration": 4890,
+    "channel": "TECH PLAY Channel",
+    "upload_date": "20221125",
+    "review": {
+      "media_downloaded": true,
+      "automatic_japanese_captions_downloaded": true,
+      "caption_analysis": "draft_notes",
+      "visual_review": "16 representative frames; not all extracted frames",
+      "full_audiovisual_review": false
+    }
+  },
+  {
+    "id": "qBf910_YiqA",
+    "requested_topic": "ddd",
+    "requested_speaker": "伊藤直也",
+    "url": "https://www.youtube.com/watch?v=qBf910_YiqA",
+    "status": "draft",
+    "title": "TypeScript 関数型バックエンド開発のリアル - 伊藤 直也 / TSKaigi2024 Track1",
+    "duration": 2019,
+    "channel": "TSKaigi",
+    "upload_date": "20240618",
+    "review": {
+      "media_downloaded": true,
+      "automatic_japanese_captions_downloaded": true,
+      "caption_analysis": "draft_notes",
+      "visual_review": "16 representative frames; not all extracted frames",
+      "full_audiovisual_review": false
+    }
+  },
+  {
+    "id": "w0oLNoGsGLc",
+    "requested_topic": "ddd",
+    "requested_speaker": "伊藤直也",
+    "url": "https://www.youtube.com/watch?v=w0oLNoGsGLc",
+    "status": "draft",
+    "title": "関数型プログラミングと型システムのメンタルモデル / 株式会社一休 伊藤 直也氏",
+    "duration": 2513,
+    "channel": "Qiita 公式",
+    "upload_date": "20231212",
+    "review": {
+      "media_downloaded": true,
+      "automatic_japanese_captions_downloaded": true,
+      "caption_analysis": "draft_notes",
+      "visual_review": "16 representative frames; not all extracted frames",
+      "full_audiovisual_review": false
+    }
+  },
+  {
+    "id": "-yPPfe13bb0",
+    "requested_topic": "tdd",
+    "requested_speaker": "和田卓人",
+    "url": "https://www.youtube.com/watch?v=-yPPfe13bb0",
+    "status": "draft",
+    "title": "[GS-1-2] 『質とスピード』特別編 〜 現代のソフトウェア開発にキャッチアップしていくヒント〜） | AWS Dev Day 2023 Tokyo #AWSDevDay",
+    "duration": 3968,
+    "channel": "Amazon Web Services Japan 公式",
+    "upload_date": "20231114",
+    "review": {
+      "media_downloaded": true,
+      "automatic_japanese_captions_downloaded": true,
+      "caption_analysis": "draft_notes",
+      "visual_review": "16 representative frames; not all extracted frames",
+      "full_audiovisual_review": false
+    }
+  },
+  {
+    "id": "WQRU_BJaVoU",
+    "requested_topic": "tdd",
+    "requested_speaker": "和田卓人",
+    "url": "https://www.youtube.com/watch?v=WQRU_BJaVoU",
+    "status": "draft",
+    "title": "【アーカイブ動画】t-wadaさんが後世に残したい、実録レガシーコード改善",
+    "duration": 3727,
+    "channel": "Findy (ファインディ)",
+    "upload_date": "20240130",
+    "review": {
+      "media_downloaded": true,
+      "automatic_japanese_captions_downloaded": true,
+      "caption_analysis": "draft_notes",
+      "visual_review": "16 representative frames; not all extracted frames",
+      "full_audiovisual_review": false
+    }
+  },
+  {
+    "id": "BvzjpAe3d4g",
+    "requested_topic": "clean-architecture",
+    "requested_speaker": "成瀬允宣",
+    "url": "https://www.youtube.com/watch?v=BvzjpAe3d4g",
+    "status": "draft",
+    "title": "実践クリーンアーキテクチャ 音ズレ修正Ver.【プログラミング】",
+    "duration": 6724,
+    "channel": "なるセミ",
+    "upload_date": "20200506",
+    "review": {
+      "media_downloaded": true,
+      "automatic_japanese_captions_downloaded": true,
+      "caption_analysis": "draft_notes",
+      "visual_review": "16 representative frames; not all extracted frames",
+      "full_audiovisual_review": false
+    }
+  },
+  {
+    "id": "jC9lE4YqgyY",
+    "requested_topic": "clean-architecture",
+    "requested_speaker": "成瀬允宣",
+    "url": "https://www.youtube.com/watch?v=jC9lE4YqgyY",
+    "status": "draft",
+    "title": "イベントストーミング入門【ノーカット版】",
+    "duration": 4865,
+    "channel": "なるセミ",
+    "upload_date": "20220619",
+    "review": {
+      "media_downloaded": true,
+      "automatic_japanese_captions_downloaded": true,
+      "caption_analysis": "draft_notes",
+      "visual_review": "16 representative frames; not all extracted frames",
+      "full_audiovisual_review": false
+    }
+  },
+  {
+    "id": "XZ1uOKIYCD0",
+    "requested_topic": "microservices",
+    "requested_speaker": "福井厚",
+    "url": "https://www.youtube.com/watch?v=XZ1uOKIYCD0",
+    "status": "draft",
+    "title": "[E-3] 実践！モノリスからマイクロサービス！Event Stormingによるドメイン駆動設計から実装まで | AWS Dev Day 2023 Tokyo #AWSDevDay",
+    "duration": 2653,
+    "channel": "Amazon Web Services Japan 公式",
+    "upload_date": "20231114",
+    "review": {
+      "media_downloaded": true,
+      "automatic_japanese_captions_downloaded": true,
+      "caption_analysis": "draft_notes",
+      "visual_review": "16 representative frames; not all extracted frames",
+      "full_audiovisual_review": false
+    }
+  },
+  {
+    "id": "hT7Se0oFEkU",
+    "requested_topic": "async",
+    "requested_speaker": "白石一乃",
+    "url": "https://www.youtube.com/watch?v=hT7Se0oFEkU",
+    "status": "draft",
+    "title": "SQS + Lambda という非同期処理黄金パターン再入門  | AWS Dev Day 2022 Japan #AWSDevDay",
+    "duration": 2390,
+    "channel": "Amazon Web Services Japan 公式",
+    "upload_date": "20221222",
+    "review": {
+      "media_downloaded": true,
+      "automatic_japanese_captions_downloaded": true,
+      "caption_analysis": "draft_notes",
+      "visual_review": "16 representative frames; not all extracted frames",
+      "full_audiovisual_review": false
+    }
+  },
+  {
+    "id": "oFnIravtgKE",
+    "requested_topic": "infrastructure",
+    "requested_speaker": "りょうま",
+    "url": "https://www.youtube.com/watch?v=oFnIravtgKE",
+    "status": "draft",
+    "title": "データ指向アプリケーションデザインを読んで設計力が激変した話",
+    "duration": 1856,
+    "channel": "りょうま@インフラ攻略",
+    "upload_date": "20261117",
+    "review": {
+      "media_downloaded": true,
+      "automatic_japanese_captions_downloaded": true,
+      "caption_analysis": "draft_notes",
+      "visual_review": "16 representative frames; not all extracted frames",
+      "full_audiovisual_review": false
+    }
+  },
+  {
+    "id": "9gF_4C-EYYk",
+    "requested_topic": "infrastructure",
+    "requested_speaker": "りょうま",
+    "url": "https://www.youtube.com/watch?v=9gF_4C-EYYk",
+    "status": "draft",
+    "title": "【メガベン流】DBパフォーマンスチューニング入門",
+    "duration": 2520,
+    "channel": "りょうま@インフラ攻略",
+    "upload_date": "20261121",
+    "review": {
+      "media_downloaded": true,
+      "automatic_japanese_captions_downloaded": true,
+      "caption_analysis": "draft_notes",
+      "visual_review": "16 representative frames; not all extracted frames",
+      "full_audiovisual_review": false
+    }
+  },
+  {
+    "id": "5OjVLSFcaWQ",
+    "requested_topic": "infrastructure",
+    "requested_speaker": "りょうま",
+    "url": "https://www.youtube.com/watch?v=5OjVLSFcaWQ",
+    "status": "draft",
+    "title": "CORSの雰囲気理解から卒業する【SOPやプリフライトリクエストまで徹底解説】",
+    "duration": 1373,
+    "channel": "りょうま@インフラ攻略",
+    "upload_date": "20261031",
+    "review": {
+      "media_downloaded": true,
+      "automatic_japanese_captions_downloaded": true,
+      "caption_analysis": "draft_notes",
+      "visual_review": "16 representative frames; not all extracted frames",
+      "full_audiovisual_review": false
+    }
+  }
+]

@@ -1,0 +1,60 @@
+# 確認記録
+
+確認日: 2026-11-24 JST
+
+## 到達状態
+
+動画本体12本をダウンロード。メタデータの総尺は39,498秒（10時間58分18秒）。日本語自動字幕を取得し、内容を読み進めて出典メモと10個のSkillへ整理した。各動画の代表映像を16枚ずつ、合計192枚のコンタクトシートで確認した。抽出画像全体の全件確認・音声付き全編視聴は完了していない。
+
+これは全編視聴の完了報告ではない。字幕だけでは用語・否定・画面の実演・字幕のない部分を確認しきれない。ユーザーが指定した「ちゃんと全部しっかりみる」の条件が残るため全SkillをDRAFTとする。
+
+## 取得と映像確認
+
+| ID | 実際のタイトル | 秒 | 本体の音声・映像 | 代表画像 | 状態 |
+|---|---|---:|---|---:|---|
+| [izV1h6o3hgQ](https://www.youtube.com/watch?v=izV1h6o3hgQ) | TypeScriptによるGraphQLバックエンド開発 ─ TypeScriptの型システムとデータフローに着目した宣言的プログラミング | 4890 | 両方あり | 16 / 81 | DRAFT |
+| [qBf910_YiqA](https://www.youtube.com/watch?v=qBf910_YiqA) | TypeScript 関数型バックエンド開発のリアル - 伊藤 直也 / TSKaigi2024 Track1 | 2019 | 両方あり | 16 / 34 | DRAFT |
+| [w0oLNoGsGLc](https://www.youtube.com/watch?v=w0oLNoGsGLc) | 関数型プログラミングと型システムのメンタルモデル / 株式会社一休 伊藤 直也氏 | 2513 | 両方あり | 16 / 42 | DRAFT |
+| [-yPPfe13bb0](https://www.youtube.com/watch?v=-yPPfe13bb0) | [GS-1-2] 『質とスピード』特別編 〜 現代のソフトウェア開発にキャッチアップしていくヒント〜） / AWS Dev Day 2023 Tokyo #AWSDevDay | 3968 | 両方あり | 16 / 66 | DRAFT |
+| [WQRU_BJaVoU](https://www.youtube.com/watch?v=WQRU_BJaVoU) | 【アーカイブ動画】t-wadaさんが後世に残したい、実録レガシーコード改善 | 3727 | 両方あり | 16 / 62 | DRAFT |
+| [BvzjpAe3d4g](https://www.youtube.com/watch?v=BvzjpAe3d4g) | 実践クリーンアーキテクチャ 音ズレ修正Ver.【プログラミング】 | 6724 | 両方あり | 16 / 112 | DRAFT |
+| [jC9lE4YqgyY](https://www.youtube.com/watch?v=jC9lE4YqgyY) | イベントストーミング入門【ノーカット版】 | 4865 | 両方あり | 16 / 81 | DRAFT |
+| [XZ1uOKIYCD0](https://www.youtube.com/watch?v=XZ1uOKIYCD0) | [E-3] 実践！モノリスからマイクロサービス！Event Stormingによるドメイン駆動設計から実装まで / AWS Dev Day 2023 Tokyo #AWSDevDay | 2653 | 両方あり | 16 / 44 | DRAFT |
+| [hT7Se0oFEkU](https://www.youtube.com/watch?v=hT7Se0oFEkU) | SQS + Lambda という非同期処理黄金パターン再入門  / AWS Dev Day 2022 Japan #AWSDevDay | 2390 | 両方あり | 16 / 40 | DRAFT |
+| [oFnIravtgKE](https://www.youtube.com/watch?v=oFnIravtgKE) | データ指向アプリケーションデザインを読んで設計力が激変した話 | 1856 | 両方あり | 16 / 31 | DRAFT |
+| [9gF_4C-EYYk](https://www.youtube.com/watch?v=9gF_4C-EYYk) | 【メガベン流】DBパフォーマンスチューニング入門 | 2520 | 両方あり | 16 / 42 | DRAFT |
+| [5OjVLSFcaWQ](https://www.youtube.com/watch?v=5OjVLSFcaWQ) | CORSの雰囲気理解から卒業する【SOPやプリフライトリクエストまで徹底解説】 | 1373 | 両方あり | 16 / 23 | DRAFT |
+
+## 再現可能な取得記録
+
+各 `local/raw/<id>/acquisition.json` に、ffprobeによる実ファイルの尺とSHA-256を保存。元動画、字幕、transcript.txt、framesはGitに含めない。解像度は最大480pとして取得したため、細かなコード文字が読めない場合は元動画や原資料で再確認が必要。字幕のない部分を推測して埋めていない。
+
+コンタクトシートの位置ラベルは1分刻みの抽出番号に基づく概算。厳密な引用や字幕同期の証明には使わない。出典メモの時刻も話題へ戻るための導線であり、逐語引用位置ではない。
+
+## 誤認識や一般化を避けた点
+
+- 伊藤直也の3本は、元指定のDDDだけでなく関数型設計・型システム・GraphQLを扱う。
+- 和田卓人「質とスピード」はTDD入門の代わりにしない。テストの回数や投資回収期間は個別環境の保証にしない。
+- 成瀬允宣の実演の色・地球マーク・Presenter省略・Message Busは採用事例として扱う。クリーンアーキテクチャをiOS専用のパターンと定義しない。
+- DB性能の主な解説者はゲストのひろ。Seq Scanや低カーディナリティのIndexを一律に否定しない。
+- 関数注入でI/Oの型を隠しても実行時の副作用は消えない。ResultだけではDBのrollbackを保証しない。
+- SQS + Lambdaの受付能力と最終処理能力を分ける。2022年のTPS・料金を現行値として使わない。
+- CORSを認証やCSRF対策の代わりにしない。画像表示とCanvas読取りを分ける。
+
+## 実装時の補足資料
+
+2026-11-24に次の一次・公式実装資料を参照した。講演の内容を補うもので、講演内の発言として帰属させない。
+
+- [AWS LambdaとSQS](https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html): イベントソースマッピングと部分バッチ失敗。
+- [PostgreSQL EXPLAIN](https://www.postgresql.org/docs/current/using-explain.html): 計画の読み方、推定と実測。
+- [MySQL 8.4 EXPLAIN](https://dev.mysql.com/doc/refman/8.4/en/explain.html): 実行計画の確認。
+- [MDN CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS): Origin・プリフライト・資格情報を伴う要求。
+
+## 残っている作業
+
+1. 全12本の音声と映像を全区間で確認し、確認した範囲・方法を記録する。
+2. 特に成瀬允宣の2本の自動字幕の誤認識、実演の操作、字幕がない区間を照合する。
+3. 各出典メモの重要な時刻をピンポイントで再確認する。
+4. 代表的な実案件でSkillの判断と成果物を評価し、正式化の可否を決める。
+
+自動のファイル検査やCIの成功は、この残作業を完了した証拠にならない。

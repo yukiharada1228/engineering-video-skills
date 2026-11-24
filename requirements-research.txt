@@ -1,0 +1,2 @@
+# Only for downloading / local frame research; installation needs Python stdlib only.
+yt-dlp[default]>=2026.11.23
