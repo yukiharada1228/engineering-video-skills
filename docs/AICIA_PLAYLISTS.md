@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-11-25T08:15:55+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-11-25T11:02:55+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 114/161。字幕精読: 21/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 33/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -22,7 +22,10 @@
 - [有限仮説のベイズ更新](../skills/bayes-conditioning/SKILL.md): 第1回のみ。
 - [ニューラルネットの学習計画](../skills/neural-training-framing/SKILL.md): 冒頭4本。
 - [CNNの設計確認](../skills/cnn-design-check/SKILL.md): 5〜7本目。
-- [系列タスクの整理](../skills/sequence-task-framing/SKILL.md): 8〜9本目。
+- [系列タスクの整理](../skills/sequence-task-framing/SKILL.md): 8〜12本目。
+- [CNNブロックの比較](../skills/cnn-block-tradeoffs/SKILL.md): 13〜19本目。
+- [言語モデル評価](../skills/language-model-evaluation/SKILL.md): 20本目。
+- [単語埋め込みの目的](../skills/word-embedding-objectives/SKILL.md): 21本目。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -53,7 +56,7 @@ python3 scripts/playlists.py catalog
 
 ## 2. Deep Learning の世界
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP) / 43本 / 字幕精読 9本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP) / 43本 / 字幕精読 21本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
@@ -66,18 +69,18 @@ python3 scripts/playlists.py catalog
 | 7 | [【深層学習】CNN 実装してみた【ディープラーニングの世界 vol. 7 】 #059 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=GsofrxoAsow) | 取得 | 取得 | [字幕精読](../sources/notes/GsofrxoAsow.md) |
 | 8 | [【深層学習】RNN の意味を徹底解説！【ディープラーニングの世界 vol. 8 】 #062 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=NJdrYvYgaPM) | 取得 | 取得 | [字幕精読](../sources/notes/NJdrYvYgaPM.md) |
 | 9 | [【深層学習】RNN の3通りの使い方 - RNN の混乱ポイントを倒す！【ディープラーニングの世界 vol. 9 】 #064 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=IcCIu5Gx6uA) | 取得 | 取得 | [字幕精読](../sources/notes/IcCIu5Gx6uA.md) |
-| 10 | [【深層学習】GRU - RNN に記憶をもたせる試みその1【ディープラーニングの世界 vol. 10 】 #066 #VRアカデミア #DeepLearning #GatedRecurrentUnit](https://www.youtube.com/watch?v=K8ktkhAEuLM) | 取得 | 取得 | 未精読 |
-| 11 | [【深層学習】LSTM - RNN に記憶をもたせる試みその2【ディープラーニングの世界 vol. 11 】 #067 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=oxygME2UBFc) | 取得 | 取得 | 未精読 |
-| 12 | [【深層学習】bi-LSTM - 前後の文脈を利用する Recurrent layer【ディープラーニングの世界 vol. 12 】 #070 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=O1PCh_aaprE) | 取得 | 取得 | 未精読 |
-| 13 | [【深層学習】CNN紹介 "LeNet" 1990年代に活躍したCNN【ディープラーニングの世界 vol. 13 】 #076 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=-tWolA2WvFI) | 取得 | 取得 | 未精読 |
-| 14 | [【深層学習】CNN紹介 "AlexNet" 2012年に登場し、画像処理に革命を起こしたモデル【ディープラーニングの世界 vol. 14 】 #077 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=KebUnMbOGU8) | 取得 | 取得 | 未精読 |
-| 15 | [【深層学習】CNN紹介 "GoogLeNet" ILSVRC2014をInceptionで制したモデル【ディープラーニングの世界 vol. 15】#078 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=p-SflGf3m2Y) | 取得 | 取得 | 未精読 |
-| 16 | [【深層学習】 CNN 紹介 "VGGNet" シンプルで強い転移学習の味方【ディープラーニングの世界 vol. 16】#079 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=IANRZujgLT8) | 取得 | 取得 | 未精読 |
-| 17 | [【深層学習】 CNN 紹介 "ResNet" 言わずとしれた CNN の標準技術が登場！【ディープラーニングの世界 vol. 17】#080 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=WslQrSO94qE) | 取得 | 取得 | 未精読 |
-| 18 | [【深層学習】 CNN 紹介 "Xception" 大胆仮説でパラメタ削減と汎化を達成【ディープラーニングの世界 vol. 18】#081 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=9KOb-_oy45g) | 取得 | 取得 | 未精読 |
-| 19 | [【深層学習】SENet - 「圧縮興奮機構」による性能向上【ディープラーニングの世界 vol. 19】#082 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=vDL3Ivtef0U) | 取得 | 取得 | 未精読 |
-| 20 | [【深層学習】RNNLM - 自然言語処理に革命を起こした RNN について【ディープラーニングの世界 vol. 20】#087 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=__-vWa8jyVc) | 取得 | 取得 | 未精読 |
-| 21 | [【深層学習】word2vec - 単語の意味を機械が理解する仕組み【ディープラーニングの世界 vol. 21】#089 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=0CXCqxQAKKQ) | 取得 | 取得 | 未精読 |
+| 10 | [【深層学習】GRU - RNN に記憶をもたせる試みその1【ディープラーニングの世界 vol. 10 】 #066 #VRアカデミア #DeepLearning #GatedRecurrentUnit](https://www.youtube.com/watch?v=K8ktkhAEuLM) | 取得 | 取得 | [字幕精読](../sources/notes/K8ktkhAEuLM.md) |
+| 11 | [【深層学習】LSTM - RNN に記憶をもたせる試みその2【ディープラーニングの世界 vol. 11 】 #067 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=oxygME2UBFc) | 取得 | 取得 | [字幕精読](../sources/notes/oxygME2UBFc.md) |
+| 12 | [【深層学習】bi-LSTM - 前後の文脈を利用する Recurrent layer【ディープラーニングの世界 vol. 12 】 #070 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=O1PCh_aaprE) | 取得 | 取得 | [字幕精読](../sources/notes/O1PCh_aaprE.md) |
+| 13 | [【深層学習】CNN紹介 "LeNet" 1990年代に活躍したCNN【ディープラーニングの世界 vol. 13 】 #076 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=-tWolA2WvFI) | 取得 | 取得 | [字幕精読](../sources/notes/-tWolA2WvFI.md) |
+| 14 | [【深層学習】CNN紹介 "AlexNet" 2012年に登場し、画像処理に革命を起こしたモデル【ディープラーニングの世界 vol. 14 】 #077 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=KebUnMbOGU8) | 取得 | 取得 | [字幕精読](../sources/notes/KebUnMbOGU8.md) |
+| 15 | [【深層学習】CNN紹介 "GoogLeNet" ILSVRC2014をInceptionで制したモデル【ディープラーニングの世界 vol. 15】#078 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=p-SflGf3m2Y) | 取得 | 取得 | [字幕精読](../sources/notes/p-SflGf3m2Y.md) |
+| 16 | [【深層学習】 CNN 紹介 "VGGNet" シンプルで強い転移学習の味方【ディープラーニングの世界 vol. 16】#079 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=IANRZujgLT8) | 取得 | 取得 | [字幕精読](../sources/notes/IANRZujgLT8.md) |
+| 17 | [【深層学習】 CNN 紹介 "ResNet" 言わずとしれた CNN の標準技術が登場！【ディープラーニングの世界 vol. 17】#080 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=WslQrSO94qE) | 取得 | 取得 | [字幕精読](../sources/notes/WslQrSO94qE.md) |
+| 18 | [【深層学習】 CNN 紹介 "Xception" 大胆仮説でパラメタ削減と汎化を達成【ディープラーニングの世界 vol. 18】#081 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=9KOb-_oy45g) | 取得 | 取得 | [字幕精読](../sources/notes/9KOb-_oy45g.md) |
+| 19 | [【深層学習】SENet - 「圧縮興奮機構」による性能向上【ディープラーニングの世界 vol. 19】#082 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=vDL3Ivtef0U) | 取得 | 取得 | [字幕精読](../sources/notes/vDL3Ivtef0U.md) |
+| 20 | [【深層学習】RNNLM - 自然言語処理に革命を起こした RNN について【ディープラーニングの世界 vol. 20】#087 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=__-vWa8jyVc) | 取得 | 取得 | [字幕精読](../sources/notes/__-vWa8jyVc.md) |
+| 21 | [【深層学習】word2vec - 単語の意味を機械が理解する仕組み【ディープラーニングの世界 vol. 21】#089 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=0CXCqxQAKKQ) | 取得 | 取得 | [字幕精読](../sources/notes/0CXCqxQAKKQ.md) |
 | 22 | [【深層学習】word2vec の数理 - なぜ単語の計算が可能なのか【ディープラーニングの世界 vol. 22】#090 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=jlmt4nY0-o0) | 取得 | 取得 | 未精読 |
 | 23 | [【深層学習】doc2vec - 文章の意味を機械が理解する仕組み【ディープラーニングの世界 vol. 23】#093 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=lJocgM6Pa18) | 取得 | 取得 | 未精読 |
 | 24 | [【深層学習】Attention - 全領域に応用され最高精度を叩き出す注意機構の仕組み【ディープラーニングの世界 vol. 24】#095 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=bPdyuIebXWM) | 取得 | 取得 | 未精読 |
@@ -137,15 +140,15 @@ python3 scripts/playlists.py catalog
 
 ## 5. 自然言語処理シリーズ
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR) / 28本 / 字幕精読 0本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR) / 28本 / 字幕精読 2本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
 | 1 | [【自然言語処理】tf-idf 単語の情報量を加味した類似度分析【Elasticsearch への道①】#084 #VRアカデミア](https://www.youtube.com/watch?v=nsEbfO3U2pY) | 取得 | 取得 | 未精読 |
 | 2 | [【自然言語処理】BM25 - tf-idfの進化系の実践類似度分析【Elasticsearch への道②】#085 #VRアカデミア](https://www.youtube.com/watch?v=_HSOX0oh2ns) | 取得 | 取得 | 未精読 |
 | 3 | [【自然言語処理】Elasticsearch 徹底解説 - スコアリングのロジックについて【Elasticsearch への道③】#086 #VRアカデミア](https://www.youtube.com/watch?v=V7WVdlUSOco) | 取得 | 取得 | 未精読 |
-| 4 | [【深層学習】RNNLM - 自然言語処理に革命を起こした RNN について【ディープラーニングの世界 vol. 20】#087 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=__-vWa8jyVc) | 取得 | 取得 | 未精読 |
-| 5 | [【深層学習】word2vec - 単語の意味を機械が理解する仕組み【ディープラーニングの世界 vol. 21】#089 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=0CXCqxQAKKQ) | 取得 | 取得 | 未精読 |
+| 4 | [【深層学習】RNNLM - 自然言語処理に革命を起こした RNN について【ディープラーニングの世界 vol. 20】#087 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=__-vWa8jyVc) | 取得 | 取得 | [字幕精読](../sources/notes/__-vWa8jyVc.md) |
+| 5 | [【深層学習】word2vec - 単語の意味を機械が理解する仕組み【ディープラーニングの世界 vol. 21】#089 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=0CXCqxQAKKQ) | 取得 | 取得 | [字幕精読](../sources/notes/0CXCqxQAKKQ.md) |
 | 6 | [【深層学習】word2vec の数理 - なぜ単語の計算が可能なのか【ディープラーニングの世界 vol. 22】#090 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=jlmt4nY0-o0) | 取得 | 取得 | 未精読 |
 | 7 | [【深層学習】doc2vec - 文章の意味を機械が理解する仕組み【ディープラーニングの世界 vol. 23】#093 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=lJocgM6Pa18) | 取得 | 取得 | 未精読 |
 | 8 | [【深層学習】Attention - 全領域に応用され最高精度を叩き出す注意機構の仕組み【ディープラーニングの世界 vol. 24】#095 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=bPdyuIebXWM) | 取得 | 取得 | 未精読 |
@@ -242,33 +245,33 @@ python3 scripts/playlists.py catalog
 | 14 | [【強化学習】Q学習 - データを用いて最適方策を学習【強化学習の基礎アルゴリズム】RL vol. 14 #176 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=JPt5JYmcngc) | 取得 | 取得 | 未精読 |
 | 15 | [【強化学習】SARSA - こいつもデータを用いて最適方策を学習！【強化学習の基礎アルゴリズム】RL vol. 15 #178 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=K69r80Ih544) | 取得 | 取得 | 未精読 |
 | 16 | [【強化学習】On-policy と Off-policy - 実は定義が曖昧な概念【強化学習の基礎概念】RL vol. 16 #180 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=iRhxxRB_TKI) | 取得 | 取得 | 未精読 |
-| 17 | [【強化学習】n-step TD 法 - 一番使われる基礎的手法だよ【強化学習の基礎アルゴリズム】RL vol. 17 #182 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=oHm0eNd1yvE) | 取得 | 未取得 | 未精読 |
+| 17 | [【強化学習】n-step TD 法 - 一番使われる基礎的手法だよ【強化学習の基礎アルゴリズム】RL vol. 17 #182 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=oHm0eNd1yvE) | 取得 | 取得 | 未精読 |
 | 18 | [【強化学習】TD(λ) - 短期と長期の目線の合せ技。【強化学習の基礎アルゴリズム】RL vol. 18 #185 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=TfoOugDRajM) | 取得 | 取得 | 未精読 |
-| 19 | [【強化学習】後方観測TD(λ) と eligibility trace【強化学習の基礎アルゴリズム】RL vol. 19 #187 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=uvxmmIWnJS4) | 取得 | 未取得 | 未精読 |
-| 20 | [【強化学習】eligibility trace - 前方から後方観測へ！【強化学習の基礎アルゴリズム】RL vol. 20-1 #188 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=E1r0vkv4lkk) | 取得 | 未取得 | 未精読 |
-| 21 | [【強化学習】eligibility trace 後半 - 数式徹底解説！【強化学習の基礎アルゴリズム】RL vol. 20-2 #188 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=LdL3UrYSDLw) | 取得 | 未取得 | 未精読 |
-| 22 | [【強化学習】忙しい人のための eligibility trace RTA【強化学習の基礎アルゴリズム】RL vol. 21 #190 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=qyzfDt84OWM) | 取得 | 未取得 | 未精読 |
-| 23 | [【強化学習】深層強化学習入門 - 全体像を見ていこう！【いざ深層強化学習】RL vol. 22 #193 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=2k5y3blCMbw) | 取得 | 未取得 | 未精読 |
-| 24 | [【強化学習】Policy Gradient - なぜ？　のギモンに答える概要編！【方策勾配法①】RL vol. 23 #195 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=qyWev-rj5gg) | 取得 | 未取得 | 未精読 |
-| 25 | [【強化学習】Policy Gradient - 証明！　混乱の原因と証明との向き合い方【方策勾配法②】RL vol. 24-1 #197 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=-IRybgttzMo) | 取得 | 未取得 | 未精読 |
-| 26 | [【強化学習】Policy Gradient - ガチ勢向け証明 for 無限の場合【方策勾配法③】RL vol. 24-2 #198 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=0KzrjmlJ42A) | 取得 | 未取得 | 未精読 |
-| 27 | [【強化学習】REINFORCE - 【方策勾配法④】RL vol. 25 #200 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=H_cx9IZseK0) | 取得 | 未取得 | 未精読 |
-| 28 | [【強化学習】Actor-Critic - 行動者と評価者を同時に学習！【方策勾配法⑤】RL vol. 26 #202 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=JjSlfur0GvI) | 取得 | 未取得 | 未精読 |
-| 29 | [【強化学習】Actor-Critic と eligibility trace【方策勾配法⑥】RL vol. 27 #206 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=pXJigtsFiaA) | 取得 | 未取得 | 未精読 |
-| 30 | [【強化学習】DQN - 深層強化学習時代の到来を告げる超すごいモデル！【Atari 攻略①】RL vol. 28 #210 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=hE2A-IxHWc4) | 取得 | 未取得 | 未精読 |
-| 31 | [【強化学習】決定論的方策勾配定理 - 連続な場合も勾配が計算できるよ！【深層強化学習】RL vol. 29-1 #211 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=tqvOn1JZRXM) | 取得 | 未取得 | 未精読 |
-| 32 | [【強化学習】決定論的方策勾配定理の証明 - 一度は見てね！　気合で計算！！【深層強化学習】RL vol. 29-2 #215 #VRアカデミア #ReinforcementLearning215](https://www.youtube.com/watch?v=5SgBrP4UYgQ) | 取得 | 未取得 | 未精読 |
-| 33 | [【強化学習】TRPO - 近似誤差と戦う！　KL divergence で更新幅を制限【深層強化学習】RL vol. 30 #218 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=1pw0Fgu7y60) | 取得 | 未取得 | 未精読 |
-| 34 | [【強化学習】DDPG - ロボット学習攻略の先駆け ← DPG x DQN【深層強化学習】RL vol. 31 #220 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=S1oZmLAvDVI) | 取得 | 未取得 | 未精読 |
-| 35 | [【強化学習】Double DQN - 過大評価バイアスに対処して学習を安定化！【深層強化学習】RL vol. 32 #223 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=XpP2VllJhBM) | 取得 | 未取得 | 未精読 |
-| 36 | [【強化学習】Prioritized Experience Replay - TD誤差は驚き！【深層強化】RL vol. 33 #225 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=ZLt_YLUbTKI) | 取得 | 未取得 | 未精読 |
-| 37 | [【強化学習】Dueling Network - Q を水準と差分に分解して学習効率爆上げ！【深層強化学習】RL vol. 34 #227 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=1nVjUeY1EWU) | 取得 | 未取得 | 未精読 |
-| 38 | [【強化学習】AlphaGo - 非同期！深層学習！MCTS！詰め合わせて人類に勝利！【ゲームAI】RL vol. 35 #230 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=nIfnfN7dY0Y) | 取得 | 未取得 | 未精読 |
-| 39 | [【強化学習】A3C - 非同期処理で On-Policy アルゴリズム & 学習高速化！【ゲームAI】RL vol. 36 #233 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=XwYKCiKT7t8) | 取得 | 未取得 | 未精読 |
-| 40 | [【強化学習】ICM - 内発的報酬と好奇心で超絶 spaese 報酬でも OK！【ゲームAI】RL vol. 37 #237 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=5xwwIwZ9--I) | 取得 | 未取得 | 未精読 |
-| 41 | [【強化学習】PPO - 現代の定番学習手法。clip で暴走を防ぎ、min で逆走を防ぐ【深層強化学習】RL vol. 38 #239 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=TneXkV82xf8) | 取得 | 未取得 | 未精読 |
-| 42 | [【強化学習】Categorical DQN - 分布強化学習を活用しQ学習の不安定性を打破【深層強化学習】RL vol. 39 #241 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=3lmg849YTOU) | 取得 | 未取得 | 未精読 |
-| 43 | [【強化学習】Noisy Network - パラメタにノイズを加え、探索度合いも自動調整【深層強化学習】RL vol.40 #243 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=2U4CBglQzqQ) | 取得 | 未取得 | 未精読 |
+| 19 | [【強化学習】後方観測TD(λ) と eligibility trace【強化学習の基礎アルゴリズム】RL vol. 19 #187 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=uvxmmIWnJS4) | 取得 | 取得 | 未精読 |
+| 20 | [【強化学習】eligibility trace - 前方から後方観測へ！【強化学習の基礎アルゴリズム】RL vol. 20-1 #188 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=E1r0vkv4lkk) | 取得 | 取得 | 未精読 |
+| 21 | [【強化学習】eligibility trace 後半 - 数式徹底解説！【強化学習の基礎アルゴリズム】RL vol. 20-2 #188 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=LdL3UrYSDLw) | 取得 | 取得 | 未精読 |
+| 22 | [【強化学習】忙しい人のための eligibility trace RTA【強化学習の基礎アルゴリズム】RL vol. 21 #190 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=qyzfDt84OWM) | 取得 | 取得 | 未精読 |
+| 23 | [【強化学習】深層強化学習入門 - 全体像を見ていこう！【いざ深層強化学習】RL vol. 22 #193 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=2k5y3blCMbw) | 取得 | 取得 | 未精読 |
+| 24 | [【強化学習】Policy Gradient - なぜ？　のギモンに答える概要編！【方策勾配法①】RL vol. 23 #195 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=qyWev-rj5gg) | 取得 | 取得 | 未精読 |
+| 25 | [【強化学習】Policy Gradient - 証明！　混乱の原因と証明との向き合い方【方策勾配法②】RL vol. 24-1 #197 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=-IRybgttzMo) | 取得 | 取得 | 未精読 |
+| 26 | [【強化学習】Policy Gradient - ガチ勢向け証明 for 無限の場合【方策勾配法③】RL vol. 24-2 #198 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=0KzrjmlJ42A) | 取得 | 取得 | 未精読 |
+| 27 | [【強化学習】REINFORCE - 【方策勾配法④】RL vol. 25 #200 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=H_cx9IZseK0) | 取得 | 取得 | 未精読 |
+| 28 | [【強化学習】Actor-Critic - 行動者と評価者を同時に学習！【方策勾配法⑤】RL vol. 26 #202 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=JjSlfur0GvI) | 取得 | 取得 | 未精読 |
+| 29 | [【強化学習】Actor-Critic と eligibility trace【方策勾配法⑥】RL vol. 27 #206 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=pXJigtsFiaA) | 取得 | 取得 | 未精読 |
+| 30 | [【強化学習】DQN - 深層強化学習時代の到来を告げる超すごいモデル！【Atari 攻略①】RL vol. 28 #210 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=hE2A-IxHWc4) | 取得 | 取得 | 未精読 |
+| 31 | [【強化学習】決定論的方策勾配定理 - 連続な場合も勾配が計算できるよ！【深層強化学習】RL vol. 29-1 #211 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=tqvOn1JZRXM) | 取得 | 取得 | 未精読 |
+| 32 | [【強化学習】決定論的方策勾配定理の証明 - 一度は見てね！　気合で計算！！【深層強化学習】RL vol. 29-2 #215 #VRアカデミア #ReinforcementLearning215](https://www.youtube.com/watch?v=5SgBrP4UYgQ) | 取得 | 取得 | 未精読 |
+| 33 | [【強化学習】TRPO - 近似誤差と戦う！　KL divergence で更新幅を制限【深層強化学習】RL vol. 30 #218 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=1pw0Fgu7y60) | 取得 | 取得 | 未精読 |
+| 34 | [【強化学習】DDPG - ロボット学習攻略の先駆け ← DPG x DQN【深層強化学習】RL vol. 31 #220 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=S1oZmLAvDVI) | 取得 | 取得 | 未精読 |
+| 35 | [【強化学習】Double DQN - 過大評価バイアスに対処して学習を安定化！【深層強化学習】RL vol. 32 #223 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=XpP2VllJhBM) | 取得 | 取得 | 未精読 |
+| 36 | [【強化学習】Prioritized Experience Replay - TD誤差は驚き！【深層強化】RL vol. 33 #225 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=ZLt_YLUbTKI) | 取得 | 取得 | 未精読 |
+| 37 | [【強化学習】Dueling Network - Q を水準と差分に分解して学習効率爆上げ！【深層強化学習】RL vol. 34 #227 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=1nVjUeY1EWU) | 取得 | 取得 | 未精読 |
+| 38 | [【強化学習】AlphaGo - 非同期！深層学習！MCTS！詰め合わせて人類に勝利！【ゲームAI】RL vol. 35 #230 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=nIfnfN7dY0Y) | 取得 | 取得 | 未精読 |
+| 39 | [【強化学習】A3C - 非同期処理で On-Policy アルゴリズム & 学習高速化！【ゲームAI】RL vol. 36 #233 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=XwYKCiKT7t8) | 取得 | 取得 | 未精読 |
+| 40 | [【強化学習】ICM - 内発的報酬と好奇心で超絶 spaese 報酬でも OK！【ゲームAI】RL vol. 37 #237 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=5xwwIwZ9--I) | 取得 | 取得 | 未精読 |
+| 41 | [【強化学習】PPO - 現代の定番学習手法。clip で暴走を防ぎ、min で逆走を防ぐ【深層強化学習】RL vol. 38 #239 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=TneXkV82xf8) | 取得 | 取得 | 未精読 |
+| 42 | [【強化学習】Categorical DQN - 分布強化学習を活用しQ学習の不安定性を打破【深層強化学習】RL vol. 39 #241 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=3lmg849YTOU) | 取得 | 取得 | 未精読 |
+| 43 | [【強化学習】Noisy Network - パラメタにノイズを加え、探索度合いも自動調整【深層強化学習】RL vol.40 #243 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=2U4CBglQzqQ) | 取得 | 取得 | 未精読 |
 
 ## 10. 解析学つまみぐい
 
@@ -276,9 +279,9 @@ python3 scripts/playlists.py catalog
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
-| 1 | [【あなたはS？】logistic sigmoid function について語るよ！【関数語り】 #VRアカデミア #010](https://www.youtube.com/watch?v=gVZ5qCoRxgo) | 取得 | 未取得 | 未精読 |
-| 2 | [【機械学習に取り組むあなたにささげる】softmax function について語るよ！【関数がたり】 #VRアカデミア #011](https://www.youtube.com/watch?v=5CwLT-IQB9E) | 取得 | 未取得 | 未精読 |
-| 3 | [【試験対策！】ε-δ論法を使えるようになろう！【使ってみるのが大事】 #VRアカデミア #034](https://www.youtube.com/watch?v=yfu3_G4eyCk) | 取得 | 未取得 | 未精読 |
+| 1 | [【あなたはS？】logistic sigmoid function について語るよ！【関数語り】 #VRアカデミア #010](https://www.youtube.com/watch?v=gVZ5qCoRxgo) | 取得 | 取得 | 未精読 |
+| 2 | [【機械学習に取り組むあなたにささげる】softmax function について語るよ！【関数がたり】 #VRアカデミア #011](https://www.youtube.com/watch?v=5CwLT-IQB9E) | 取得 | 取得 | 未精読 |
+| 3 | [【試験対策！】ε-δ論法を使えるようになろう！【使ってみるのが大事】 #VRアカデミア #034](https://www.youtube.com/watch?v=yfu3_G4eyCk) | 取得 | 取得 | 未精読 |
 | 4 | [【ラグランジュの未定乗数法】あの計算の意味、説明できますか？【幾何的イメージも解説】#094 #VRアカデミア](https://www.youtube.com/watch?v=2-E4XiHQEcM) | 取得 | 取得 | 未精読 |
 
 ## 11. 生成モデルに潜入
@@ -287,22 +290,22 @@ python3 scripts/playlists.py catalog
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
-| 1 | [【生成モデル】生成モデルは確率分布の創造である【この3要点をおさえるべし】GM vol. 1 #209 #VRアカデミア #GenAI #generativemodels](https://www.youtube.com/watch?v=cav2X8Zd6ps) | 取得 | 未取得 | 未精読 |
-| 2 | [【生成モデル】生成と識別 - 本質担当の潜在変数を活用せよ【生成モデルのパラダイム】GM vol. 2 #212 #VRアカデミア #GenAI #generativemodels](https://www.youtube.com/watch?v=WSPhuhtlDRA) | 取得 | 未取得 | 未精読 |
-| 3 | [【生成モデル】KL divergence - 確率分布間の距離 ← これだけ分かれば OK【Kullback-Leibler divergence】GM vol. 3 #213 #VRアカデミア](https://www.youtube.com/watch?v=TpFkU6hKU9k) | 取得 | 未取得 | 未精読 |
-| 4 | [【生成モデル】変分自由エネルギー / ELBO - 不可能を可能にする神 Loss【変分下限とも言うよ】GM vol. 4 #217 #VRアカデミア](https://www.youtube.com/watch?v=shfTAx-x00c) | 取得 | 未取得 | 未精読 |
-| 5 | [【生成モデル】変分自由エネルギーの5つの姿 - 変幻自在な数式変形。便利だが混乱の元凶 ← これを倒す！【変分下限と仲良くね】GM vol. 5 #219 #VRアカデミア](https://www.youtube.com/watch?v=4VgjKYFi2BI) | 取得 | 未取得 | 未精読 |
-| 6 | [【生成モデル】Boltzmann Machine - 概要編 - エネルギー関数に情報を埋め込め！【黎明期を探訪しよう】GM vol. 6 #222 #VRアカデミア](https://www.youtube.com/watch?v=FW2tEPyMc7A) | 取得 | 未取得 | 未精読 |
-| 7 | [【生成モデル】Boltzmann Machine - 学習編 - 統計力学で学習方法を導出【黎明期を探訪しよう】GM vol. 7 #224 #VRアカデミア](https://www.youtube.com/watch?v=Yv5NQMLXZe4) | 取得 | 未取得 | 未精読 |
-| 8 | [【生成モデル】Deep Belief Networks - 手書き数字生成に成功！　大変な学習もガチ解説【黎明期を探訪しよう】GM vol. 8 #226 #VRアカデミア](https://www.youtube.com/watch?v=ZWhOR26jge0) | 取得 | 未取得 | 未精読 |
-| 9 | [【生成モデル】VAE - 現代でも活用される基礎部品！【VAE】GM vol. 9 #228 #VRアカデミア](https://www.youtube.com/watch?v=wqmSkzDVKUE) | 取得 | 未取得 | 未精読 |
-| 10 | [【生成モデル】GAN - めちゃシンプルなアイデアで超高品質生成が可能に！【GAN】GM vol. 10 #229 #VRアカデミア](https://www.youtube.com/watch?v=PnwkEwccPEE) | 取得 | 未取得 | 未精読 |
-| 11 | [【生成モデル】NICE - Jacobian を制御して最尤法で学習【Normalizing Flow】GM vol. 11 #231 #VRアカデミア](https://www.youtube.com/watch?v=EiUx0AyyDMU) | 取得 | 未取得 | 未精読 |
-| 12 | [【生成モデル】拡散モデル - 非平衡統計力学にアイデアを得た、ノイズ除去の生成モデル！【Diffusion Models】GM vol. 12 #232 #VRアカデミア](https://www.youtube.com/watch?v=BP8jnfFUD3E) | 取得 | 未取得 | 未精読 |
-| 13 | [【生成モデル】拡散モデルの学習 - あの計算も、数式の気持ちに寄り添えば分かる！【Diffusion Models】GM vol. 13 #234 #VRアカデミア](https://www.youtube.com/watch?v=qecFyYS9qcI) | 取得 | 未取得 | 未精読 |
-| 14 | [【生成モデル】PixelCNN - 自己回帰でピクセル予測で画像生成の初期モデル【Autoregressive】GM vol. 14 #236 #VRアカデミア](https://www.youtube.com/watch?v=btVMtIVRF-E) | 取得 | 未取得 | 未精読 |
-| 15 | [【生成モデル】RealNVP - 1次関数の単純さと可逆性をフル活用【Normalizing Flow】GM vol. 15 #238 #VRアカデミア](https://www.youtube.com/watch?v=N_DNVb97XFg) | 取得 | 未取得 | 未精読 |
-| 16 | [【生成モデル】Normalizing Flow - 識別の分布の表現力がボトルネックなのだ【Normalizing Flow】GM vol. 16 #240 #VRアカデミア](https://www.youtube.com/watch?v=-qmjI9wnvyQ) | 取得 | 未取得 | 未精読 |
-| 17 | [【生成モデル】最適輸送入門 - 距離を加味した確率分布の比較が KL divergence の限界を打ち破る！【Oitimal Transport】GM vol. 17 #242 #VRアカデミア](https://www.youtube.com/watch?v=pLTt6lTGRCI) | 取得 | 未取得 | 未精読 |
-| 18 | [【生成モデル】Wasserstein GAN - GAN の学習困難性を打破！ with 最適輸送！【GAN】GM vol. 18 #245 #VRアカデミア](https://www.youtube.com/watch?v=HFpVEoYMwWk) | 取得 | 未取得 | 未精読 |
+| 1 | [【生成モデル】生成モデルは確率分布の創造である【この3要点をおさえるべし】GM vol. 1 #209 #VRアカデミア #GenAI #generativemodels](https://www.youtube.com/watch?v=cav2X8Zd6ps) | 取得 | 取得 | 未精読 |
+| 2 | [【生成モデル】生成と識別 - 本質担当の潜在変数を活用せよ【生成モデルのパラダイム】GM vol. 2 #212 #VRアカデミア #GenAI #generativemodels](https://www.youtube.com/watch?v=WSPhuhtlDRA) | 取得 | 取得 | 未精読 |
+| 3 | [【生成モデル】KL divergence - 確率分布間の距離 ← これだけ分かれば OK【Kullback-Leibler divergence】GM vol. 3 #213 #VRアカデミア](https://www.youtube.com/watch?v=TpFkU6hKU9k) | 取得 | 取得 | 未精読 |
+| 4 | [【生成モデル】変分自由エネルギー / ELBO - 不可能を可能にする神 Loss【変分下限とも言うよ】GM vol. 4 #217 #VRアカデミア](https://www.youtube.com/watch?v=shfTAx-x00c) | 取得 | 取得 | 未精読 |
+| 5 | [【生成モデル】変分自由エネルギーの5つの姿 - 変幻自在な数式変形。便利だが混乱の元凶 ← これを倒す！【変分下限と仲良くね】GM vol. 5 #219 #VRアカデミア](https://www.youtube.com/watch?v=4VgjKYFi2BI) | 取得 | 取得 | 未精読 |
+| 6 | [【生成モデル】Boltzmann Machine - 概要編 - エネルギー関数に情報を埋め込め！【黎明期を探訪しよう】GM vol. 6 #222 #VRアカデミア](https://www.youtube.com/watch?v=FW2tEPyMc7A) | 取得 | 取得 | 未精読 |
+| 7 | [【生成モデル】Boltzmann Machine - 学習編 - 統計力学で学習方法を導出【黎明期を探訪しよう】GM vol. 7 #224 #VRアカデミア](https://www.youtube.com/watch?v=Yv5NQMLXZe4) | 取得 | 取得 | 未精読 |
+| 8 | [【生成モデル】Deep Belief Networks - 手書き数字生成に成功！　大変な学習もガチ解説【黎明期を探訪しよう】GM vol. 8 #226 #VRアカデミア](https://www.youtube.com/watch?v=ZWhOR26jge0) | 取得 | 取得 | 未精読 |
+| 9 | [【生成モデル】VAE - 現代でも活用される基礎部品！【VAE】GM vol. 9 #228 #VRアカデミア](https://www.youtube.com/watch?v=wqmSkzDVKUE) | 取得 | 取得 | 未精読 |
+| 10 | [【生成モデル】GAN - めちゃシンプルなアイデアで超高品質生成が可能に！【GAN】GM vol. 10 #229 #VRアカデミア](https://www.youtube.com/watch?v=PnwkEwccPEE) | 取得 | 取得 | 未精読 |
+| 11 | [【生成モデル】NICE - Jacobian を制御して最尤法で学習【Normalizing Flow】GM vol. 11 #231 #VRアカデミア](https://www.youtube.com/watch?v=EiUx0AyyDMU) | 取得 | 取得 | 未精読 |
+| 12 | [【生成モデル】拡散モデル - 非平衡統計力学にアイデアを得た、ノイズ除去の生成モデル！【Diffusion Models】GM vol. 12 #232 #VRアカデミア](https://www.youtube.com/watch?v=BP8jnfFUD3E) | 取得 | 取得 | 未精読 |
+| 13 | [【生成モデル】拡散モデルの学習 - あの計算も、数式の気持ちに寄り添えば分かる！【Diffusion Models】GM vol. 13 #234 #VRアカデミア](https://www.youtube.com/watch?v=qecFyYS9qcI) | 取得 | 取得 | 未精読 |
+| 14 | [【生成モデル】PixelCNN - 自己回帰でピクセル予測で画像生成の初期モデル【Autoregressive】GM vol. 14 #236 #VRアカデミア](https://www.youtube.com/watch?v=btVMtIVRF-E) | 取得 | 取得 | 未精読 |
+| 15 | [【生成モデル】RealNVP - 1次関数の単純さと可逆性をフル活用【Normalizing Flow】GM vol. 15 #238 #VRアカデミア](https://www.youtube.com/watch?v=N_DNVb97XFg) | 取得 | 取得 | 未精読 |
+| 16 | [【生成モデル】Normalizing Flow - 識別の分布の表現力がボトルネックなのだ【Normalizing Flow】GM vol. 16 #240 #VRアカデミア](https://www.youtube.com/watch?v=-qmjI9wnvyQ) | 取得 | 取得 | 未精読 |
+| 17 | [【生成モデル】最適輸送入門 - 距離を加味した確率分布の比較が KL divergence の限界を打ち破る！【Oitimal Transport】GM vol. 17 #242 #VRアカデミア](https://www.youtube.com/watch?v=pLTt6lTGRCI) | 取得 | 取得 | 未精読 |
+| 18 | [【生成モデル】Wasserstein GAN - GAN の学習困難性を打破！ with 最適輸送！【GAN】GM vol. 18 #245 #VRアカデミア](https://www.youtube.com/watch?v=HFpVEoYMwWk) | 取得 | 取得 | 未精読 |
 

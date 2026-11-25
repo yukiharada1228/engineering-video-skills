@@ -93,7 +93,10 @@ def catalog(playlists,videos):
         '- [有限仮説のベイズ更新](../skills/bayes-conditioning/SKILL.md): 第1回のみ。',
         '- [ニューラルネットの学習計画](../skills/neural-training-framing/SKILL.md): 冒頭4本。',
         '- [CNNの設計確認](../skills/cnn-design-check/SKILL.md): 5〜7本目。',
-        '- [系列タスクの整理](../skills/sequence-task-framing/SKILL.md): 8〜9本目。',
+        '- [系列タスクの整理](../skills/sequence-task-framing/SKILL.md): 8〜12本目。',
+        '- [CNNブロックの比較](../skills/cnn-block-tradeoffs/SKILL.md): 13〜19本目。',
+        '- [言語モデル評価](../skills/language-model-evaluation/SKILL.md): 20本目。',
+        '- [単語埋め込みの目的](../skills/word-embedding-objectives/SKILL.md): 21本目。',
         '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
         '', '```sh','python3 scripts/install.py --allow-drafts --skill factor-analysis-vs-pca',
         'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']

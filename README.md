@@ -4,7 +4,7 @@
 
 **現在はDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
 
-今回追加した11リストは延べ196本、重複を除いて161本・約67時間です。全件の出典と日本語字幕を取得しました。先頭の「いろんな分析シリーズ」11本と「Deep Learning の世界」冒頭9本、先行確認したベイズ第1回の合計21本を字幕全文で精読し、10個の追加Skillに整理しました。精読済みの動画だけを根拠にしています。**161本全体のSkill化は未完了です。** 本体の取得も進行中です。[数学シリーズ一覧と確認状況](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)を参照してください。
+今回追加した11リストは延べ196本、重複を除いて161本・約67時間です。全件の出典と日本語字幕を取得しました。先頭の「いろんな分析シリーズ」11本と「Deep Learning の世界」冒頭21本、先行確認したベイズ第1回の合計33本を字幕全文で精読し、13個の追加Skillに整理しました。精読済みの動画だけを根拠にしています。**161本全体のSkill化は未完了です。** 動画本体と字幕は161本すべて取得済みです。[数学シリーズ一覧と確認状況](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)を参照してください。
 
 ## 導入
 
@@ -53,7 +53,11 @@ python3 scripts/install.py --allow-drafts --target ~/.claude/skills --skill lega
 | [quantification-method-selection](skills/quantification-method-selection/SKILL.md) | 数量化I〜IV類の選択、得点と図の解釈 | AIcia 数量化I〜IV類 |
 | [neural-training-framing](skills/neural-training-framing/SKILL.md) | 入出力、損失、関数族、Dense、学習実験 | AIcia Deep Learning 冒頭4本 |
 | [cnn-design-check](skills/cnn-design-check/SKILL.md) | 畳み込み、pooling、形状、チャネル、比較実験 | AIcia Deep Learning 5〜7本目 |
-| [sequence-task-framing](skills/sequence-task-framing/SKILL.md) | 系列の入出力、状態、Encoder/Decoder、長さ | AIcia Deep Learning 8〜9本目 |
+| [sequence-task-framing](skills/sequence-task-framing/SKILL.md) | 系列の入出力、状態、Encoder/Decoder、長さ | AIcia Deep Learning 8〜12本目 |
+
+| [cnn-block-tradeoffs](skills/cnn-block-tradeoffs/SKILL.md) | Inception、残差、分離畳み込み、SE | AIcia Deep Learning 13〜19本目 |
+| [language-model-evaluation](skills/language-model-evaluation/SKILL.md) | PPL、WER、候補再採点の評価 | AIcia Deep Learning 20本目 |
+| [word-embedding-objectives](skills/word-embedding-objectives/SKILL.md) | CBOW、Skip-gram、学習目的と埋め込み | AIcia Deep Learning 21本目 |
 
 $factor-analysis-vs-pca は潜在構造の解釈と圧縮を選び分ける場面、$bayes-conditioning は逆確率の計算に使えます。
 
