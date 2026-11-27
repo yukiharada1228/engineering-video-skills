@@ -54,11 +54,9 @@ python3 scripts/install.py --allow-drafts --target ~/.claude/skills --skill lega
 | [neural-training-framing](skills/neural-training-framing/SKILL.md) | 入出力、損失、関数族、Dense、学習実験 | AIcia Deep Learning 冒頭4本 |
 | [cnn-design-check](skills/cnn-design-check/SKILL.md) | 畳み込み、pooling、形状、チャネル、比較実験 | AIcia Deep Learning 5〜7本目 |
 | [sequence-task-framing](skills/sequence-task-framing/SKILL.md) | 系列の入出力、状態、Encoder/Decoder、長さ | AIcia Deep Learning 8〜12本目 |
-
 | [cnn-block-tradeoffs](skills/cnn-block-tradeoffs/SKILL.md) | Inception、残差、分離畳み込み、SE | AIcia Deep Learning 13〜19本目 |
 | [language-model-evaluation](skills/language-model-evaluation/SKILL.md) | PPL、WER、候補再採点の評価 | AIcia Deep Learning 20本目 |
 | [word-embedding-objectives](skills/word-embedding-objectives/SKILL.md) | CBOW、Skip-gram、学習目的と埋め込み | AIcia Deep Learning 21本目 |
-
 | [sql-antipattern-review](skills/sql-antipattern-review/SKILL.md) | 関連の格納、NULL、制約、文脈と例外 | 和田卓人 SQLアンチパターン第2版 |
 | [local-app-security-testing](skills/local-app-security-testing/SKILL.md) | ZAPの範囲・認証、SAST、検出結果の判定 | Kyohei DAST・SAST実演 |
 | [frontend-performance-investigation](skills/frontend-performance-investigation/SKILL.md) | クリティカルパス、通信・CPU、遮断・差替え | mizchi LAPRAS公開調査 |
