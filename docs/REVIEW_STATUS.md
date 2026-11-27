@@ -60,3 +60,16 @@
 4. 代表的な実案件でSkillの判断と成果物を評価し、正式化の可否を決める。
 
 自動のファイル検査やCIの成功は、この残作業を完了した証拠にならない。
+
+## 2026-11-27の新規指定4本
+
+以下は動画本体と日本語自動字幕を取得し、字幕全文を精読済み。音声付き全編視聴・紹介ツールの実行は未実施。再生リストの重複登録はせず、AIciaの精読33/161本という状態は維持する。
+
+| 出典 | 確認記録 | Skill |
+|---|---|---|
+| 和田卓人 SQLアンチパターン第2版 | [記録](../sources/notes/mj62B0FlqKI.md) | [sql-antipattern-review](../skills/sql-antipattern-review/SKILL.md) |
+| Kyohei セキュリティテスト | [記録](../sources/notes/6l7aZ07WptE.md) | [local-app-security-testing](../skills/local-app-security-testing/SKILL.md) |
+| mizchi LAPRAS公開調査 | [記録](../sources/notes/j0MtGpJX81E.md) | [frontend-performance-investigation](../skills/frontend-performance-investigation/SKILL.md) |
+| 数理の弾丸 コーディングAIを信頼するための模索 | [記録](../sources/notes/_H4lRPPdiMQ.md) | [ai-code-verification-loop](../skills/ai-code-verification-loop/SKILL.md) |
+
+既存分はGitHubリポジトリ内に残す。ユーザーが削除したローカル導入先への再インストールは行わない。

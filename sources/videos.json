@@ -1,7 +1,7 @@
 [
   {
     "id": "izV1h6o3hgQ",
-    "requested_topic": "ddd",
+    "requested_topic": "関数型の考え方をバックエンドに応用",
     "requested_speaker": "伊藤直也",
     "url": "https://www.youtube.com/watch?v=izV1h6o3hgQ",
     "status": "draft",
@@ -19,7 +19,7 @@
   },
   {
     "id": "qBf910_YiqA",
-    "requested_topic": "ddd",
+    "requested_topic": "関数型の考え方をバックエンドに応用",
     "requested_speaker": "伊藤直也",
     "url": "https://www.youtube.com/watch?v=qBf910_YiqA",
     "status": "draft",
@@ -37,7 +37,7 @@
   },
   {
     "id": "w0oLNoGsGLc",
-    "requested_topic": "ddd",
+    "requested_topic": "関数型の考え方をバックエンドに応用",
     "requested_speaker": "伊藤直也",
     "url": "https://www.youtube.com/watch?v=w0oLNoGsGLc",
     "status": "draft",
@@ -4007,5 +4007,97 @@
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20261122"
+  },
+  {
+    "id": "mj62B0FlqKI",
+    "requested_topic": "TDD、SQL",
+    "requested_speaker": "和田卓人",
+    "url": "https://www.youtube.com/watch?v=mj62B0FlqKI",
+    "status": "caption-reviewed-draft",
+    "title": "【アーカイブ動画】t_wadaさんに聞く！SQLアンチパターン第2版   全27章まとめて紹介！",
+    "duration": 3573,
+    "channel": "Findy (ファインディ)",
+    "upload_date": "20250728",
+    "review": {
+      "media_downloaded": true,
+      "automatic_japanese_captions_downloaded": true,
+      "caption_analysis": "reviewed",
+      "caption_review_range_seconds": [
+        0,
+        3571
+      ],
+      "full_audiovisual_review": false,
+      "reviewed_on": "2026-11-27",
+      "caption_transcript_sha256": "da8ff31b73482fc992fbfa9f987b761222d9fdd43f254f4c81a8fcfe0d157515"
+    }
+  },
+  {
+    "id": "6l7aZ07WptE",
+    "requested_topic": "セキュリティ",
+    "requested_speaker": "Kyohei oss",
+    "url": "https://www.youtube.com/watch?v=6l7aZ07WptE",
+    "status": "caption-reviewed-draft",
+    "title": "【これ1本で分かる】ゼロからアプリのセキュリティテストをする方法",
+    "duration": 3520,
+    "channel": "Kyohei - OSS, 外資IT",
+    "upload_date": "20250929",
+    "review": {
+      "media_downloaded": true,
+      "automatic_japanese_captions_downloaded": true,
+      "caption_analysis": "reviewed",
+      "caption_review_range_seconds": [
+        0,
+        3517
+      ],
+      "full_audiovisual_review": false,
+      "reviewed_on": "2026-11-27",
+      "caption_transcript_sha256": "c1a30c43bade87f2cdb5e7474f0c4b5d71f4a1e5806df362659070d335bff079"
+    }
+  },
+  {
+    "id": "_H4lRPPdiMQ",
+    "requested_topic": "LLM",
+    "requested_speaker": "数理の弾丸",
+    "url": "https://www.youtube.com/watch?v=_H4lRPPdiMQ",
+    "status": "caption-reviewed-draft",
+    "title": "コーディングAIを信頼するための模索",
+    "duration": 4349,
+    "channel": "数理の弾丸",
+    "upload_date": "20261022",
+    "review": {
+      "media_downloaded": true,
+      "automatic_japanese_captions_downloaded": true,
+      "caption_analysis": "reviewed",
+      "caption_review_range_seconds": [
+        0,
+        4322
+      ],
+      "full_audiovisual_review": false,
+      "reviewed_on": "2026-11-27",
+      "caption_transcript_sha256": "3125d82488cebf555a43b72175e8b231bd8d0d84bbc2a0d2ac35fa6aebd81d38"
+    }
+  },
+  {
+    "id": "j0MtGpJX81E",
+    "requested_topic": "フロントエンド",
+    "requested_speaker": "mizchi",
+    "url": "https://www.youtube.com/watch?v=j0MtGpJX81E",
+    "status": "caption-reviewed-draft",
+    "title": "mizchiさんによる「LAPRAS 公開パフォーマンスチューニング」~調査編~",
+    "duration": 9378,
+    "channel": "LAPRAS公式",
+    "upload_date": "20241202",
+    "review": {
+      "media_downloaded": true,
+      "automatic_japanese_captions_downloaded": true,
+      "caption_analysis": "reviewed",
+      "caption_review_range_seconds": [
+        0,
+        9362
+      ],
+      "full_audiovisual_review": false,
+      "reviewed_on": "2026-11-27",
+      "caption_transcript_sha256": "00986771cc36176a0a6da036a6ba46c9c8e5ac4f322803a9317110b83ff25ab6"
+    }
   }
 ]

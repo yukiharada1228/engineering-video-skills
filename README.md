@@ -1,8 +1,8 @@
 # Engineering Video Skills
 
-日本語の技術講演12本に基づく10個のAgent Skillsに、AIcia Solid Projectの数学・機械学習11再生リストを追加しています。独自に再構成した資料であり、登壇者による公式・監修済みのSkillsではありません。
+日本語の技術講演12本に基づく10個のAgent Skillsと、新規4本に基づく4個のSkillsに、AIcia Solid Projectの数学・機械学習11再生リストを追加しています。独自に再構成した資料であり、登壇者による公式・監修済みのSkillsではありません。
 
-**現在はDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
+**現在は全27個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
 
 今回追加した11リストは延べ196本、重複を除いて161本・約67時間です。全件の出典と日本語字幕を取得しました。先頭の「いろんな分析シリーズ」11本と「Deep Learning の世界」冒頭21本、先行確認したベイズ第1回の合計33本を字幕全文で精読し、13個の追加Skillに整理しました。精読済みの動画だけを根拠にしています。**161本全体のSkill化は未完了です。** 動画本体と字幕は161本すべて取得済みです。[数学シリーズ一覧と確認状況](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)を参照してください。
 
@@ -59,6 +59,11 @@ python3 scripts/install.py --allow-drafts --target ~/.claude/skills --skill lega
 | [language-model-evaluation](skills/language-model-evaluation/SKILL.md) | PPL、WER、候補再採点の評価 | AIcia Deep Learning 20本目 |
 | [word-embedding-objectives](skills/word-embedding-objectives/SKILL.md) | CBOW、Skip-gram、学習目的と埋め込み | AIcia Deep Learning 21本目 |
 
+| [sql-antipattern-review](skills/sql-antipattern-review/SKILL.md) | 関連の格納、NULL、制約、文脈と例外 | 和田卓人 SQLアンチパターン第2版 |
+| [local-app-security-testing](skills/local-app-security-testing/SKILL.md) | ZAPの範囲・認証、SAST、検出結果の判定 | Kyohei DAST・SAST実演 |
+| [frontend-performance-investigation](skills/frontend-performance-investigation/SKILL.md) | クリティカルパス、通信・CPU、遮断・差替え | mizchi LAPRAS公開調査 |
+| [ai-code-verification-loop](skills/ai-code-verification-loop/SKILL.md) | 受け入れ条件、観測、検査とレビューの評価 | 数理の弾丸 コーディングAIの検証 |
+
 $factor-analysis-vs-pca は潜在構造の解釈と圧縮を選び分ける場面、$bayes-conditioning は逆確率の計算に使えます。
 
 使用例: `$legacy-tdd このハンドラーにテストがありません。既存動作を保護して仕様変更したいです。`
@@ -85,3 +90,5 @@ docs/                           確認状態と拡張手順
 動画・字幕・スライドは各権利者の資料です。GitHubには元動画、全文字幕、抽出画像を含めません。ローカルの `local/raw/<video-id>/` に保存します。配布するのは自作の手順・要点・出典リンクです。各Skillのreferenceにも出典を同梱し、切り出して導入しても追跡できるようにしています。
 
 ソースごとの原資料は [sources/videos.json](sources/videos.json) と [sources/notes](sources/notes) から参照できます。
+
+2026-11-27に新規指定4本の動画・字幕を取得し、字幕全文を精読して4個のSkillを追加しました。SQLは書籍の案内と具体例、フロントエンドは性能の調査、LLM枠はAI生成コードの検証が対象です。残るAIcia 128本の精読は未完了です。ローカルのSkills領域へのインストールは行っていません。
