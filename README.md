@@ -1,6 +1,6 @@
 # Engineering Video Skills
 
-日本語の技術・学習設計動画22本に基づく19個のAgent Skillsに、AIcia Solid Projectの数学・機械学習11再生リストを追加しています。独自に再構成した資料であり、登壇者による公式・監修済みのSkillsではありません。
+日本語の技術・プレゼン動画22本に基づく19個のAgent Skillsに、AIcia Solid Projectの数学・機械学習11再生リストを追加しています。独自に再構成した資料であり、登壇者による公式・監修済みのSkillsではありません。
 
 **現在は全32個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
 
@@ -67,7 +67,7 @@ python3 scripts/install.py --allow-drafts --target ~/.claude/skills --skill lega
 | [react-server-component-boundaries](skills/react-server-component-boundaries/SKILL.md) | Server/Client境界、Context、ライブラリの配置 | ふろらぼ RSC概要・実践編 |
 | [next-cache-revalidation](skills/next-cache-revalidation/SKILL.md) | パス・タグの再検証、即時失効、SWR | ふろらぼ RSCキャッシュ編 |
 | [event-sourcing-consistency](skills/event-sourcing-consistency/SKILL.md) | Saga・Outbox・CQRS、イベント保存・再構築と並行更新 | 成瀬允宣 イベントソーシング |
-| [learning-experience-validation](skills/learning-experience-validation/SKILL.md) | 学習の余白、初回利用、成果と導入の仮説検証 | リ レウォン 漢字ミッション |
+| [presentation-story-rehearsal](skills/presentation-story-rehearsal/SKILL.md) | プレゼン構成、話と表示の同期、録画練習、質疑 | リ レウォン 漢字ミッションの発表 |
 
 $factor-analysis-vs-pca は潜在構造の解釈と圧縮を選び分ける場面、$bayes-conditioning は逆確率の計算に使えます。
 

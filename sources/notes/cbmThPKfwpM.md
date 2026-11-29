@@ -1,29 +1,31 @@
-# 漢字ミッション：学習体験と入口の設計
+# 漢字ミッションのプレゼン：構成・同期・練習・質疑
 
-- 出典: [NewsPicks /ニューズピックスの動画](https://www.youtube.com/watch?v=cbmThPKfwpM)
+- 出典: [NewsPicks /ニューズピックス](https://www.youtube.com/watch?v=cbmThPKfwpM)
 - タイトル: 【神プレゼン】ホリエモンが認めた天才小学6年生が「学びのイノベーション」を提案(メイクマネーU-24)
-- 発表者: リ レウォン。番組の紹介と質疑を含む約896秒の公開動画。
-- 確認日: 2026-11-30。動画本体・日本語自動字幕を取得し、字幕のある3〜885秒を全文精読。音声付き全編視聴、スライド画像の照合、教材の試用は未実施。末尾は番組の予告を含む。リンク先説明にある別の64分版は対象外。
-- 自動字幕には人名・商品名・漢字用語の誤認識が多い。人名と「漢ミツ」は動画説明文を参照し、不明瞭な語を逐語引用しない。
+- 発表者: リ レウォン。約896秒の公開動画。別の64分版は対象外。
+- 2026-11-30に動画・日本語自動字幕を取得し、3〜885秒の字幕全文を精読。同日にプレゼンの観点で再読。音声付き全編視聴、スライド画像・アニメーション・話速の実測は未実施。末尾は番組予告を含む。
+- 自動字幕の人名・商品名に誤認識がある。表記は動画説明文を参照。逐語的な引用ではなく独自の分析としてまとめる。
 
-## 発表から読み取れる設計
+## 本編の構成の分析
 
-[47秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=47s)から、自分が漢字ドリルをつらいと感じる理由を起点に、意味や熟語を理解し自分の言葉にする学習への転換を提案する。これは発表者の課題認識であり、反復練習や筆記の効果を否定する比較研究ではない。
+[47秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=47s)では、自分が苦痛に感じる具体的な経験を起点にする。[71秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=71s)から既存教材を構成要素へ分け、目的に照らして変える要素を示し、[105秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=105s)で新しい呼び方へつなぐ。「問題→前提の見直し→提案」という流れとして読み取れる。
 
-[110秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=110s)から、漢字を中心に読み・意味・用例等を配置する9マスの構成を説明。枠組みを与えつつ、何を調べ、どう埋めるかに選択の余地を残す。[150秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=150s)から試用者の異なる発見や余白の使い方を紹介し、[179秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=179s)では共有による知識の広がりを述べる。試用人数・比較条件・定量的な到達度は示されていない。「右脳」等の説明は効果の根拠として採用しない。
+[110秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=110s)から具体的な構成を説明し、[150秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=150s)から試用例で使った際の違いを伝える。抽象的な主張に具体例を続け、聴き手が提案を想像できる順序になっている。
 
-[194秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=194s)以降、説明が完成済みの教材と、自分で調べて作る体験を対比。[244秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=244s)から、指示を待つ状態と、自由を与えられても動けない状態を課題として挙げる。ここからSkillでは「足場と探索の余地を両方設計する」という判断に再構成した。
+[194秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=194s)から従来案を再び取り上げ、[216秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=216s)付近で体験の差を対比。[244秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=244s)からより広い課題へつなぎ、[271秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=271s)で目指す変化を述べて締める。構成を実務向けに抽出した分析であり、本人がこの構成理論を説明したわけではない。
 
-## 質疑で分離すべき論点
+## 話とスライドの関係についての発言
 
-[312秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=312s)から審査員は伝える力やスライドとの同期を評価。[425秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=425s)以降、発表者は録画や他者のフィードバックを使った反復練習を説明する。発表の評価と、教材の効果・売上は別の話である。
+[312秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=312s)から審査員が伝える能力とスライドの演出を評価し、[338秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=338s)付近で話す前後とスライドの使い方に言及する。[379秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=379s)以降は言い回し等の取り入れ方、[411秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=411s)から分かりやすい構成を考える制作の過程が話題になる。
 
-[481秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=481s)から印刷物と学校等への普及を相談。[510秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=510s)以降は、長いプレゼンで価値が伝わっても、名前や見せ方だけで小学生が始めたくなるかという入口の不足が指摘される。教材の中身と訴求方法を分けて検証する根拠になる。
+[425秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=425s)から練習量を尋ねられ、発表者は以前の大会を含め多数回練習し、録画と他者のフィードバックを利用したと説明。[451秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=451s)から操作と発話の同期を審査員が強く評価する。精度に関する表現は審査員の感想であり、当方が0.1秒単位で測定した結果ではない。
 
-[598秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=598s)から作品交換、デジタル化、順位づけ等の提案がある。[654秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=654s)のデータ活用、[702秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=702s)のコミュニティや学習プラットフォームも将来案であり、実装・有効性の確認ではない。
+## 質疑から学べること
 
-[771秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=771s)から学校への導入の難しさが話題になり、[824秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=824s)以降は作り手を支える編集者・プロデューサーの役割が論じられる。
+[354秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=354s)から資金使途、[481秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=481s)から普及方法が問われる。提案の魅力を語る本編とは別に、協力してほしいことと実現の道筋を準備する余地がある。
 
-## Skill独自の補足と限界
+[510秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=510s)以降、名称・打ち出し方への指摘に対して教材内容の違いを説明し、[542秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=542s)から質問者が論点を戻す。質疑では聞かれた論点を捉える必要がある。[575秒](https://www.youtube.com/watch?v=cbmThPKfwpM&t=575s)以降は、プレゼンを聞けば魅力が伝わっても対象の小学生へ短い入口で届くかという指摘。相手や接触時間に合わせて伝え方を変える根拠になる。
 
-到達目標、事前・事後と時間を置いた課題、着手と継続の行動観察、誤りを確かめる支援、競争以外の参加方法、利用者と導入者の分離は、動画の論点を実務に使うために追加した検証上の助言。発表者が実施した研究や審査員が証明した効果として扱わない。具体的な学習法の効果量、現在の商品販売状況、現在の学校導入実績はこの資料では判断しない。
+## 独自補足と限界
+
+台本と表示を対応させる作業表、対象に近い人へ理解を聞く方法、時間内に結論へ到達する確認、明確な次の行動の依頼は実務用の独自補足。実際のスライド装飾や身振り、視線、声の抑揚は未照合なので評価していない。称賛された発表の一例から成功率や汎用的な効果を保証しない。教材の教育効果を検証するSkillとしては扱わない。

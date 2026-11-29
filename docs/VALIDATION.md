@@ -59,3 +59,7 @@ React/Next.js/SWRの一次資料と実行境界・キャッシュAPIを照合。
 ## 2026-11-30 学習体験Skill追加
 
 32 Skills・183 sourcesの参照と配布物検査、追加Skillのquick_validate、既存unittest 2件が成功。GitHub Markdown APIでREADMEが1表・33行として描画されることを確認。追加Skillの一時ディレクトリへの導入が成功。教育効果や実案件でのSkill動作の検証は未実施。
+
+## 2026-11-30 プレゼンSkillへの修正
+
+旧学習体験Skillを削除し、presentation-story-rehearsalに置換。32 Skills・183 sourcesの参照検査、新Skillのquick_validate、既存unittest 2件が成功。GitHub Markdown APIでREADMEは1表・33行。字幕を再読して構成と質疑を照合。実演・同期の測定は未実施。
