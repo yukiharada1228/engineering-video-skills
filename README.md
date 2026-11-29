@@ -30,6 +30,8 @@ python3 scripts/install.py --allow-drafts --target ~/.claude/skills --skill lega
 
 他クライアントでの自動発見は、そのクライアントの仕様に従ってください。Skillフォルダは参照を含めて独立しており、リポジトリ全体を実行時に必要としません。
 
+システム統合・RSCの新規3個については、[利用例と個別導入手順](docs/NOV29_SKILLS.md)を参照してください。
+
 ## Skill一覧
 
 | Skill | 使う場面 | 主な出典 |
