@@ -4218,5 +4218,28 @@
       "reviewed_on": "2026-11-30",
       "caption_transcript_sha256": "2f51fe11cadc2550270d0c9a74677f9c3ccf5626b7a60b1c2f4aee8d94fd15fc"
     }
+  },
+  {
+    "id": "cbmThPKfwpM",
+    "requested_topic": "学習体験の設計と事業検証",
+    "requested_speaker": "リ レウォン",
+    "url": "https://www.youtube.com/watch?v=cbmThPKfwpM",
+    "status": "caption-reviewed-draft",
+    "title": "【神プレゼン】ホリエモンが認めた天才小学6年生が「学びのイノベーション」を提案(メイクマネーU-24)",
+    "duration": 896,
+    "channel": "NewsPicks /ニューズピックス",
+    "upload_date": "20221222",
+    "review": {
+      "media_downloaded": true,
+      "automatic_japanese_captions_downloaded": true,
+      "caption_analysis": "reviewed",
+      "caption_review_range_seconds": [
+        0,
+        885
+      ],
+      "full_audiovisual_review": false,
+      "reviewed_on": "2026-11-30",
+      "caption_transcript_sha256": "2561c353dc97756a0e7e04c7ea7fb6bee4d76b74a999e00320e01e7aa74930d3"
+    }
   }
 ]

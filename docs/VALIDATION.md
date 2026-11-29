@@ -55,3 +55,7 @@ React/Next.js/SWRの一次資料と実行境界・キャッシュAPIを照合。
 ## 2026-11-30 イベントソーシング
 
 31 Skills・182出典の配布・参照検証と既存2テスト、新規Skillのquick_validate、一時フォルダへの参照資料込み導入が成功。GitHub Markdown APIでREADMEが1テーブル・見出しを含む32行となることを確認した。講義の字幕全文を精読し、イベントソーシングの適用限界、Cosmos DBのbatchと並行制御は公式資料とも照合。サンプルの実行・障害試験・音声付き全編視聴は未実施。
+
+## 2026-11-30 学習体験Skill追加
+
+32 Skills・183 sourcesの参照と配布物検査、追加Skillのquick_validate、既存unittest 2件が成功。GitHub Markdown APIでREADMEが1表・33行として描画されることを確認。追加Skillの一時ディレクトリへの導入が成功。教育効果や実案件でのSkill動作の検証は未実施。
