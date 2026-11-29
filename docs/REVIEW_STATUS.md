@@ -86,3 +86,7 @@
 | Next.jsのキャッシュとSWR | [確認記録](../sources/notes/efB4Ply2plI.md) | [next-cache-revalidation](../skills/next-cache-revalidation/SKILL.md) |
 
 キャッシュ編159秒・167秒の画像を確認。updateTagの第2引数の例は公式APIと一致せず採用しない。Context・イベント・SWRの実行場所も公式仕様と照合し、出典メモへ訂正を分離した。
+
+## 2026-11-30 イベントソーシング
+
+[成瀬允宣の講義](../sources/notes/Jtcp9ry8ZcE.md)の動画本体・日本語字幕を取得し、字幕全文を精読。[event-sourcing-consistency](../skills/event-sourcing-consistency/SKILL.md)を追加。音声付き全編視聴・サンプルコードの実行・コード画像の全行照合は未実施。AIciaの精読は33/161本のまま。
