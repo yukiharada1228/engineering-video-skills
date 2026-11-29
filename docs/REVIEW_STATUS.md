@@ -73,3 +73,16 @@
 | 数理の弾丸 コーディングAIを信頼するための模索 | [記録](../sources/notes/_H4lRPPdiMQ.md) | [ai-code-verification-loop](../skills/ai-code-verification-loop/SKILL.md) |
 
 既存分はGitHubリポジトリ内に残す。ユーザーが削除したローカル導入先への再インストールは行わない。
+
+## 2026-11-29の新規4本
+
+4本の動画本体と字幕を取得し、字幕全文を精読。音声付き全編視聴や紹介コードの実行は未実施。AIciaの精読33/161本は変えていない。
+
+| 出典 | 記録 | Skill |
+|---|---|---|
+| マルチブランドのシステム統合 | [確認記録](../sources/notes/JN4kGYbQMJ8.md) | [multibrand-system-integration](../skills/multibrand-system-integration/SKILL.md) |
+| React Server Components概要 | [確認記録](../sources/notes/_B5TAFsOl5g.md) | [react-server-component-boundaries](../skills/react-server-component-boundaries/SKILL.md) |
+| RSCの設計とClient境界 | [確認記録](../sources/notes/qOC5gMhNxA8.md) | [react-server-component-boundaries](../skills/react-server-component-boundaries/SKILL.md) |
+| Next.jsのキャッシュとSWR | [確認記録](../sources/notes/efB4Ply2plI.md) | [next-cache-revalidation](../skills/next-cache-revalidation/SKILL.md) |
+
+キャッシュ編159秒・167秒の画像を確認。updateTagの第2引数の例は公式APIと一致せず採用しない。Context・イベント・SWRの実行場所も公式仕様と照合し、出典メモへ訂正を分離した。

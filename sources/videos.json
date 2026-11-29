@@ -4099,5 +4099,101 @@
       "reviewed_on": "2026-11-27",
       "caption_transcript_sha256": "00986771cc36176a0a6da036a6ba46c9c8e5ac4f322803a9317110b83ff25ab6"
     }
+  },
+  {
+    "id": "JN4kGYbQMJ8",
+    "url": "https://www.youtube.com/watch?v=JN4kGYbQMJ8",
+    "requested_speaker": "伊藤直也",
+    "requested_topic": "マルチブランドのシステム統合",
+    "status": "caption-reviewed-draft",
+    "title": "ヤフートラベルのシステムリニューアル  一休 com とのシステム統合 -日本語版-",
+    "duration": 2771,
+    "channel": "Tech-Verse",
+    "upload_date": "20221130",
+    "review": {
+      "media_downloaded": true,
+      "automatic_japanese_captions_downloaded": true,
+      "caption_analysis": "reviewed",
+      "caption_review_range_seconds": [
+        0,
+        2769
+      ],
+      "full_audiovisual_review": false,
+      "reviewed_on": "2026-11-29",
+      "caption_transcript_sha256": "7074cf3caa8752fd87d1db70b250f56f45569d4f7410eae646b621419c124116"
+    }
+  },
+  {
+    "id": "_B5TAFsOl5g",
+    "url": "https://www.youtube.com/watch?v=_B5TAFsOl5g",
+    "requested_speaker": "ふろらぼ",
+    "requested_topic": "React Server Components概要",
+    "status": "caption-reviewed-draft",
+    "title": "【RSC概要編】冥鳴ひまりと徹底入門！React Server Componentsをしっかり解説します！CSR / SSRとの比較！【Part 1】",
+    "duration": 546,
+    "channel": "ふろらぼ",
+    "upload_date": "20251129",
+    "review": {
+      "media_downloaded": true,
+      "automatic_japanese_captions_downloaded": true,
+      "caption_analysis": "reviewed",
+      "caption_review_range_seconds": [
+        0,
+        541
+      ],
+      "full_audiovisual_review": false,
+      "reviewed_on": "2026-11-29",
+      "caption_transcript_sha256": "017f056bdf98ff10076f22c2a00ac98685730abb52905639e17b2d271f5a675b"
+    }
+  },
+  {
+    "id": "qOC5gMhNxA8",
+    "url": "https://www.youtube.com/watch?v=qOC5gMhNxA8",
+    "requested_speaker": "ふろらぼ",
+    "requested_topic": "RSCの設計とClient境界",
+    "status": "caption-reviewed-draft",
+    "title": "【RSC実践編】冥鳴ひまりが徹底解説！React Server Componentsの実装ノウハウを伝授します！【Part 2】",
+    "duration": 526,
+    "channel": "ふろらぼ",
+    "upload_date": "20251207",
+    "review": {
+      "media_downloaded": true,
+      "automatic_japanese_captions_downloaded": true,
+      "caption_analysis": "reviewed",
+      "caption_review_range_seconds": [
+        0,
+        525
+      ],
+      "full_audiovisual_review": false,
+      "reviewed_on": "2026-11-29",
+      "caption_transcript_sha256": "5a54a8e8f49645578698d93c2bb82d9d8e8a1db9ff7d033944a0607315a0245c"
+    }
+  },
+  {
+    "id": "efB4Ply2plI",
+    "url": "https://www.youtube.com/watch?v=efB4Ply2plI",
+    "requested_speaker": "ふろらぼ",
+    "requested_topic": "Next.jsのキャッシュとSWR",
+    "status": "caption-reviewed-draft",
+    "title": "【RSCキャッシュ編】冥鳴ひまりが徹底解説！React Server Componentsのキャッシュ戦略を伝授します！Next.js / SWR【Part 3】",
+    "duration": 384,
+    "channel": "ふろらぼ",
+    "upload_date": "20251225",
+    "review": {
+      "media_downloaded": true,
+      "automatic_japanese_captions_downloaded": true,
+      "caption_analysis": "reviewed",
+      "caption_review_range_seconds": [
+        0,
+        377
+      ],
+      "full_audiovisual_review": false,
+      "reviewed_on": "2026-11-29",
+      "caption_transcript_sha256": "55e1ce431285c56799e94f6cce21b5859f8138e011abd74d6a29174787f23205",
+      "representative_frames_seconds": [
+        159,
+        167
+      ]
+    }
   }
 ]
