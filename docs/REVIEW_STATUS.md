@@ -91,6 +91,6 @@
 
 [成瀬允宣の講義](../sources/notes/Jtcp9ry8ZcE.md)の動画本体・日本語字幕を取得し、字幕全文を精読。[event-sourcing-consistency](../skills/event-sourcing-consistency/SKILL.md)を追加。音声付き全編視聴・サンプルコードの実行・コード画像の全行照合は未実施。AIciaの精読は33/161本のまま。
 
-## 2026-11-30 学習体験の設計
+## 2026-11-30 プレゼンSkillへの修正
 
-[漢字ミッションのプレゼン](../sources/notes/cbmThPKfwpM.md)の動画本体と日本語自動字幕を取得し、3〜885秒の字幕全文を精読。[learning-experience-validation](../skills/learning-experience-validation/SKILL.md)へ再構成。音声付き全編視聴・教材の試用は未実施。学習効果は未実証として扱い、審査員の提案と独自の検証方法を分けた。AIciaの精読33/161本は変更していない。
+ユーザーの意図に合わせ、誤って作成した learning-experience-validation を削除し、[presentation-story-rehearsal](../skills/presentation-story-rehearsal/SKILL.md)へ置換。[同じ動画の字幕全文](../sources/notes/cbmThPKfwpM.md)をプレゼンの観点で再読し、構成、審査員による同期の評価、発表者が述べた録画練習、質疑の論点を整理した。音声付き全編視聴・視覚演出の照合・同期の実測は未実施。動画数・AIciaの確認状況は変更なし。
