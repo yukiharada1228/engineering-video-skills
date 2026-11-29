@@ -1,8 +1,8 @@
 # Engineering Video Skills
 
-日本語の技術動画21本に基づく18個のAgent Skillsに、AIcia Solid Projectの数学・機械学習11再生リストを追加しています。独自に再構成した資料であり、登壇者による公式・監修済みのSkillsではありません。
+日本語の技術・学習設計動画22本に基づく19個のAgent Skillsに、AIcia Solid Projectの数学・機械学習11再生リストを追加しています。独自に再構成した資料であり、登壇者による公式・監修済みのSkillsではありません。
 
-**現在は全31個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
+**現在は全32個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
 
 今回追加した11リストは延べ196本、重複を除いて161本・約67時間です。全件の出典と日本語字幕を取得しました。先頭の「いろんな分析シリーズ」11本と「Deep Learning の世界」冒頭21本、先行確認したベイズ第1回の合計33本を字幕全文で精読し、13個の追加Skillに整理しました。精読済みの動画だけを根拠にしています。**161本全体のSkill化は未完了です。** 動画本体と字幕は161本すべて取得済みです。[数学シリーズ一覧と確認状況](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)を参照してください。
 
@@ -67,6 +67,7 @@ python3 scripts/install.py --allow-drafts --target ~/.claude/skills --skill lega
 | [react-server-component-boundaries](skills/react-server-component-boundaries/SKILL.md) | Server/Client境界、Context、ライブラリの配置 | ふろらぼ RSC概要・実践編 |
 | [next-cache-revalidation](skills/next-cache-revalidation/SKILL.md) | パス・タグの再検証、即時失効、SWR | ふろらぼ RSCキャッシュ編 |
 | [event-sourcing-consistency](skills/event-sourcing-consistency/SKILL.md) | Saga・Outbox・CQRS、イベント保存・再構築と並行更新 | 成瀬允宣 イベントソーシング |
+| [learning-experience-validation](skills/learning-experience-validation/SKILL.md) | 学習の余白、初回利用、成果と導入の仮説検証 | リ レウォン 漢字ミッション |
 
 $factor-analysis-vs-pca は潜在構造の解釈と圧縮を選び分ける場面、$bayes-conditioning は逆確率の計算に使えます。
 
