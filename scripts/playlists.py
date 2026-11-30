@@ -169,6 +169,7 @@ def catalog(playlists,videos):
         '- [ボルツマン学習の二つの相の照合](../skills/boltzmann-learning-phase-check/SKILL.md): 生成モデル第7回。',
         '- [DBNの生成・推定・学習の点検](../skills/deep-belief-training-check/SKILL.md): 生成モデル第8回。',
         '- [VAEの損失と再パラメータ化の点検](../skills/vae-reparameterization-check/SKILL.md): 生成モデル第9回。',
+        '- [GANの目的関数と交互更新の点検](../skills/gan-alternating-update-check/SKILL.md): 生成モデル第10回。',
         '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
         '', '```sh',"npx skills add yukiharada1228/engineering-video-skills --skill factor-analysis-vs-pca",
         'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']
