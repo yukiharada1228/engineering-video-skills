@@ -118,3 +118,7 @@ BERT・GPT-2・XLNet前後編の4本を提示順で字幕全文精読。bert-tas
 ## 2026-11-30 T5・Scaling Law
 
 提示順で2本を字幕全文精読し、text-to-text-task-designとlanguage-model-scaling-planを追加。精読51/161本・残り110本。T5のsentinelと欠落spanのtarget、各タスクの出力解析、学習token量と経験則の条件を補足。2020年の配分を現在の万能な最適値とせず、後続研究との違いも独自補足として記録した。音声付き全編視聴・学習実行は未実施。
+
+## 2026-11-30 GPT-3シリーズ
+
+提示順で最後の4本を字幕全文精読し、sparse-attention-tradeoffs、in-context-example-design、language-model-impact-reviewを追加。Deep Learning全43本の確認が終わり、AIcia全体は55/161本・残り106本。denseとsparseの交互使用、重み更新のない例示、能力の限界と影響・介入・資源消費を整理した。歴史的な性能や脅威観測を現在へ流用しない。音声付き全編視聴・モデル実験は未実施。

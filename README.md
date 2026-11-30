@@ -2,9 +2,9 @@
 
 日本語の技術・プレゼン動画22本に基づく19個のAgent Skillsに、AIcia Solid Projectの数学・機械学習11再生リストを追加しています。独自に再構成した資料であり、登壇者による公式・監修済みのSkillsではありません。
 
-**現在は全47個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
+**現在は全50個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
 
-今回追加した11リストは延べ196本、重複を除いて161本・約67時間です。全件の出典と日本語字幕を取得しました。先頭の「いろんな分析シリーズ」11本と「Deep Learning の世界」冒頭39本、先行確認したベイズ第1回の合計51本を字幕全文で精読し、28個の追加Skillに整理しました。精読済みの動画だけを根拠にしています。**161本全体のSkill化は未完了です。** 動画本体と字幕は161本すべて取得済みです。[数学シリーズ一覧と確認状況](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)を参照してください。
+今回追加した11リストは延べ196本、重複を除いて161本・約67時間です。全件の出典と日本語字幕を取得しました。先頭の「いろんな分析シリーズ」11本と「Deep Learning の世界」全43本、先行確認したベイズ第1回の合計55本を字幕全文で精読し、31個の追加Skillに整理しました。精読済みの動画だけを根拠にしています。**161本全体のSkill化は未完了です。** 動画本体と字幕は161本すべて取得済みです。[数学シリーズ一覧と確認状況](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)を参照してください。
 
 ## 導入
 
@@ -19,7 +19,7 @@ npx skills add yukiharada1228/engineering-video-skills --list
 # 必要なSkillをCodexのユーザー領域へ導入
 npx skills add yukiharada1228/engineering-video-skills --skill presentation-story-rehearsal -a codex -g
 
-# 全47個をCodexへ導入（全件DRAFT）
+# 全50個をCodexへ導入（全件DRAFT）
 npx skills add yukiharada1228/engineering-video-skills --skill '*' -a codex -g
 ```
 
@@ -69,6 +69,9 @@ npx skills add yukiharada1228/engineering-video-skills --skill '*' -a codex -g
 | [shared-parameter-model-design](skills/shared-parameter-model-design/SKILL.md) | パラメータ共有の効果とコストを比較する | AIcia Deep Learning 37本目 |
 | [text-to-text-task-design](skills/text-to-text-task-design/SKILL.md) | 言語タスクをテキスト入出力へ揃える | AIcia Deep Learning 38本目 |
 | [language-model-scaling-plan](skills/language-model-scaling-plan/SKILL.md) | 言語モデルの規模と計算予算を検討する | AIcia Deep Learning 39本目 |
+| [sparse-attention-tradeoffs](skills/sparse-attention-tradeoffs/SKILL.md) | 疎なAttentionの接続と実行コストを点検する | AIcia GPT-3シリーズ |
+| [in-context-example-design](skills/in-context-example-design/SKILL.md) | 文脈内の例示と評価条件を設計する | AIcia GPT-3シリーズ |
+| [language-model-impact-review](skills/language-model-impact-review/SKILL.md) | 言語モデルの影響と介入を評価する | AIcia GPT-3シリーズ |
 | [sql-antipattern-review](skills/sql-antipattern-review/SKILL.md) | 関連の格納、NULL、制約、文脈と例外 | 和田卓人 SQLアンチパターン第2版 |
 | [local-app-security-testing](skills/local-app-security-testing/SKILL.md) | ZAPの範囲・認証、SAST、検出結果の判定 | Kyohei DAST・SAST実演 |
 | [frontend-performance-investigation](skills/frontend-performance-investigation/SKILL.md) | クリティカルパス、通信・CPU、遮断・差替え | mizchi LAPRAS公開調査 |
@@ -106,7 +109,7 @@ docs/                           確認状態と拡張手順
 
 ソースごとの原資料は [sources/videos.json](sources/videos.json) と [sources/notes](sources/notes) から参照できます。
 
-2026-11-27に新規指定4本の動画・字幕を取得し、字幕全文を精読して4個のSkillを追加しました。SQLは書籍の案内と具体例、フロントエンドは性能の調査、LLM枠はAI生成コードの検証が対象です。残るAIcia 110本の精読は未完了です。ローカルのSkills領域へのインストールは行っていません。
+2026-11-27に新規指定4本の動画・字幕を取得し、字幕全文を精読して4個のSkillを追加しました。SQLは書籍の案内と具体例、フロントエンドは性能の調査、LLM枠はAI生成コードの検証が対象です。残るAIcia 106本の精読は未完了です。ローカルのSkills領域へのインストールは行っていません。
 
 2026-11-29にシステム統合1本・RSCシリーズ3本を追加し、字幕全文を精読。3個のSkillsに整理し、RSCの説明・キャッシュAPIを公式資料と照合しました。新規3個のローカル導入は未実施です。
 
