@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-12-01T00:40:07+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-12-01T00:44:41+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 120/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 123/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -72,6 +72,8 @@
 - [n-step収益とλ-returnの範囲・重みを点検する](../skills/multistep-return-check/SKILL.md): 強化学習第17〜18回。
 - [累積traceの更新と前方・後方の関係を点検する](../skills/eligibility-trace-check/SKILL.md): 強化学習第19〜21回（第20回は前後編）。
 - [深層強化学習の近似対象と目的を対応させる](../skills/deep-rl-objective-framing/SKILL.md): 強化学習第22回。
+- [方策勾配の目的・標本分布・baselineを点検する](../skills/policy-gradient-estimator-check/SKILL.md): 強化学習第23回・第24回前半。
+- [平均報酬の方策勾配と差分価値の条件を点検する](../skills/average-reward-policy-check/SKILL.md): 強化学習第24回後半。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -271,7 +273,7 @@ python3 scripts/playlists.py catalog
 
 ## 9. 強化学習の探検
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR) / 43本 / 字幕精読 23本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR) / 43本 / 字幕精読 26本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
@@ -298,9 +300,9 @@ python3 scripts/playlists.py catalog
 | 21 | [【強化学習】eligibility trace 後半 - 数式徹底解説！【強化学習の基礎アルゴリズム】RL vol. 20-2 #188 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=LdL3UrYSDLw) | 取得 | 取得 | [字幕精読](../sources/notes/LdL3UrYSDLw.md) |
 | 22 | [【強化学習】忙しい人のための eligibility trace RTA【強化学習の基礎アルゴリズム】RL vol. 21 #190 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=qyzfDt84OWM) | 取得 | 取得 | [字幕精読](../sources/notes/qyzfDt84OWM.md) |
 | 23 | [【強化学習】深層強化学習入門 - 全体像を見ていこう！【いざ深層強化学習】RL vol. 22 #193 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=2k5y3blCMbw) | 取得 | 取得 | [字幕精読](../sources/notes/2k5y3blCMbw.md) |
-| 24 | [【強化学習】Policy Gradient - なぜ？　のギモンに答える概要編！【方策勾配法①】RL vol. 23 #195 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=qyWev-rj5gg) | 取得 | 取得 | 未精読 |
-| 25 | [【強化学習】Policy Gradient - 証明！　混乱の原因と証明との向き合い方【方策勾配法②】RL vol. 24-1 #197 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=-IRybgttzMo) | 取得 | 取得 | 未精読 |
-| 26 | [【強化学習】Policy Gradient - ガチ勢向け証明 for 無限の場合【方策勾配法③】RL vol. 24-2 #198 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=0KzrjmlJ42A) | 取得 | 取得 | 未精読 |
+| 24 | [【強化学習】Policy Gradient - なぜ？　のギモンに答える概要編！【方策勾配法①】RL vol. 23 #195 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=qyWev-rj5gg) | 取得 | 取得 | [字幕精読](../sources/notes/qyWev-rj5gg.md) |
+| 25 | [【強化学習】Policy Gradient - 証明！　混乱の原因と証明との向き合い方【方策勾配法②】RL vol. 24-1 #197 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=-IRybgttzMo) | 取得 | 取得 | [字幕精読](../sources/notes/-IRybgttzMo.md) |
+| 26 | [【強化学習】Policy Gradient - ガチ勢向け証明 for 無限の場合【方策勾配法③】RL vol. 24-2 #198 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=0KzrjmlJ42A) | 取得 | 取得 | [字幕精読](../sources/notes/0KzrjmlJ42A.md) |
 | 27 | [【強化学習】REINFORCE - 【方策勾配法④】RL vol. 25 #200 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=H_cx9IZseK0) | 取得 | 取得 | 未精読 |
 | 28 | [【強化学習】Actor-Critic - 行動者と評価者を同時に学習！【方策勾配法⑤】RL vol. 26 #202 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=JjSlfur0GvI) | 取得 | 取得 | 未精読 |
 | 29 | [【強化学習】Actor-Critic と eligibility trace【方策勾配法⑥】RL vol. 27 #206 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=pXJigtsFiaA) | 取得 | 取得 | 未精読 |
