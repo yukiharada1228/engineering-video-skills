@@ -2,9 +2,9 @@
 
 日本語の技術・プレゼン動画22本に基づく19個のAgent Skillsに、AIcia Solid Projectの数学・機械学習11再生リストを追加しています。独自に再構成した資料であり、登壇者による公式・監修済みのSkillsではありません。
 
-**現在は全75個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
+**現在は全76個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
 
-今回追加した11リストは延べ196本、重複を除いて161本・約67時間です。全件の出典と日本語字幕を取得しました。先頭の「いろんな分析シリーズ」11本と「Deep Learning の世界」全43本、数量化理論の数理編10本、ベイズ統計の全6本、自然言語処理の追加4本、確率微分方程式の全9本、時系列分析の全5本、線型代数の追加9本、強化学習の冒頭16本の合計113本を字幕全文で精読し、56個の追加Skillに整理しました。精読済みの動画だけを根拠にしています。**161本全体のSkill化は未完了です。** 動画本体と字幕は161本すべて取得済みです。[数学シリーズ一覧と確認状況](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)を参照してください。
+今回追加した11リストは延べ196本、重複を除いて161本・約67時間です。全件の出典と日本語字幕を取得しました。先頭の「いろんな分析シリーズ」11本と「Deep Learning の世界」全43本、数量化理論の数理編10本、ベイズ統計の全6本、自然言語処理の追加4本、確率微分方程式の全9本、時系列分析の全5本、線型代数の追加9本、強化学習の冒頭18本の合計115本を字幕全文で精読し、57個の追加Skillに整理しました。精読済みの動画だけを根拠にしています。**161本全体のSkill化は未完了です。** 動画本体と字幕は161本すべて取得済みです。[数学シリーズ一覧と確認状況](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)を参照してください。
 
 ## 導入
 
@@ -19,7 +19,7 @@ npx skills add yukiharada1228/engineering-video-skills --list
 # 必要なSkillをCodexのユーザー領域へ導入
 npx skills add yukiharada1228/engineering-video-skills --skill presentation-story-rehearsal -a codex -g
 
-# 全75個をCodexへ導入（全件DRAFT）
+# 全76個をCodexへ導入（全件DRAFT）
 npx skills add yukiharada1228/engineering-video-skills --skill '*' -a codex -g
 ```
 
@@ -97,6 +97,7 @@ npx skills add yukiharada1228/engineering-video-skills --skill '*' -a codex -g
 | [tabular-mdp-planning](skills/tabular-mdp-planning/SKILL.md) | 既知MDPの方策反復・価値反復と停止精度 | AIcia 強化学習 第11〜12回 |
 | [tabular-td-prediction](skills/tabular-td-prediction/SKILL.md) | 固定方策のTD(0)・標本誤差・学習率と訪問 | AIcia 強化学習 第13回 |
 | [tabular-td-control](skills/tabular-td-control/SKILL.md) | Q学習・SARSAの標的と収集方策・探索・収束条件 | AIcia 強化学習 第14〜16回 |
+| [multistep-return-check](skills/multistep-return-check/SKILL.md) | n-step収益・λ-returnの重み・終端・方策条件 | AIcia 強化学習 第17〜18回 |
 | [sql-antipattern-review](skills/sql-antipattern-review/SKILL.md) | 関連の格納、NULL、制約、文脈と例外 | 和田卓人 SQLアンチパターン第2版 |
 | [local-app-security-testing](skills/local-app-security-testing/SKILL.md) | ZAPの範囲・認証、SAST、検出結果の判定 | Kyohei DAST・SAST実演 |
 | [frontend-performance-investigation](skills/frontend-performance-investigation/SKILL.md) | クリティカルパス、通信・CPU、遮断・差替え | mizchi LAPRAS公開調査 |
