@@ -2,9 +2,9 @@
 
 日本語の技術・プレゼン動画22本に基づく19個のAgent Skillsに、AIcia Solid Projectの数学・機械学習11再生リストを追加しています。独自に再構成した資料であり、登壇者による公式・監修済みのSkillsではありません。
 
-**現在は全110個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
+**現在は全112個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
 
-今回追加した11リストは延べ196本、重複を除いて161本・約67時間です。全件の出典と日本語字幕を取得しました。先頭の「いろんな分析シリーズ」11本と「Deep Learning の世界」全43本、数量化理論の数理編10本、ベイズ統計の全6本、自然言語処理の追加4本、確率微分方程式の全9本、時系列分析の全5本、線型代数の追加9本、強化学習の全43本、解析学の追加3本、生成モデルの冒頭14本の合計157本を字幕全文で精読し、91個の追加Skillに整理しました。精読済みの動画だけを根拠にしています。**161本全体のSkill化は未完了です。** 動画本体と字幕は161本すべて取得済みです。[数学シリーズ一覧と確認状況](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)を参照してください。
+今回追加した11リストは延べ196本、重複を除いて161本・約67時間です。全件の出典と日本語字幕を取得しました。先頭の「いろんな分析シリーズ」11本と「Deep Learning の世界」全43本、数量化理論の数理編10本、ベイズ統計の全6本、自然言語処理の追加4本、確率微分方程式の全9本、時系列分析の全5本、線型代数の追加9本、強化学習の全43本、解析学の追加3本、生成モデルの冒頭16本の合計159本を字幕全文で精読し、93個の追加Skillに整理しました。精読済みの動画だけを根拠にしています。**161本全体のSkill化は未完了です。** 動画本体と字幕は161本すべて取得済みです。[数学シリーズ一覧と確認状況](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)を参照してください。
 
 ## 導入
 
@@ -19,7 +19,7 @@ npx skills add yukiharada1228/engineering-video-skills --list
 # 必要なSkillをCodexのユーザー領域へ導入
 npx skills add yukiharada1228/engineering-video-skills --skill presentation-story-rehearsal -a codex -g
 
-# 全110個をCodexへ導入（全件DRAFT）
+# 全112個をCodexへ導入（全件DRAFT）
 npx skills add yukiharada1228/engineering-video-skills --skill '*' -a codex -g
 ```
 
@@ -132,6 +132,8 @@ npx skills add yukiharada1228/engineering-video-skills --skill '*' -a codex -g
 | [diffusion-process-check](skills/diffusion-process-check/SKILL.md) | 前向きノイズ・累積係数・終端事前と逆生成の整合性 | AIcia 生成モデル 第12回 |
 | [diffusion-elbo-training-check](skills/diffusion-elbo-training-check/SKILL.md) | 拡散ELBOの端点・Gaussian KL・分散と時刻の重み | AIcia 生成モデル 第13回 |
 | [pixel-autoregressive-check](skills/pixel-autoregressive-check/SKILL.md) | 画素と色の順序・未来の漏洩・離散尤度と逐次生成 | AIcia 生成モデル 第14回 |
+| [affine-coupling-density-check](skills/affine-coupling-density-check/SKILL.md) | アフィン結合の逆・体積補正・数値安定性 | AIcia 生成モデル 第15回 |
+| [variational-flow-posterior-check](skills/variational-flow-posterior-check/SKILL.md) | 変分Flowの条件付き密度・ELBO・planarの可逆性 | AIcia 生成モデル 第16回 |
 | [sql-antipattern-review](skills/sql-antipattern-review/SKILL.md) | 関連の格納、NULL、制約、文脈と例外 | 和田卓人 SQLアンチパターン第2版 |
 | [local-app-security-testing](skills/local-app-security-testing/SKILL.md) | ZAPの範囲・認証、SAST、検出結果の判定 | Kyohei DAST・SAST実演 |
 | [frontend-performance-investigation](skills/frontend-performance-investigation/SKILL.md) | クリティカルパス、通信・CPU、遮断・差替え | mizchi LAPRAS公開調査 |

@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-12-01T02:45:07+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-12-01T02:48:56+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 157/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 159/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -103,6 +103,8 @@
 - [拡散の前向き過程と逆生成の点検](../skills/diffusion-process-check/SKILL.md): 生成モデル第12回。
 - [拡散モデルのELBOと学習損失の点検](../skills/diffusion-elbo-training-check/SKILL.md): 生成モデル第13回。
 - [画素の自己回帰生成の点検](../skills/pixel-autoregressive-check/SKILL.md): 生成モデル第14回。
+- [アフィン結合の密度の点検](../skills/affine-coupling-density-check/SKILL.md): 生成モデル第15回。
+- [変分Flowの事後分布の点検](../skills/variational-flow-posterior-check/SKILL.md): 生成モデル第16回。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -363,7 +365,7 @@ python3 scripts/playlists.py catalog
 
 ## 11. 生成モデルに潜入
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF) / 18本 / 字幕精読 14本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF) / 18本 / 字幕精読 16本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
@@ -381,8 +383,8 @@ python3 scripts/playlists.py catalog
 | 12 | [【生成モデル】拡散モデル - 非平衡統計力学にアイデアを得た、ノイズ除去の生成モデル！【Diffusion Models】GM vol. 12 #232 #VRアカデミア](https://www.youtube.com/watch?v=BP8jnfFUD3E) | 取得 | 取得 | [字幕精読](../sources/notes/BP8jnfFUD3E.md) |
 | 13 | [【生成モデル】拡散モデルの学習 - あの計算も、数式の気持ちに寄り添えば分かる！【Diffusion Models】GM vol. 13 #234 #VRアカデミア](https://www.youtube.com/watch?v=qecFyYS9qcI) | 取得 | 取得 | [字幕精読](../sources/notes/qecFyYS9qcI.md) |
 | 14 | [【生成モデル】PixelCNN - 自己回帰でピクセル予測で画像生成の初期モデル【Autoregressive】GM vol. 14 #236 #VRアカデミア](https://www.youtube.com/watch?v=btVMtIVRF-E) | 取得 | 取得 | [字幕精読](../sources/notes/btVMtIVRF-E.md) |
-| 15 | [【生成モデル】RealNVP - 1次関数の単純さと可逆性をフル活用【Normalizing Flow】GM vol. 15 #238 #VRアカデミア](https://www.youtube.com/watch?v=N_DNVb97XFg) | 取得 | 取得 | 未精読 |
-| 16 | [【生成モデル】Normalizing Flow - 識別の分布の表現力がボトルネックなのだ【Normalizing Flow】GM vol. 16 #240 #VRアカデミア](https://www.youtube.com/watch?v=-qmjI9wnvyQ) | 取得 | 取得 | 未精読 |
+| 15 | [【生成モデル】RealNVP - 1次関数の単純さと可逆性をフル活用【Normalizing Flow】GM vol. 15 #238 #VRアカデミア](https://www.youtube.com/watch?v=N_DNVb97XFg) | 取得 | 取得 | [字幕精読](../sources/notes/N_DNVb97XFg.md) |
+| 16 | [【生成モデル】Normalizing Flow - 識別の分布の表現力がボトルネックなのだ【Normalizing Flow】GM vol. 16 #240 #VRアカデミア](https://www.youtube.com/watch?v=-qmjI9wnvyQ) | 取得 | 取得 | [字幕精読](../sources/notes/-qmjI9wnvyQ.md) |
 | 17 | [【生成モデル】最適輸送入門 - 距離を加味した確率分布の比較が KL divergence の限界を打ち破る！【Oitimal Transport】GM vol. 17 #242 #VRアカデミア](https://www.youtube.com/watch?v=pLTt6lTGRCI) | 取得 | 取得 | 未精読 |
 | 18 | [【生成モデル】Wasserstein GAN - GAN の学習困難性を打破！ with 最適輸送！【GAN】GM vol. 18 #245 #VRアカデミア](https://www.youtube.com/watch?v=HFpVEoYMwWk) | 取得 | 取得 | 未精読 |
 

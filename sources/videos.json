@@ -4678,17 +4678,23 @@
     "duration": 1542,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "生成モデルに潜入",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1534
+      ],
+      "reviewed_on": "2026-12-01",
+      "caption_transcript_sha256": "d976f1641a35b0cdfa2960f899248d6c5454c2ffa4d1d4a727475bdfea6b4521"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20260829"
@@ -4700,17 +4706,23 @@
     "duration": 1318,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "生成モデルに潜入",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1307
+      ],
+      "reviewed_on": "2026-12-01",
+      "caption_transcript_sha256": "0c4db134aa9585601fe95eb0ffd5826c41db65926d04fa4103cf75225c54c680"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20261012"
