@@ -145,6 +145,8 @@ def catalog(playlists,videos):
         '- [深層強化学習の近似対象と目的を対応させる](../skills/deep-rl-objective-framing/SKILL.md): 強化学習第22回。',
         '- [方策勾配の目的・標本分布・baselineを点検する](../skills/policy-gradient-estimator-check/SKILL.md): 強化学習第23回・第24回前半。',
         '- [平均報酬の方策勾配と差分価値の条件を点検する](../skills/average-reward-policy-check/SKILL.md): 強化学習第24回後半。',
+        '- [REINFORCEの収益標的と更新を点検する](../skills/reinforce-monte-carlo-update/SKILL.md): 強化学習第25回。',
+        '- [Actor-Criticの標的・勾配・traceを点検する](../skills/actor-critic-update-check/SKILL.md): 強化学習第26〜27回。',
         '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
         '', '```sh',"npx skills add yukiharada1228/engineering-video-skills --skill factor-analysis-vs-pca",
         'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']

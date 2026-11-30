@@ -214,3 +214,7 @@ ARMA・VARとGranger因果・インパルス応答の3本を提示順に字幕�
 ## 2026-12-01 方策勾配・baselineと平均報酬
 
 第23回・第24回前後編の3本を字幕全文で精読し、policy-gradient-estimator-checkとaverage-reward-policy-checkを追加。AIcia全体123/161本・残り38本。時間割引と訪問重み、状態baselineの期待値不変と標本ごとの改善の違い、平均報酬と差分価値を整理。周期・複数閉クラスの反例、極限の交換と三角配列の尾部の条件を独自補足した。音声付き全編視聴・著者コード・実環境や深層モデル訓練は未実施。第25回以降は未精読。
+
+## 2026-12-01 REINFORCE・Actor-Criticとパラメータtrace
+
+第25〜27回の3本を字幕全文で精読し、reinforce-monte-carlo-updateとactor-critic-update-checkを追加。AIcia全体126/161本・残り35本。Monte Carlo収益とbootstrap標的、baseline回帰と勾配の分離、TD誤差の近似バイアス、traceの勾配評価時点・時間重みを整理。非線形な勾配は更新後も同じとは限らない点、共有表現で過去状態全てを希望通り変えられない点、凍結した前方増分との同値条件を独自補足。音声付き全編視聴・著者コード・実環境や深層モデル訓練は未実施。第28回以降は未精読。
