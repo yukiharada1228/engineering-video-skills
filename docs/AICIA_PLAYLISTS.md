@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-12-01T00:22:25+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-12-01T00:28:43+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 113/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 115/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -69,6 +69,7 @@
 - [表形式のMDPを方策反復・価値反復で解く](../skills/tabular-mdp-planning/SKILL.md): 強化学習第11〜12回。
 - [一段のTD更新で固定方策の価値を推定する](../skills/tabular-td-prediction/SKILL.md): 強化学習第13回。
 - [Q学習とSARSAの標的・探索・評価を分ける](../skills/tabular-td-control/SKILL.md): 強化学習第14〜16回。
+- [n-step収益とλ-returnの範囲・重みを点検する](../skills/multistep-return-check/SKILL.md): 強化学習第17〜18回。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -268,7 +269,7 @@ python3 scripts/playlists.py catalog
 
 ## 9. 強化学習の探検
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR) / 43本 / 字幕精読 16本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR) / 43本 / 字幕精読 18本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
@@ -288,8 +289,8 @@ python3 scripts/playlists.py catalog
 | 14 | [【強化学習】Q学習 - データを用いて最適方策を学習【強化学習の基礎アルゴリズム】RL vol. 14 #176 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=JPt5JYmcngc) | 取得 | 取得 | [字幕精読](../sources/notes/JPt5JYmcngc.md) |
 | 15 | [【強化学習】SARSA - こいつもデータを用いて最適方策を学習！【強化学習の基礎アルゴリズム】RL vol. 15 #178 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=K69r80Ih544) | 取得 | 取得 | [字幕精読](../sources/notes/K69r80Ih544.md) |
 | 16 | [【強化学習】On-policy と Off-policy - 実は定義が曖昧な概念【強化学習の基礎概念】RL vol. 16 #180 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=iRhxxRB_TKI) | 取得 | 取得 | [字幕精読](../sources/notes/iRhxxRB_TKI.md) |
-| 17 | [【強化学習】n-step TD 法 - 一番使われる基礎的手法だよ【強化学習の基礎アルゴリズム】RL vol. 17 #182 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=oHm0eNd1yvE) | 取得 | 取得 | 未精読 |
-| 18 | [【強化学習】TD(λ) - 短期と長期の目線の合せ技。【強化学習の基礎アルゴリズム】RL vol. 18 #185 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=TfoOugDRajM) | 取得 | 取得 | 未精読 |
+| 17 | [【強化学習】n-step TD 法 - 一番使われる基礎的手法だよ【強化学習の基礎アルゴリズム】RL vol. 17 #182 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=oHm0eNd1yvE) | 取得 | 取得 | [字幕精読](../sources/notes/oHm0eNd1yvE.md) |
+| 18 | [【強化学習】TD(λ) - 短期と長期の目線の合せ技。【強化学習の基礎アルゴリズム】RL vol. 18 #185 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=TfoOugDRajM) | 取得 | 取得 | [字幕精読](../sources/notes/TfoOugDRajM.md) |
 | 19 | [【強化学習】後方観測TD(λ) と eligibility trace【強化学習の基礎アルゴリズム】RL vol. 19 #187 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=uvxmmIWnJS4) | 取得 | 取得 | 未精読 |
 | 20 | [【強化学習】eligibility trace - 前方から後方観測へ！【強化学習の基礎アルゴリズム】RL vol. 20-1 #188 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=E1r0vkv4lkk) | 取得 | 取得 | 未精読 |
 | 21 | [【強化学習】eligibility trace 後半 - 数式徹底解説！【強化学習の基礎アルゴリズム】RL vol. 20-2 #188 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=LdL3UrYSDLw) | 取得 | 取得 | 未精読 |
