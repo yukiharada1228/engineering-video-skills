@@ -79,3 +79,7 @@ skills CLI 1.9.1でGitHubのprivateリポジトリを直接指定し、`--list`�
 ## 2026-11-30 第28〜31回
 
 40 Skills・183 sourcesの参照検査、新規3 Skillsのquick_validate、既存unittest 2件、diffチェックが成功。READMEの一覧表はGitHub Markdown APIで1表・41行を確認。これらはファイルの検査であり、学習・生成の実行検証ではない。
+
+## 2026-11-30 BERT・GPT-2・XLNet
+
+43 Skills・183 sourcesの参照検査、新規3 Skillsのquick_validate、既存unittest 2件、diffチェックが成功。GitHub Markdown APIでREADMEの一覧は1表・44行を確認。モデルや著者コードの実行検証は未実施であり、ファイル検査と区別する。

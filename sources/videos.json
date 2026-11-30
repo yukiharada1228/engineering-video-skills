@@ -1432,18 +1432,24 @@
     "duration": 1855,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "Deep Learning の世界",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
       "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1847
+      ],
+      "reviewed_on": "2026-11-30",
+      "caption_transcript_sha256": "6f4bc5fc22cb478e7167ccf84dcd1669bb69369a159e7689ed587cd366187cfb"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20210730"
@@ -1455,18 +1461,24 @@
     "duration": 1329,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "Deep Learning の世界",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
       "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1325
+      ],
+      "reviewed_on": "2026-11-30",
+      "caption_transcript_sha256": "c39b00aa8539ca658c2d1dd20223229a6bd13bc1e33e8c2e68136866930b7c95"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20210827"
@@ -1478,18 +1490,24 @@
     "duration": 1432,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "Deep Learning の世界",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
       "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1424
+      ],
+      "reviewed_on": "2026-11-30",
+      "caption_transcript_sha256": "015e3dfbf039b2edec60a39d31bd51623865eb5de8cf4c8a768f4e538e548ab3"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20210910"
@@ -1501,18 +1519,24 @@
     "duration": 764,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "Deep Learning の世界",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP",
       "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        755
+      ],
+      "reviewed_on": "2026-11-30",
+      "caption_transcript_sha256": "024ea12749d732ea9f85d7afd24b1bc94c443d3f4a31ee32300efa8b64551373"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20210917"

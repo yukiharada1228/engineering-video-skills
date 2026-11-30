@@ -106,3 +106,7 @@ fastText・GNMT・SCDVの字幕全文を提示順で精読し、subword-embeddin
 ## 2026-11-30 Deep Learning第28〜31回
 
 Transformer詳細編・短縮編、ELMo、GPT初代の4本を字幕全文で精読。transformer-attention-check、contextual-layer-mixing、language-model-transfer-planの3 Skillsを追加し、精読43/161本・残り118本となった。内積とノルム、線形射影と回転、学習と生成の並列化の違い、ELMoの凍結と混合、GPT初代のBooksCorpus・候補間正規化・補助LM目的を原論文と照合した。音声付き全編視聴・図の全行照合・モデル実行は未実施。
+
+## 2026-11-30 Deep Learning第32〜34回（XLNet前後編）
+
+BERT・GPT-2・XLNet前後編の4本を提示順で字幕全文精読。bert-task-adaptation、zero-shot-language-evaluation、permutation-memory-pretrainingを追加。精読47/161本・残り114本。MLMの置換規則、単一文の特殊token、順列とtoken位置、two-streamの対象情報、著者実装の末尾CLSを照合した。音声付き全編視聴・モデル実行は未実施。
