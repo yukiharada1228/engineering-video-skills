@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-11-30T23:02:28+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-11-30T23:06:10+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 67/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 70/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -48,7 +48,8 @@
 - [数量化II類の分散比と固有値問題を点検する](../skills/quantification-discriminant-solver/SKILL.md): 数量化II類の数理4本。
 - [数量化III類の重み付き得点とSVD](../skills/categorical-correspondence-scoring/SKILL.md): 数理4本。
 - [類似度から数量化IV類の配置を点検する](../skills/similarity-spectral-layout/SKILL.md): 数量化IV類の数理1本。
-- [少数回の成功率を尤度と事後分布で評価する](../skills/beta-binomial-estimation/SKILL.md): ベイズ統計第2〜3回。
+- [少数回の成功率を尤度と事後分布で評価する](../skills/beta-binomial-estimation/SKILL.md): ベイズ統計第2〜5回。
+- [成功率の個体差と観測誤差](../skills/hierarchical-rate-estimation/SKILL.md): ベイズ統計第6回。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -150,16 +151,16 @@ python3 scripts/playlists.py catalog
 
 ## 4. ベイズ統計
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxIU4Hd1G1UdIVzHpgKfyEnw) / 6本 / 字幕精読 3本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxIU4Hd1G1UdIVzHpgKfyEnw) / 6本 / 字幕精読 6本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
 | 1 | [【ベイズ統計その①】条件付き確率と Bayes の定理【時間の流れを意識せよ！】 #VRアカデミア #014](https://www.youtube.com/watch?v=mX_NpDD7wwg) | 取得 | 取得 | [字幕精読](../sources/notes/mX_NpDD7wwg.md) |
 | 2 | [【ベイズ統計その②】この推定、もっとももっともらしいってよ…！【最尤推定のお話だよ！】 #VRアカデミア #015](https://www.youtube.com/watch?v=5iSZqYh9wOs) | 取得 | 取得 | [字幕精読](../sources/notes/5iSZqYh9wOs.md) |
 | 3 | [【ベイズ統計その③】宇宙一わかりやすいベイズ推定【本気の解説】 #VRアカデミア #016](https://www.youtube.com/watch?v=I3le5FVPcnw) | 取得 | 取得 | [字幕精読](../sources/notes/I3le5FVPcnw.md) |
-| 4 | [【ベイズ統計④】ベイズ推定の気持ちと、指数型分布族と、共役事前分布【本気の解説】 #VRアカデミア #017](https://www.youtube.com/watch?v=S9sDKg5hWsk) | 取得 | 取得 | 未精読 |
-| 5 | [【ベイズ統計⑤】ベイズの定理とベイズ統計の気持ち【ベイズってるー？】 #VRアカデミア #020](https://www.youtube.com/watch?v=dfrZ0cBjPbs) | 取得 | 取得 | 未精読 |
-| 6 | [【ベイズ統計⑥】最終回！階層ベイズとMCMC【してやんよ】 #VRアカデミア #021](https://www.youtube.com/watch?v=UjhB_qL0eLY) | 取得 | 取得 | 未精読 |
+| 4 | [【ベイズ統計④】ベイズ推定の気持ちと、指数型分布族と、共役事前分布【本気の解説】 #VRアカデミア #017](https://www.youtube.com/watch?v=S9sDKg5hWsk) | 取得 | 取得 | [字幕精読](../sources/notes/S9sDKg5hWsk.md) |
+| 5 | [【ベイズ統計⑤】ベイズの定理とベイズ統計の気持ち【ベイズってるー？】 #VRアカデミア #020](https://www.youtube.com/watch?v=dfrZ0cBjPbs) | 取得 | 取得 | [字幕精読](../sources/notes/dfrZ0cBjPbs.md) |
+| 6 | [【ベイズ統計⑥】最終回！階層ベイズとMCMC【してやんよ】 #VRアカデミア #021](https://www.youtube.com/watch?v=UjhB_qL0eLY) | 取得 | 取得 | [字幕精読](../sources/notes/UjhB_qL0eLY.md) |
 
 ## 5. 自然言語処理シリーズ
 
