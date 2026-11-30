@@ -114,3 +114,7 @@ BERT・GPT-2・XLNet前後編の4本を提示順で字幕全文精読。bert-tas
 ## 2026-11-30 RoBERTa・ALBERT
 
 提示順で2本を字幕全文精読。pretraining-comparison-designとshared-parameter-model-designを追加し、精読49/161本・残り112本。構造と学習条件の交絡、動的maskとNSP、埋め込み分解、層間共有とSOPを整理。LayerNormの学習パラメータの扱いと、重み削減が演算削減と同じではないことを補足。音声付き全編視聴・モデル実行は未実施。
+
+## 2026-11-30 T5・Scaling Law
+
+提示順で2本を字幕全文精読し、text-to-text-task-designとlanguage-model-scaling-planを追加。精読51/161本・残り110本。T5のsentinelと欠落spanのtarget、各タスクの出力解析、学習token量と経験則の条件を補足。2020年の配分を現在の万能な最適値とせず、後続研究との違いも独自補足として記録した。音声付き全編視聴・学習実行は未実施。
