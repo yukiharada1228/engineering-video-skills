@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-11-30T22:54:49+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-11-30T22:58:32+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 60/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 64/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -46,6 +46,7 @@
 - [言語モデルの影響と介入を評価する](../skills/language-model-impact-review/SKILL.md): GPT-3シリーズ。
 - [等式制約付きの停留点と最適性を点検する](../skills/equality-constrained-stationarity/SKILL.md): 数量化理論の数理編冒頭3本。
 - [数量化II類の分散比と固有値問題を点検する](../skills/quantification-discriminant-solver/SKILL.md): 数量化II類の数理4本。
+- [数量化III類の重み付き得点とSVD](../skills/categorical-correspondence-scoring/SKILL.md): 数理4本。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -126,7 +127,7 @@ python3 scripts/playlists.py catalog
 
 ## 3. 数量化理論
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq) / 14本 / 字幕精読 9本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq) / 14本 / 字幕精読 13本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
@@ -139,10 +140,10 @@ python3 scripts/playlists.py catalog
 | 7 | [【数量化II類の数理②】実践！ Lagrange の未定乗数法と固有値・固有ベクトル【数量化理論 - 数理編 vol. 2】 #100 #VRアカデミア](https://www.youtube.com/watch?v=XjirFbccIkQ) | 取得 | 取得 | [字幕精読](../sources/notes/XjirFbccIkQ.md) |
 | 8 | [【数量化II類の数理③】対称行列を直交行列で対角化する←どういう意味？【数量化理論 - 数理編 vol. 3】 #101 #VRアカデミア](https://www.youtube.com/watch?v=aXx9LScCHzY) | 取得 | 取得 | [字幕精読](../sources/notes/aXx9LScCHzY.md) |
 | 9 | [【数量化II類の数理④】謎の固有値問題は正規化後の比率最大化なのだ【数量化理論 - 数理編 vol. 4】 #102 #VRアカデミア](https://www.youtube.com/watch?v=GCPEMJe6epY) | 取得 | 取得 | [字幕精読](../sources/notes/GCPEMJe6epY.md) |
-| 10 | [【数量化III類の数理①】相関係数を選好行列から計算する - 線形代数の演舞！【数量化理論 - 数理編 vol. 5】 #116 #VRアカデミア](https://www.youtube.com/watch?v=49-dUOnzyTo) | 取得 | 取得 | 未精読 |
-| 11 | [【数量化III類の数理②】Lagrange の未定乗数法による最適化【数量化理論 - 数理編 vol. 6】 #117 #VRアカデミア](https://www.youtube.com/watch?v=Adm9vv61mjg) | 取得 | 取得 | 未精読 |
-| 12 | [【数量化III類の数理③】特異値分解とはなにか【数量化理論 - 数理編 vol. 7】 #120 #VRアカデミア](https://www.youtube.com/watch?v=dWSdlX8-YMc) | 取得 | 取得 | 未精読 |
-| 13 | [【数量化III類の数理④】謎の固有値問題は特異値分解による往復移動なのだ【数量化理論 - 数理編 vol. 8】 #121 #VRアカデミア](https://www.youtube.com/watch?v=pAOV6RWt-xM) | 取得 | 取得 | 未精読 |
+| 10 | [【数量化III類の数理①】相関係数を選好行列から計算する - 線形代数の演舞！【数量化理論 - 数理編 vol. 5】 #116 #VRアカデミア](https://www.youtube.com/watch?v=49-dUOnzyTo) | 取得 | 取得 | [字幕精読](../sources/notes/49-dUOnzyTo.md) |
+| 11 | [【数量化III類の数理②】Lagrange の未定乗数法による最適化【数量化理論 - 数理編 vol. 6】 #117 #VRアカデミア](https://www.youtube.com/watch?v=Adm9vv61mjg) | 取得 | 取得 | [字幕精読](../sources/notes/Adm9vv61mjg.md) |
+| 12 | [【数量化III類の数理③】特異値分解とはなにか【数量化理論 - 数理編 vol. 7】 #120 #VRアカデミア](https://www.youtube.com/watch?v=dWSdlX8-YMc) | 取得 | 取得 | [字幕精読](../sources/notes/dWSdlX8-YMc.md) |
+| 13 | [【数量化III類の数理④】謎の固有値問題は特異値分解による往復移動なのだ【数量化理論 - 数理編 vol. 8】 #121 #VRアカデミア](https://www.youtube.com/watch?v=pAOV6RWt-xM) | 取得 | 取得 | [字幕精読](../sources/notes/pAOV6RWt-xM.md) |
 | 14 | [【数量化IV類の数理】対称行列を直交行列で対角化するだけです【数量化理論 - 数理編 vol. 9】 #128 #VRアカデミア](https://www.youtube.com/watch?v=NjS6-tleDX0) | 取得 | 取得 | 未精読 |
 
 ## 4. ベイズ統計

@@ -103,3 +103,7 @@ skills CLI 1.9.1でGitHubのprivateリポジトリを直接指定し、`--list`�
 ## 2026-11-30 数量化II類の対角化・球面化
 
 52 Skills・183 sourcesの参照検査、更新Skillのquick_validate、既存unittest 2件、diffチェックが成功。READMEはGitHub Markdown APIで1表・53行。NumPyで非対角の正定値Vと半正定値Wを構成し、Cの対称性、V⁻¹Wの非対称性、固有値の一致、得点復元、V直交性、元の目的値と制約の一致、100個の単位方向で最大値を超えないことを検算した。実データや著者コードの検証ではない。
+
+## 2026-11-30 数量化III類の数理4本
+
+53 Skills・183 sourcesの参照検査、新規Skillのquick_validate、既存unittest 2件、diffチェックが成功。READMEはGitHub Markdown APIで1表・54行。NumPyの選好表3例でSVD再構成、周辺重み付き平均0・分散1・直交性、相関=特異値、往復行列の固有値=特異値の二乗を確認した。rank不足で非連結な表では非自明な相関1が残り、全成分1の表では正の非自明な軸がないことも検算。実データ・著者コードの検証ではない。

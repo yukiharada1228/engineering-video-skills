@@ -117,6 +117,7 @@ def catalog(playlists,videos):
         '- [言語モデルの影響と介入を評価する](../skills/language-model-impact-review/SKILL.md): GPT-3シリーズ。',
         '- [等式制約付きの停留点と最適性を点検する](../skills/equality-constrained-stationarity/SKILL.md): 数量化理論の数理編冒頭3本。',
         '- [数量化II類の分散比と固有値問題を点検する](../skills/quantification-discriminant-solver/SKILL.md): 数量化II類の数理4本。',
+        '- [数量化III類の重み付き得点とSVD](../skills/categorical-correspondence-scoring/SKILL.md): 数理4本。',
         '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
         '', '```sh',"npx skills add yukiharada1228/engineering-video-skills --skill factor-analysis-vs-pca",
         'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']
