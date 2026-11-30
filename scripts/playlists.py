@@ -108,6 +108,8 @@ def catalog(playlists,videos):
         '- [BERTの事前学習とタスク適用を点検する](../skills/bert-task-adaptation/SKILL.md): 32本目。',
         '- [追加学習なしの言語タスク評価を設計する](../skills/zero-shot-language-evaluation/SKILL.md): 33本目。',
         '- [順序を変える事前学習と系列メモリを整理する](../skills/permutation-memory-pretraining/SKILL.md): 34〜35本目。',
+        '- [事前学習の改善要因を切り分ける](../skills/pretraining-comparison-design/SKILL.md): 36本目。',
+        '- [パラメータ共有の効果とコストを比較する](../skills/shared-parameter-model-design/SKILL.md): 37本目。',
         '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
         '', '```sh',"npx skills add yukiharada1228/engineering-video-skills --skill factor-analysis-vs-pca",
         'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']
