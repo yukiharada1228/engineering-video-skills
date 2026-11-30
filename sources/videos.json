@@ -4083,17 +4083,23 @@
     "duration": 2280,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "強化学習の探検",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        2261
+      ],
+      "reviewed_on": "2026-12-01",
+      "caption_transcript_sha256": "b204772fcdb11f865d028171005f28bf350a18c8e051827a7c002d2cc2d8a2ca"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20260822"
