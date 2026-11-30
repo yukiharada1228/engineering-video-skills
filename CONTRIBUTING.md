@@ -19,7 +19,8 @@
 ## 検証と完了条件
 
 - `python3 scripts/validate.py` で配布物とリンクを検証する。
-- 一時ディレクトリへ `python3 scripts/install.py --target /tmp/my-video-skills --allow-drafts` で導入し、独立した参照を確認する。同じコマンドの再実行は既存を上書きせず停止すること。
+- `npx skills add . --list` でSkillが検出されることを確認する。導入方法はREADMEのnpx skillsを使う。
+- `python3 scripts/coverage_audit.py` で精読済み出典から導入可能なSkillまでの対応を監査する。全登録動画の確認完了を検査するときは `--require-complete`、原資料のある環境で字幕ハッシュ・全文再構成と入力の存在も検査するときは `--local` を付ける。
 - 現実的な依頼でSkillを試し、判断が変わるか確認する。文章の一致をテストするだけで品質を証明しない。
 - 字幕の精読、必要な映像での誤認識の解消、重要な時刻と主張の照合、実務適用の検証が終わるまでDRAFT表示を維持する。音声付き全編確認は必須条件ではなく、実施方法を正確に残す。
 - 正式化するときはSkillの状態、manifest、確認記録、導入スクリプトのdraft制御を一貫させて変更する。確認していない出典まで一括で確認済みにしない。
@@ -36,3 +37,5 @@ python3 scripts/playlists.py report
 ```
 
 動画IDで重複を除去し、同じ動画の複数リストへの所属を残す。`--id VIDEO_ID`は複数指定できる。再実行は取得済みの素材を再利用する。`merge`で取得状況だけを反映し、精読済みにはしない。内容確認後、動画ごとの`review.caption_analysis`と出典メモを更新する。未読動画を根拠にSkillを作成しない。取得中断や字幕欠落は`local/raw/<id>/download.log`を確認する。
+
+字幕精読の記録には`reviewed_on`、`caption_review_range_seconds`、確認した`transcript.txt`の`caption_transcript_sha256`を残す。実際の字幕の開始・終了時刻を覆う範囲とし、存在しない0秒の字幕を仮定しない。`full_audiovisual_review`は字幕精読を理由にtrueへ変更しない。Skill・referenceの追加後に`python3 scripts/coverage_audit.py --local --write`と`python3 scripts/playlists.py catalog`で対応表と一覧を更新する。新たな未読動画を登録した場合は、READMEの全件完了表示もその範囲に合わせて更新する。

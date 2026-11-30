@@ -12,6 +12,7 @@ jobs:
           python-version: '3.12'
       - run: python -m unittest discover -s tests
       - run: python scripts/validate.py
+      - run: python scripts/coverage_audit.py
       - run: |
           python scripts/install.py --target /tmp/video-skills-check --allow-drafts
           test -f /tmp/video-skills-check/legacy-tdd/SKILL.md

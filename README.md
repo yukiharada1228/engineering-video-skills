@@ -2,9 +2,11 @@
 
 日本語の技術・プレゼン動画22本に基づく19個のAgent Skillsに、AIcia Solid Projectの数学・機械学習11再生リストを追加しています。独自に再構成した資料であり、登壇者による公式・監修済みのSkillsではありません。
 
-**現在は全112個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
+**現在は全114個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
 
-今回追加した11リストは延べ196本、重複を除いて161本・約67時間です。全件の出典と日本語字幕を取得しました。先頭の「いろんな分析シリーズ」11本と「Deep Learning の世界」全43本、数量化理論の数理編10本、ベイズ統計の全6本、自然言語処理の追加4本、確率微分方程式の全9本、時系列分析の全5本、線型代数の追加9本、強化学習の全43本、解析学の追加3本、生成モデルの冒頭16本の合計159本を字幕全文で精読し、93個の追加Skillに整理しました。精読済みの動画だけを根拠にしています。**161本全体のSkill化は未完了です。** 動画本体と字幕は161本すべて取得済みです。[数学シリーズ一覧と確認状況](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)を参照してください。
+AIcia追加分は11リスト・延べ196本、重複を除いて161本・約67時間です。**全161本の字幕全文を精読し、95個のSkillへ整理しました。今回依頼された範囲のSkill化は完了しています。** 既存19個と合わせて全114個です。動画本体と日本語字幕も全161本取得済みです。
+
+[動画ごとのSkill対応と監査結果](docs/AICIA_COVERAGE.md)、[再生リスト一覧](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)から出典と確認範囲を辿れます。全件DRAFTを維持し、音声付き全編視聴・全図表の照合・各モデルの学習性能の再現を完了したとはしていません。
 
 ## 導入
 
@@ -19,7 +21,7 @@ npx skills add yukiharada1228/engineering-video-skills --list
 # 必要なSkillをCodexのユーザー領域へ導入
 npx skills add yukiharada1228/engineering-video-skills --skill presentation-story-rehearsal -a codex -g
 
-# 全112個をCodexへ導入（全件DRAFT）
+# 全114個をCodexへ導入（全件DRAFT）
 npx skills add yukiharada1228/engineering-video-skills --skill '*' -a codex -g
 ```
 
@@ -134,6 +136,8 @@ npx skills add yukiharada1228/engineering-video-skills --skill '*' -a codex -g
 | [pixel-autoregressive-check](skills/pixel-autoregressive-check/SKILL.md) | 画素と色の順序・未来の漏洩・離散尤度と逐次生成 | AIcia 生成モデル 第14回 |
 | [affine-coupling-density-check](skills/affine-coupling-density-check/SKILL.md) | アフィン結合の逆・体積補正・数値安定性 | AIcia 生成モデル 第15回 |
 | [variational-flow-posterior-check](skills/variational-flow-posterior-check/SKILL.md) | 変分Flowの条件付き密度・ELBO・planarの可逆性 | AIcia 生成モデル 第16回 |
+| [optimal-transport-distance-check](skills/optimal-transport-distance-check/SKILL.md) | 輸送計画の制約・基礎距離・Wassersteinの計算 | AIcia 生成モデル 第17回 |
+| [wasserstein-critic-training-check](skills/wasserstein-critic-training-check/SKILL.md) | WGANの符号・Lipschitz制約・有限criticと品質評価 | AIcia 生成モデル 第18回 |
 | [sql-antipattern-review](skills/sql-antipattern-review/SKILL.md) | 関連の格納、NULL、制約、文脈と例外 | 和田卓人 SQLアンチパターン第2版 |
 | [local-app-security-testing](skills/local-app-security-testing/SKILL.md) | ZAPの範囲・認証、SAST、検出結果の判定 | Kyohei DAST・SAST実演 |
 | [frontend-performance-investigation](skills/frontend-performance-investigation/SKILL.md) | クリティカルパス、通信・CPU、遮断・差替え | mizchi LAPRAS公開調査 |
@@ -158,12 +162,12 @@ skills/<name>/references/       同梱する出典メモ
 sources/playlists.json          シリーズ別一覧・重複する所属
 sources/videos.json             URL、取得タイトル、尺、元の指定
 sources/notes/<video-id>.md      独自メモ、時刻リンク、限界
-scripts/                        取得、追加、検証、導入
+scripts/                        取得、追加、検証、対応監査
 local/                          元動画・字幕・画像・取得ログ（Git対象外）
 docs/                           確認状態と拡張手順
 ```
 
-追加するときは [CONTRIBUTING.md](CONTRIBUTING.md) を参照してください。`python3 scripts/validate.py` はローカルとGitHub Actionsで実行できます。参照整合性、ID、時刻範囲、配布物への生メディア混入を検査します。
+追加するときは [CONTRIBUTING.md](CONTRIBUTING.md) を参照してください。`python3 scripts/validate.py` はローカルとGitHub Actionsで実行できます。参照整合性、ID、時刻範囲、配布物への生メディア混入を検査します。`python3 scripts/coverage_audit.py --require-complete`では全登録動画の精読記録とSkill対応を監査でき、原資料のある環境では`--local`で字幕ハッシュと全文の再構成も照合できます。
 
 ## 元資料と権利
 
@@ -171,7 +175,7 @@ docs/                           確認状態と拡張手順
 
 ソースごとの原資料は [sources/videos.json](sources/videos.json) と [sources/notes](sources/notes) から参照できます。
 
-2026-11-27に新規指定4本の動画・字幕を取得し、字幕全文を精読して4個のSkillを追加しました。SQLは書籍の案内と具体例、フロントエンドは性能の調査、LLM枠はAI生成コードの検証が対象です。残るAIcia 64本の精読は未完了です。ローカルのSkills領域へのインストールは行っていません。
+2026-11-27に新規指定4本の動画・字幕を取得し、字幕全文を精読して4個のSkillを追加しました。SQLは書籍の案内と具体例、フロントエンドは性能の調査、LLM枠はAI生成コードの検証が対象です。当時残っていたAIciaの未精読分は、2026-12-01までに全件の確認とSkill化を完了しました。この追加時点ではローカル導入は行っていません。
 
 2026-11-29にシステム統合1本・RSCシリーズ3本を追加し、字幕全文を精読。3個のSkillsに整理し、RSCの説明・キャッシュAPIを公式資料と照合しました。新規3個のローカル導入は未実施です。
 
