@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-11-30T23:23:07+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-11-30T23:27:11+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 80/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 83/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -53,7 +53,7 @@
 - [語の頻度と長さから検索順位を診断する](../skills/lexical-search-ranking-diagnosis/SKILL.md): 自然言語処理の検索3本。
 - [BLEUを再現可能な条件で比較する](../skills/bleu-evaluation-protocol/SKILL.md): BLEU解説1本。
 - [ブラウン運動とSDEの時間刻み](../skills/brownian-sde-simulation/SKILL.md): 確率微分方程式第1〜2回。
-- [伊藤積分の評価点と変数変換](../skills/ito-integral-transform/SKILL.md): 確率微分方程式第3〜4回。
+- [伊藤積分の評価点と変数変換](../skills/ito-integral-transform/SKILL.md): 確率微分方程式第3〜4・6〜7回。
 - [ブラック＝ショールズのモデルと解](../skills/black-scholes-model-check/SKILL.md): 確率微分方程式第5回の導出・解法。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
@@ -204,7 +204,7 @@ python3 scripts/playlists.py catalog
 
 ## 6. 確率微分方程式
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxIhf-iRKYTVOSXPqDGgfRFP) / 9本 / 字幕精読 6本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxIhf-iRKYTVOSXPqDGgfRFP) / 9本 / 字幕精読 9本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
@@ -214,9 +214,9 @@ python3 scripts/playlists.py catalog
 | 4 | [【ブラックショールズ方程式への道④】伊藤の公式【確率微分方程式の基礎】 #VRアカデミア #042](https://www.youtube.com/watch?v=mrExmReKrcM) | 取得 | 取得 | [字幕精読](../sources/notes/mrExmReKrcM.md) |
 | 5 | [【ブラックショールズ方程式への道⑤】ブラック=ショールズ方程式の導出【確率微分方程式の基礎】 #VRアカデミア #043](https://www.youtube.com/watch?v=HHOyFzn6NZ0) | 取得 | 取得 | [字幕精読](../sources/notes/HHOyFzn6NZ0.md) |
 | 6 | [【ブラックショールズ方程式への道⑤-2】ブラック=ショールズ方程式の解法【確率微分方程式の基礎】 #VRアカデミア #044](https://www.youtube.com/watch?v=CFrochh5UOg) | 取得 | 取得 | [字幕精読](../sources/notes/CFrochh5UOg.md) |
-| 7 | [【ブラックショールズ方程式への道⑥】伊藤の公式のこころを理解する【確率微分方程式の基礎】#VRアカデミア #045](https://www.youtube.com/watch?v=H1UmUtppWg8) | 取得 | 取得 | 未精読 |
-| 8 | [【ブラックショールズ方程式への道⑦】Dive into 伊藤積分【確率微分方程式の基礎】#VRアカデミア #047](https://www.youtube.com/watch?v=PrYPWD8nEmI) | 取得 | 取得 | 未精読 |
-| 9 | [【ブラックショールズ方程式への道⑦-2】さいごの伊藤積分【確率微分方程式の基礎】#VRアカデミア #048](https://www.youtube.com/watch?v=_XwVB11x034) | 取得 | 取得 | 未精読 |
+| 7 | [【ブラックショールズ方程式への道⑥】伊藤の公式のこころを理解する【確率微分方程式の基礎】#VRアカデミア #045](https://www.youtube.com/watch?v=H1UmUtppWg8) | 取得 | 取得 | [字幕精読](../sources/notes/H1UmUtppWg8.md) |
+| 8 | [【ブラックショールズ方程式への道⑦】Dive into 伊藤積分【確率微分方程式の基礎】#VRアカデミア #047](https://www.youtube.com/watch?v=PrYPWD8nEmI) | 取得 | 取得 | [字幕精読](../sources/notes/PrYPWD8nEmI.md) |
+| 9 | [【ブラックショールズ方程式への道⑦-2】さいごの伊藤積分【確率微分方程式の基礎】#VRアカデミア #048](https://www.youtube.com/watch?v=_XwVB11x034) | 取得 | 取得 | [字幕精読](../sources/notes/_XwVB11x034.md) |
 
 ## 7. 時系列分析
 
