@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-11-30T22:31:34+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-11-30T22:34:54+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 39/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 43/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -31,6 +31,9 @@
 - [文字n-gramによる単語表現を点検する](../skills/subword-embedding-check/SKILL.md): 25本目。
 - [翻訳の品質とデコードの負担を評価する](../skills/translation-decoding-tradeoffs/SKILL.md): 26本目。
 - [クラスタ別の疎な文書表現を設計する](../skills/sparse-document-vector-design/SKILL.md): 27本目。
+- [TransformerのAttentionとマスクを点検する](../skills/transformer-attention-check/SKILL.md): 28〜29本目。
+- [文脈表現の層を選んで混合する](../skills/contextual-layer-mixing/SKILL.md): 30本目。
+- [言語モデルを下流タスクへ転移する](../skills/language-model-transfer-plan/SKILL.md): 31本目。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -61,7 +64,7 @@ python3 scripts/playlists.py catalog
 
 ## 2. Deep Learning の世界
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP) / 43本 / 字幕精読 27本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP) / 43本 / 字幕精読 31本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
@@ -92,10 +95,10 @@ python3 scripts/playlists.py catalog
 | 25 | [【深層学習】fasttext - 単語の内部構造を利用した版 word2vec 【ディープラーニングの世界 vol. 25】#097 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=3YUq_wTOo68) | 取得 | 取得 | [字幕精読](../sources/notes/3YUq_wTOo68.md) |
 | 26 | [【深層学習】GNMT - Google翻訳の中身を解説！(2016)【ディープラーニングの世界 vol. 26】#103 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=AByKltWQMl8) | 取得 | 取得 | [字幕精読](../sources/notes/AByKltWQMl8.md) |
 | 27 | [【深層学習】SCDV - 文章ベクトルをソフトクラスタとスパース化で精度アップ！【ディープラーニングの世界 vol. 27】#104 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=gnnnB3gd_0U) | 取得 | 取得 | [字幕精読](../sources/notes/gnnnB3gd_0U.md) |
-| 28 | [【深層学習】Transformer - Multi-Head Attentionを理解してやろうじゃないの【ディープラーニングの世界vol.28】#106 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=50XvMaWhiTY) | 取得 | 取得 | 未精読 |
-| 29 | [【深層学習】忙しい人のための Transformer と Multi-Head Attention【ディープラーニングの世界 vol.29 】#107 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=FFoLqib6u-0) | 取得 | 取得 | 未精読 |
-| 30 | [【深層学習】ELMo - 複数粒度の文脈情報を持つ単語ベクトルで広範囲のタスク性能改善【ディープラーニングの世界vol.30】#108 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=hMrOcH5dcGM) | 取得 | 取得 | 未精読 |
-| 31 | [【深層学習】GPT - 伝説の始まり。事前学習とファインチューニングによるパラダイムシフト【ディープラーニングの世界vol.31】#109 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=wDXPXgn5hX4) | 取得 | 取得 | 未精読 |
+| 28 | [【深層学習】Transformer - Multi-Head Attentionを理解してやろうじゃないの【ディープラーニングの世界vol.28】#106 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=50XvMaWhiTY) | 取得 | 取得 | [字幕精読](../sources/notes/50XvMaWhiTY.md) |
+| 29 | [【深層学習】忙しい人のための Transformer と Multi-Head Attention【ディープラーニングの世界 vol.29 】#107 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=FFoLqib6u-0) | 取得 | 取得 | [字幕精読](../sources/notes/FFoLqib6u-0.md) |
+| 30 | [【深層学習】ELMo - 複数粒度の文脈情報を持つ単語ベクトルで広範囲のタスク性能改善【ディープラーニングの世界vol.30】#108 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=hMrOcH5dcGM) | 取得 | 取得 | [字幕精読](../sources/notes/hMrOcH5dcGM.md) |
+| 31 | [【深層学習】GPT - 伝説の始まり。事前学習とファインチューニングによるパラダイムシフト【ディープラーニングの世界vol.31】#109 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=wDXPXgn5hX4) | 取得 | 取得 | [字幕精読](../sources/notes/wDXPXgn5hX4.md) |
 | 32 | [【深層学習】BERT - 実務家必修。実務で超応用されまくっている自然言語処理モデル【ディープラーニングの世界vol.32】#110 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=IaTCGRL41_k) | 取得 | 取得 | 未精読 |
 | 33 | [【深層学習】GPT-2 - 大規模言語モデルの可能性を見せ、社会もざわつかせたモデルの仕組み【ディープラーニングの世界vol.33】#113 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=3BUk7mtf10M) | 取得 | 取得 | 未精読 |
 | 34 | [【深層学習】XLNet 前編 - BERT の事前学習を工夫して強くなりました【ディープラーニングの世界vol.34-1】#114 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=AhEb8kICwIQ) | 取得 | 取得 | 未精読 |
@@ -145,7 +148,7 @@ python3 scripts/playlists.py catalog
 
 ## 5. 自然言語処理シリーズ
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR) / 28本 / 字幕精読 8本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR) / 28本 / 字幕精読 12本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
@@ -161,10 +164,10 @@ python3 scripts/playlists.py catalog
 | 10 | [【深層学習】GNMT - Google翻訳の中身を解説！(2016)【ディープラーニングの世界 vol. 26】#103 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=AByKltWQMl8) | 取得 | 取得 | [字幕精読](../sources/notes/AByKltWQMl8.md) |
 | 11 | [【深層学習】SCDV - 文章ベクトルをソフトクラスタとスパース化で精度アップ！【ディープラーニングの世界 vol. 27】#104 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=gnnnB3gd_0U) | 取得 | 取得 | [字幕精読](../sources/notes/gnnnB3gd_0U.md) |
 | 12 | [【自然言語処理】BLEU - 定義は？どういう意味？何で利用されてるの？【機械翻訳の評価指標】#105 #VRアカデミア](https://www.youtube.com/watch?v=aZJAizFSTWg) | 取得 | 取得 | 未精読 |
-| 13 | [【深層学習】Transformer - Multi-Head Attentionを理解してやろうじゃないの【ディープラーニングの世界vol.28】#106 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=50XvMaWhiTY) | 取得 | 取得 | 未精読 |
-| 14 | [【深層学習】忙しい人のための Transformer と Multi-Head Attention【ディープラーニングの世界 vol.29 】#107 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=FFoLqib6u-0) | 取得 | 取得 | 未精読 |
-| 15 | [【深層学習】ELMo - 複数粒度の文脈情報を持つ単語ベクトルで広範囲のタスク性能改善【ディープラーニングの世界vol.30】#108 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=hMrOcH5dcGM) | 取得 | 取得 | 未精読 |
-| 16 | [【深層学習】GPT - 伝説の始まり。事前学習とファインチューニングによるパラダイムシフト【ディープラーニングの世界vol.31】#109 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=wDXPXgn5hX4) | 取得 | 取得 | 未精読 |
+| 13 | [【深層学習】Transformer - Multi-Head Attentionを理解してやろうじゃないの【ディープラーニングの世界vol.28】#106 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=50XvMaWhiTY) | 取得 | 取得 | [字幕精読](../sources/notes/50XvMaWhiTY.md) |
+| 14 | [【深層学習】忙しい人のための Transformer と Multi-Head Attention【ディープラーニングの世界 vol.29 】#107 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=FFoLqib6u-0) | 取得 | 取得 | [字幕精読](../sources/notes/FFoLqib6u-0.md) |
+| 15 | [【深層学習】ELMo - 複数粒度の文脈情報を持つ単語ベクトルで広範囲のタスク性能改善【ディープラーニングの世界vol.30】#108 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=hMrOcH5dcGM) | 取得 | 取得 | [字幕精読](../sources/notes/hMrOcH5dcGM.md) |
+| 16 | [【深層学習】GPT - 伝説の始まり。事前学習とファインチューニングによるパラダイムシフト【ディープラーニングの世界vol.31】#109 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=wDXPXgn5hX4) | 取得 | 取得 | [字幕精読](../sources/notes/wDXPXgn5hX4.md) |
 | 17 | [【深層学習】BERT - 実務家必修。実務で超応用されまくっている自然言語処理モデル【ディープラーニングの世界vol.32】#110 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=IaTCGRL41_k) | 取得 | 取得 | 未精読 |
 | 18 | [【深層学習】GPT-2 - 大規模言語モデルの可能性を見せ、社会もざわつかせたモデルの仕組み【ディープラーニングの世界vol.33】#113 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=3BUk7mtf10M) | 取得 | 取得 | 未精読 |
 | 19 | [【深層学習】XLNet 前編 - BERT の事前学習を工夫して強くなりました【ディープラーニングの世界vol.34-1】#114 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=AhEb8kICwIQ) | 取得 | 取得 | 未精読 |

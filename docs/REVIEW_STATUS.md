@@ -102,3 +102,7 @@
 ## 2026-11-30 Deep Learning第25〜27回
 
 fastText・GNMT・SCDVの字幕全文を提示順で精読し、subword-embedding-check、translation-decoding-tradeoffs、sparse-document-vector-designを追加。精読39/161本、残り122本。GNMTの長さ補正の式とBLEUの単一参照、報酬改善と人手評価の違いは原論文と照合して補足。SCDVの集約後の変化を語の出現ごとの文脈化と区別した。音声付き全編視聴・モデル実行は未実施。
+
+## 2026-11-30 Deep Learning第28〜31回
+
+Transformer詳細編・短縮編、ELMo、GPT初代の4本を字幕全文で精読。transformer-attention-check、contextual-layer-mixing、language-model-transfer-planの3 Skillsを追加し、精読43/161本・残り118本となった。内積とノルム、線形射影と回転、学習と生成の並列化の違い、ELMoの凍結と混合、GPT初代のBooksCorpus・候補間正規化・補助LM目的を原論文と照合した。音声付き全編視聴・図の全行照合・モデル実行は未実施。

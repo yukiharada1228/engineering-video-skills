@@ -75,3 +75,7 @@ skills CLI 1.9.1でGitHubのprivateリポジトリを直接指定し、`--list`�
 ## 2026-11-30 第25〜27回のSkill追加
 
 37 Skills・183 sourcesの参照・時刻・配布物検査、新規3 Skillsのquick_validate、既存unittest 2件、diffチェックが成功。全文を精読し、実装未検証の範囲を明記。ファイル検査の成功はモデル性能の実証ではない。
+
+## 2026-11-30 第28〜31回
+
+40 Skills・183 sourcesの参照検査、新規3 Skillsのquick_validate、既存unittest 2件、diffチェックが成功。READMEの一覧表はGitHub Markdown APIで1表・41行を確認。これらはファイルの検査であり、学習・生成の実行検証ではない。
