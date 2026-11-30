@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-11-30T23:48:53+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-11-30T23:57:55+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 97/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 102/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -63,6 +63,7 @@
 - [列ベクトルの係数を連立方程式で取り出す](../skills/basis-coordinate-recovery/SKILL.md): 行列第4〜5回。
 - [固有基底で線形変換と反復計算を点検する](../skills/eigenbasis-operator-check/SKILL.md): 行列第6〜7回。
 - [対称行列の二次形式を直交方向へ分解する](../skills/symmetric-quadratic-decomposition/SKILL.md): 行列第19・22回。
+- [強化学習の課題と方策を定義する](../skills/reinforcement-task-framing/SKILL.md): 強化学習第1〜5回。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -262,15 +263,15 @@ python3 scripts/playlists.py catalog
 
 ## 9. 強化学習の探検
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR) / 43本 / 字幕精読 0本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR) / 43本 / 字幕精読 5本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
-| 1 | [【強化学習】強化学習は行動選択の科学である【広大な分野だけどコアはこれ！】RL vol. 1 #151 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=jwHVLrtkt5w) | 取得 | 取得 | 未精読 |
-| 2 | [【強化学習】教師あり学習とは何が同じで何が違う？【実は共通点も多い！】RL vol. 2 #152 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=7ACqHSZwI5M) | 取得 | 取得 | 未精読 |
-| 3 | [【強化学習】全体像を見据えておこう【2つのループが特徴】RL vol. 3 #153 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=_DX4HoyjnNU) | 取得 | 取得 | 未精読 |
-| 4 | [【強化学習】マルコフ決定過程 - 強化学習の問題設定を決めてくれるやつ【5つのうち大事なのは2つ！】RL vol. 4 #155 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=R8CyNE8Vgg4) | 取得 | 取得 | 未精読 |
-| 5 | [【強化学習】方策 - 行動選択の担い手【こいつを学習します】RL vol. 5 #157 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=Rlkc50IVK-w) | 取得 | 取得 | 未精読 |
+| 1 | [【強化学習】強化学習は行動選択の科学である【広大な分野だけどコアはこれ！】RL vol. 1 #151 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=jwHVLrtkt5w) | 取得 | 取得 | [字幕精読](../sources/notes/jwHVLrtkt5w.md) |
+| 2 | [【強化学習】教師あり学習とは何が同じで何が違う？【実は共通点も多い！】RL vol. 2 #152 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=7ACqHSZwI5M) | 取得 | 取得 | [字幕精読](../sources/notes/7ACqHSZwI5M.md) |
+| 3 | [【強化学習】全体像を見据えておこう【2つのループが特徴】RL vol. 3 #153 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=_DX4HoyjnNU) | 取得 | 取得 | [字幕精読](../sources/notes/_DX4HoyjnNU.md) |
+| 4 | [【強化学習】マルコフ決定過程 - 強化学習の問題設定を決めてくれるやつ【5つのうち大事なのは2つ！】RL vol. 4 #155 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=R8CyNE8Vgg4) | 取得 | 取得 | [字幕精読](../sources/notes/R8CyNE8Vgg4.md) |
+| 5 | [【強化学習】方策 - 行動選択の担い手【こいつを学習します】RL vol. 5 #157 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=Rlkc50IVK-w) | 取得 | 取得 | [字幕精読](../sources/notes/Rlkc50IVK-w.md) |
 | 6 | [【強化学習】収益 - 「期待」「割引」収益ってなんだ！？【こいつを最大化します】RL vol. 6 #159 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=kpviydgB2KQ) | 取得 | 取得 | 未精読 |
 | 7 | [【強化学習】価値関数 - 最適化の主役はこいつ！【価値関数を通して収益最大化】RL vol. 7 #161 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=SI6CfIzEMF8) | 取得 | 取得 | 未精読 |
 | 8 | [【強化学習】GPIと構造図 - 4つの対象の関係を図示して混乱と決別する！【強化学習は、探索と学習のループ】RL vol. 8 #164 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=vvtURKlaVos) | 取得 | 取得 | 未精読 |
