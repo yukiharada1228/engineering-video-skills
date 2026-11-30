@@ -4,7 +4,7 @@
 
 **現在は全61個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
 
-今回追加した11リストは延べ196本、重複を除いて161本・約67時間です。全件の出典と日本語字幕を取得しました。先頭の「いろんな分析シリーズ」11本と「Deep Learning の世界」全43本、数量化理論の数理編10本、ベイズ統計の全6本、自然言語処理の追加4本、確率微分方程式の冒頭6本の合計80本を字幕全文で精読し、42個の追加Skillに整理しました。精読済みの動画だけを根拠にしています。**161本全体のSkill化は未完了です。** 動画本体と字幕は161本すべて取得済みです。[数学シリーズ一覧と確認状況](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)を参照してください。
+今回追加した11リストは延べ196本、重複を除いて161本・約67時間です。全件の出典と日本語字幕を取得しました。先頭の「いろんな分析シリーズ」11本と「Deep Learning の世界」全43本、数量化理論の数理編10本、ベイズ統計の全6本、自然言語処理の追加4本、確率微分方程式の全9本の合計83本を字幕全文で精読し、42個の追加Skillに整理しました。精読済みの動画だけを根拠にしています。**161本全体のSkill化は未完了です。** 動画本体と字幕は161本すべて取得済みです。[数学シリーズ一覧と確認状況](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)を参照してください。
 
 ## 導入
 
@@ -81,7 +81,7 @@ npx skills add yukiharada1228/engineering-video-skills --skill '*' -a codex -g
 | [lexical-search-ranking-diagnosis](skills/lexical-search-ranking-diagnosis/SKILL.md) | 語の頻度と長さから検索順位を診断する | AIcia TF-IDF・BM25・Lucene |
 | [bleu-evaluation-protocol](skills/bleu-evaluation-protocol/SKILL.md) | BLEUを再現可能な条件で比較する | AIcia BLEU |
 | [brownian-sde-simulation](skills/brownian-sde-simulation/SKILL.md) | ブラウン増分、二次変分、SDE近似と典型軌道 | AIcia 確率微分方程式 第1〜2回 |
-| [ito-integral-transform](skills/ito-integral-transform/SKILL.md) | 伊藤積分の左端評価、二次変分、変数変換 | AIcia 確率微分方程式 第3〜4回 |
+| [ito-integral-transform](skills/ito-integral-transform/SKILL.md) | 伊藤積分の評価点、変数変換、分布と経路依存 | AIcia 確率微分方程式 第3〜4・6〜7回 |
 | [black-scholes-model-check](skills/black-scholes-model-check/SKILL.md) | 欧州型オプションの複製、PDE、熱方程式と公式の検算 | AIcia 確率微分方程式 第5回の導出・解法 |
 | [sql-antipattern-review](skills/sql-antipattern-review/SKILL.md) | 関連の格納、NULL、制約、文脈と例外 | 和田卓人 SQLアンチパターン第2版 |
 | [local-app-security-testing](skills/local-app-security-testing/SKILL.md) | ZAPの範囲・認証、SAST、検出結果の判定 | Kyohei DAST・SAST実演 |
@@ -120,7 +120,7 @@ docs/                           確認状態と拡張手順
 
 ソースごとの原資料は [sources/videos.json](sources/videos.json) と [sources/notes](sources/notes) から参照できます。
 
-2026-11-27に新規指定4本の動画・字幕を取得し、字幕全文を精読して4個のSkillを追加しました。SQLは書籍の案内と具体例、フロントエンドは性能の調査、LLM枠はAI生成コードの検証が対象です。残るAIcia 81本の精読は未完了です。ローカルのSkills領域へのインストールは行っていません。
+2026-11-27に新規指定4本の動画・字幕を取得し、字幕全文を精読して4個のSkillを追加しました。SQLは書籍の案内と具体例、フロントエンドは性能の調査、LLM枠はAI生成コードの検証が対象です。残るAIcia 78本の精読は未完了です。ローカルのSkills領域へのインストールは行っていません。
 
 2026-11-29にシステム統合1本・RSCシリーズ3本を追加し、字幕全文を精読。3個のSkillsに整理し、RSCの説明・キャッシュAPIを公式資料と照合しました。新規3個のローカル導入は未実施です。
 

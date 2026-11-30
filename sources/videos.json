@@ -2513,17 +2513,23 @@
     "duration": 1663,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "確率微分方程式",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxIhf-iRKYTVOSXPqDGgfRFP"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1653
+      ],
+      "reviewed_on": "2026-11-30",
+      "caption_transcript_sha256": "ea370404e494c864912dd95cb6c41163095a3d9813da2147638c3e81c43e079d"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200313"
@@ -2535,17 +2541,23 @@
     "duration": 1599,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "確率微分方程式",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxIhf-iRKYTVOSXPqDGgfRFP"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1596
+      ],
+      "reviewed_on": "2026-11-30",
+      "caption_transcript_sha256": "a1671e1dda2142c8d63cb3aca3d6f27057dab653589694302326d2380d8832d6"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200321"
@@ -2557,17 +2569,23 @@
     "duration": 1298,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "確率微分方程式",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxIhf-iRKYTVOSXPqDGgfRFP"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1291
+      ],
+      "reviewed_on": "2026-11-30",
+      "caption_transcript_sha256": "159bb5b9678ee4f27578e58dbb9d8ab9bee06c2abf37a1922aff56e4907464fb"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200327"
