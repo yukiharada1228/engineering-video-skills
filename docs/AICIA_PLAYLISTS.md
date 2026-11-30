@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-11-30T23:30:54+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-11-30T23:37:12+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 85/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 88/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -56,6 +56,9 @@
 - [伊藤積分の評価点と変数変換](../skills/ito-integral-transform/SKILL.md): 確率微分方程式第3〜4・6〜7回。
 - [ブラック＝ショールズのモデルと解](../skills/black-scholes-model-check/SKILL.md): 確率微分方程式第5回の導出・解法。
 - [漸化式を固有基底へ移して解く](../skills/linear-recurrence-eigenbasis/SKILL.md): 時系列分析第1〜2回。
+- [ARMAの誤差項とショックの持続を調べる](../skills/arma-shock-dynamics/SKILL.md): 時系列分析第3回。
+- [VARで条件付きの予測関係を調べる](../skills/var-predictive-causality/SKILL.md): 時系列分析第4回。
+- [VARの応答とショックの識別を点検する](../skills/var-impulse-response-identification/SKILL.md): 時系列分析第5回。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -221,15 +224,15 @@ python3 scripts/playlists.py catalog
 
 ## 7. 時系列分析
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxJV9Az0hJs0Ralu2N81mO8R) / 5本 / 字幕精読 2本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxJV9Az0hJs0Ralu2N81mO8R) / 5本 / 字幕精読 5本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
 | 1 | [【時系列分析①】漸化式と線型代数その1【特性方程式の謎を解く！】 #VRアカデミア #023](https://www.youtube.com/watch?v=d0EGcXZlpJ4) | 取得 | 取得 | [字幕精読](../sources/notes/d0EGcXZlpJ4.md) |
 | 2 | [【時系列分析②】漸化式と線型代数その2  ~固有値、固有ベクトル、対角化を攻略！~【めざせ線型代数マスター！】 #VRアカデミア #024](https://www.youtube.com/watch?v=P_204LIcsFk) | 取得 | 取得 | [字幕精読](../sources/notes/P_204LIcsFk.md) |
-| 3 | [【時系列分析③】ARMA過程と誤差項の意味【ついに時系列の始まり！】 #VRアカデミア #033](https://www.youtube.com/watch?v=Ja7OZzu1s7w) | 取得 | 取得 | 未精読 |
-| 4 | [【時系列分析④】VAR過程と因果について【Granger 因果検定】 #VRアカデミア #036](https://www.youtube.com/watch?v=fTql4nO8Dnw) | 取得 | 取得 | 未精読 |
-| 5 | [【時系列分析⑤】インパルス応答関数を用いて時系列データの関係を定量的に求める #VRアカデミア #038](https://www.youtube.com/watch?v=e3bcZQzSuIc) | 取得 | 取得 | 未精読 |
+| 3 | [【時系列分析③】ARMA過程と誤差項の意味【ついに時系列の始まり！】 #VRアカデミア #033](https://www.youtube.com/watch?v=Ja7OZzu1s7w) | 取得 | 取得 | [字幕精読](../sources/notes/Ja7OZzu1s7w.md) |
+| 4 | [【時系列分析④】VAR過程と因果について【Granger 因果検定】 #VRアカデミア #036](https://www.youtube.com/watch?v=fTql4nO8Dnw) | 取得 | 取得 | [字幕精読](../sources/notes/fTql4nO8Dnw.md) |
+| 5 | [【時系列分析⑤】インパルス応答関数を用いて時系列データの関係を定量的に求める #VRアカデミア #038](https://www.youtube.com/watch?v=e3bcZQzSuIc) | 取得 | 取得 | [字幕精読](../sources/notes/e3bcZQzSuIc.md) |
 
 ## 8. 線型代数つまみぐい
 
