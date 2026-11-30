@@ -63,3 +63,7 @@ React/Next.js/SWRの一次資料と実行境界・キャッシュAPIを照合。
 ## 2026-11-30 プレゼンSkillへの修正
 
 旧学習体験Skillを削除し、presentation-story-rehearsalに置換。32 Skills・183 sourcesの参照検査、新Skillのquick_validate、既存unittest 2件が成功。GitHub Markdown APIでREADMEは1表・33行。字幕を再読して構成と質疑を照合。実演・同期の測定は未実施。
+
+## 2026-11-30 npx skills導入
+
+skills CLI 1.9.1でGitHubのprivateリポジトリを直接指定し、`--list`で32個の検出を確認。一時プロジェクトで `npx --yes skills add yukiharada1228/engineering-video-skills --skill '*' --agent codex --copy --yes` が終了コード0。導入された全32 Skillsのファイルと同梱参照がリポジトリとバイト単位で一致することを確認。既存のユーザー領域は変更していない。READMEへ導入・認証・選択・スコープの手順を追加。

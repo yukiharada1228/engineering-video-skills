@@ -8,6 +8,29 @@
 
 ## 導入
 
+### npx skillsで導入（推奨）
+
+Node.js / npmとGitを用意し、このprivateリポジトリを読めるGitHubアカウントでGitの認証を設定します（例: `gh auth login` の後に `gh auth setup-git`）。公開範囲はprivateのままです。
+
+```sh
+# 利用可能なSkillを表示（インストールしない）
+npx skills add yukiharada1228/engineering-video-skills --list
+
+# 必要なSkillをCodexのユーザー領域へ導入
+npx skills add yukiharada1228/engineering-video-skills --skill presentation-story-rehearsal -a codex -g
+
+# 全32個をCodexへ導入（全件DRAFT）
+npx skills add yukiharada1228/engineering-video-skills --skill '*' -a codex -g
+```
+
+`-g`を外すと実行したプロジェクトへ導入します。別のエージェントは `-a claude-code` 等を指定できます。対話なしで実行する場合は `-y`、リンクではなくファイルをコピーする場合は `--copy` を加えます。`'*'` はシェルで展開されないよう引用符で囲みます。
+
+既存の同名Skillがある場合は差分と導入先を確認してから実行してください。以下のPythonインストーラーの「既存なら停止」という保護は、`npx skills`には適用されません。既存のローカル導入を自動で移行する処理はありません。
+
+Skillは `skills/<name>/SKILL.md` から自動検出されるため、npmパッケージの公開は不要です。認証エラー時は `git ls-remote https://github.com/yukiharada1228/engineering-video-skills.git` でアクセスを確認できます。CLIの対応オプションは [skills公式リファレンス](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)を参照してください。
+
+### Pythonで導入
+
 このprivateリポジトリを読めるGitHubアカウントで認証して実行します。Python 3.11以降を使用します。動画やダウンロード用ツールはSkill導入に不要です。
 
 ```sh
