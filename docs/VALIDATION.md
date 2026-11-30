@@ -71,3 +71,7 @@ skills CLI 1.9.1でGitHubのprivateリポジトリを直接指定し、`--list`�
 ## 2026-11-30 AIcia第22〜24回
 
 34 Skills・183 sourcesの参照・時刻・配布物検査が成功。新規2 Skillsのquick_validateと既存unittest 2件が成功。word2vecの内積関係が全方向の差分一致を保証しないこと、doc2vecの未知文書推定とPV方式、Attentionの対象と評価条件を確認。モデル実行や実案件の動作確認は未実施。
+
+## 2026-11-30 第25〜27回のSkill追加
+
+37 Skills・183 sourcesの参照・時刻・配布物検査、新規3 Skillsのquick_validate、既存unittest 2件、diffチェックが成功。全文を精読し、実装未検証の範囲を明記。ファイル検査の成功はモデル性能の実証ではない。
