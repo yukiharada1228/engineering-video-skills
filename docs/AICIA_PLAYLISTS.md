@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-12-01T01:48:54+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-12-01T01:53:34+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 142/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 143/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -90,6 +90,7 @@
 - [Categorical DQNの分布標的と投影](../skills/categorical-dqn-projection-check/SKILL.md): 強化学習第39回。
 - [NoisyNetのパラメータ摂動と再抽選](../skills/noisy-network-exploration-check/SKILL.md): 強化学習第40回。
 - [logitの差と確率の変化](../skills/logit-probability-check/SKILL.md): 解析学のsigmoid・softmax。
+- [誤差評価からε–δの証明を完成する](../skills/epsilon-delta-proof-check/SKILL.md): 解析学のε–δ論法。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -339,13 +340,13 @@ python3 scripts/playlists.py catalog
 
 ## 10. 解析学つまみぐい
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxLRTcq54cgSKaQGAkogxsw_) / 4本 / 字幕精読 3本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxLRTcq54cgSKaQGAkogxsw_) / 4本 / 字幕精読 4本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
 | 1 | [【あなたはS？】logistic sigmoid function について語るよ！【関数語り】 #VRアカデミア #010](https://www.youtube.com/watch?v=gVZ5qCoRxgo) | 取得 | 取得 | [字幕精読](../sources/notes/gVZ5qCoRxgo.md) |
 | 2 | [【機械学習に取り組むあなたにささげる】softmax function について語るよ！【関数がたり】 #VRアカデミア #011](https://www.youtube.com/watch?v=5CwLT-IQB9E) | 取得 | 取得 | [字幕精読](../sources/notes/5CwLT-IQB9E.md) |
-| 3 | [【試験対策！】ε-δ論法を使えるようになろう！【使ってみるのが大事】 #VRアカデミア #034](https://www.youtube.com/watch?v=yfu3_G4eyCk) | 取得 | 取得 | 未精読 |
+| 3 | [【試験対策！】ε-δ論法を使えるようになろう！【使ってみるのが大事】 #VRアカデミア #034](https://www.youtube.com/watch?v=yfu3_G4eyCk) | 取得 | 取得 | [字幕精読](../sources/notes/yfu3_G4eyCk.md) |
 | 4 | [【ラグランジュの未定乗数法】あの計算の意味、説明できますか？【幾何的イメージも解説】#094 #VRアカデミア](https://www.youtube.com/watch?v=2-E4XiHQEcM) | 取得 | 取得 | [字幕精読](../sources/notes/2-E4XiHQEcM.md) |
 
 ## 11. 生成モデルに潜入

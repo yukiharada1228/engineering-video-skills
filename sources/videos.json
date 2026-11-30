@@ -4251,17 +4251,26 @@
     "duration": 1211,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "解析学つまみぐい",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxLRTcq54cgSKaQGAkogxsw_"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1207
+      ],
+      "representative_frames_seconds": [
+        1137
+      ],
+      "reviewed_on": "2026-12-01",
+      "caption_transcript_sha256": "26e3d9966d8832cf1e261f700d67ecf5b02bc69d1496816cc165e1f1216403c2"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20190715"
