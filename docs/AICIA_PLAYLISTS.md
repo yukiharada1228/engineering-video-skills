@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-12-01T00:59:04+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-12-01T01:04:12+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 129/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 130/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -78,6 +78,7 @@
 - [Actor-Criticの標的・勾配・traceを点検する](../skills/actor-critic-update-check/SKILL.md): 強化学習第26〜27回。
 - [DQNの訓練標的とデータ処理を点検する](../skills/dqn-training-check/SKILL.md): 強化学習第28回。
 - [決定論的方策勾配の微分と訪問重みを点検する](../skills/deterministic-policy-gradient-check/SKILL.md): 強化学習第29回前後編。
+- [TRPOの代理目的とKL制約を点検する](../skills/trpo-update-check/SKILL.md): 強化学習第30回。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -277,7 +278,7 @@ python3 scripts/playlists.py catalog
 
 ## 9. 強化学習の探検
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR) / 43本 / 字幕精読 32本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR) / 43本 / 字幕精読 33本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
@@ -313,7 +314,7 @@ python3 scripts/playlists.py catalog
 | 30 | [【強化学習】DQN - 深層強化学習時代の到来を告げる超すごいモデル！【Atari 攻略①】RL vol. 28 #210 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=hE2A-IxHWc4) | 取得 | 取得 | [字幕精読](../sources/notes/hE2A-IxHWc4.md) |
 | 31 | [【強化学習】決定論的方策勾配定理 - 連続な場合も勾配が計算できるよ！【深層強化学習】RL vol. 29-1 #211 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=tqvOn1JZRXM) | 取得 | 取得 | [字幕精読](../sources/notes/tqvOn1JZRXM.md) |
 | 32 | [【強化学習】決定論的方策勾配定理の証明 - 一度は見てね！　気合で計算！！【深層強化学習】RL vol. 29-2 #215 #VRアカデミア #ReinforcementLearning215](https://www.youtube.com/watch?v=5SgBrP4UYgQ) | 取得 | 取得 | [字幕精読](../sources/notes/5SgBrP4UYgQ.md) |
-| 33 | [【強化学習】TRPO - 近似誤差と戦う！　KL divergence で更新幅を制限【深層強化学習】RL vol. 30 #218 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=1pw0Fgu7y60) | 取得 | 取得 | 未精読 |
+| 33 | [【強化学習】TRPO - 近似誤差と戦う！　KL divergence で更新幅を制限【深層強化学習】RL vol. 30 #218 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=1pw0Fgu7y60) | 取得 | 取得 | [字幕精読](../sources/notes/1pw0Fgu7y60.md) |
 | 34 | [【強化学習】DDPG - ロボット学習攻略の先駆け ← DPG x DQN【深層強化学習】RL vol. 31 #220 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=S1oZmLAvDVI) | 取得 | 取得 | 未精読 |
 | 35 | [【強化学習】Double DQN - 過大評価バイアスに対処して学習を安定化！【深層強化学習】RL vol. 32 #223 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=XpP2VllJhBM) | 取得 | 取得 | 未精読 |
 | 36 | [【強化学習】Prioritized Experience Replay - TD誤差は驚き！【深層強化】RL vol. 33 #225 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=ZLt_YLUbTKI) | 取得 | 取得 | 未精読 |

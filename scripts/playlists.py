@@ -149,6 +149,7 @@ def catalog(playlists,videos):
         '- [Actor-Criticの標的・勾配・traceを点検する](../skills/actor-critic-update-check/SKILL.md): 強化学習第26〜27回。',
         '- [DQNの訓練標的とデータ処理を点検する](../skills/dqn-training-check/SKILL.md): 強化学習第28回。',
         '- [決定論的方策勾配の微分と訪問重みを点検する](../skills/deterministic-policy-gradient-check/SKILL.md): 強化学習第29回前後編。',
+        '- [TRPOの代理目的とKL制約を点検する](../skills/trpo-update-check/SKILL.md): 強化学習第30回。',
         '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
         '', '```sh',"npx skills add yukiharada1228/engineering-video-skills --skill factor-analysis-vs-pca",
         'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']
