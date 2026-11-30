@@ -2233,17 +2233,23 @@
     "duration": 1010,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "自然言語処理シリーズ",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1003
+      ],
+      "reviewed_on": "2026-11-30",
+      "caption_transcript_sha256": "978dfcfcfbcd8740c56d5320e5686ed8bfaaff5f9b338cd6801ea948cfaeeb29"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20201204"
@@ -2255,17 +2261,23 @@
     "duration": 1419,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "自然言語処理シリーズ",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1413
+      ],
+      "reviewed_on": "2026-11-30",
+      "caption_transcript_sha256": "cb5e27cf40f5c895b9dea7b8227b073149a935924bc3708036b993dcdb1ba9de"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20201211"
@@ -2277,17 +2289,23 @@
     "duration": 1154,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "自然言語処理シリーズ",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1147
+      ],
+      "reviewed_on": "2026-11-30",
+      "caption_transcript_sha256": "0b915da7700c39100fc0999ca82922e23910ad6ee4cf1d32231ad1d7e96f0cd9"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20201218"
@@ -2299,17 +2317,23 @@
     "duration": 1359,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "自然言語処理シリーズ",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1355
+      ],
+      "reviewed_on": "2026-11-30",
+      "caption_transcript_sha256": "3a5ea3ca0f77eb6f368410489120cb96a20b82874ef6d66540c2ad8d5acc93a6"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20210625"

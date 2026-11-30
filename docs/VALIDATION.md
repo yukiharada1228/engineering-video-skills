@@ -115,3 +115,7 @@ skills CLI 1.9.1でGitHubのprivateリポジトリを直接指定し、`--list`�
 ## 2026-11-30 ベイズ統計第4〜6回
 
 56 Skills・183 sourcesの参照検査、新規1件と更新1件のquick_validate、既存unittest 2件、diffチェックが成功。READMEはGitHub Markdown APIで1表・57行。manifestでベイズ6本の精読と全体70本を確認した。NumPyの30万個体の生成例で潜在率SD約0.05003、100試行の観測率SD約0.07053となり、全分散の公式と一致。数値積分でBeta-binomialの周辺尤度、正規化事後と平均、MAPの擬似カウント式を検算した。MCMC・著者コード・実データ分析は未実施。
+
+## 2026-11-30 自然言語処理の未確認4本
+
+58 Skills・183 sourcesの参照検査、追加2件のquick_validate、既存unittest 2件、diffチェックが成功。READMEはGitHub Markdown APIで1表・59行。manifestでNLP全所属の精読と全体74本を確認。概念式のBM25の飽和・長さ・b=0・k1=0を検算した。隔離したuv環境のSacreBLEU 2.6.0、tok:none・smooth:none・eff:noで、複数参照のn-gram別クリップ、反復語、参照長の同距離時の短い方の採用、空出力を確認。corpus BLEU約73.4889と文単位平均50の差を独立計算と照合。検索クラスタ・実データの品質・翻訳モデル学習は未検証。
