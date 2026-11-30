@@ -250,3 +250,7 @@ ARMA・VARとGranger因果・インパルス応答の3本を提示順に字幕�
 ## 2026-12-01 AlphaGoの学習系と非同期MCTS
 
 第35回を字幕1517行の全文で精読し、game-policy-value-trainingとpolicy-value-mcts-checkを追加。AIcia全体135/161本・残り26本。模倣・自己対戦・価値回帰、五モデルの用途、評価の手番視点、二種の非同期集計とvirtual lossを整理。2016年原論文の本文・Methodsを照合し、探索式はPDFの画像でも確認した。音声付き全編視聴・動画の全図確認・原著コード・実GPU並列処理・囲碁対局や深層モデルの訓練は未実施。第36回以降は未精読。
+
+## 2026-12-01 A3Cのworker内returnと共有更新
+
+第36回を字幕339行の全文で精読し、a3c-worker-update-checkを追加。AIcia全体136/161本・残り25本。局所snapshot、可変長return、actor・critic・entropy、共有optimizerと古い勾配を整理。原論文・Algorithm S2を照合し、字幕の遅いtargetや中央の待合せの説明を区別した。音声付き全編視聴・実worker並列処理・原著コード・環境や深層モデルの訓練は未実施。第37回以降は未精読。
