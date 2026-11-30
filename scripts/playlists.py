@@ -156,6 +156,7 @@ def catalog(playlists,videos):
         '- [Dueling Qの分解と勾配を点検する](../skills/dueling-q-decomposition-check/SKILL.md): 強化学習第34回。',
         '- [ゲームの方策・価値学習](../skills/game-policy-value-training/SKILL.md)、[方策・価値MCTS](../skills/policy-value-mcts-check/SKILL.md): 強化学習第35回。',
         '- [A3Cの局所学習と共有更新](../skills/a3c-worker-update-check/SKILL.md): 強化学習第36回。',
+        '- [ICMの予測・報酬・勾配](../skills/intrinsic-curiosity-check/SKILL.md): 強化学習第37回。',
         '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
         '', '```sh',"npx skills add yukiharada1228/engineering-video-skills --skill factor-analysis-vs-pca",
         'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']

@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-12-01T01:27:30+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-12-01T01:31:53+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 136/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 137/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -85,6 +85,7 @@
 - [Dueling Qの分解と勾配を点検する](../skills/dueling-q-decomposition-check/SKILL.md): 強化学習第34回。
 - [ゲームの方策・価値学習](../skills/game-policy-value-training/SKILL.md)、[方策・価値MCTS](../skills/policy-value-mcts-check/SKILL.md): 強化学習第35回。
 - [A3Cの局所学習と共有更新](../skills/a3c-worker-update-check/SKILL.md): 強化学習第36回。
+- [ICMの予測・報酬・勾配](../skills/intrinsic-curiosity-check/SKILL.md): 強化学習第37回。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -284,7 +285,7 @@ python3 scripts/playlists.py catalog
 
 ## 9. 強化学習の探検
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR) / 43本 / 字幕精読 39本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR) / 43本 / 字幕精読 40本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
@@ -327,7 +328,7 @@ python3 scripts/playlists.py catalog
 | 37 | [【強化学習】Dueling Network - Q を水準と差分に分解して学習効率爆上げ！【深層強化学習】RL vol. 34 #227 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=1nVjUeY1EWU) | 取得 | 取得 | [字幕精読](../sources/notes/1nVjUeY1EWU.md) |
 | 38 | [【強化学習】AlphaGo - 非同期！深層学習！MCTS！詰め合わせて人類に勝利！【ゲームAI】RL vol. 35 #230 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=nIfnfN7dY0Y) | 取得 | 取得 | [字幕精読](../sources/notes/nIfnfN7dY0Y.md) |
 | 39 | [【強化学習】A3C - 非同期処理で On-Policy アルゴリズム & 学習高速化！【ゲームAI】RL vol. 36 #233 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=XwYKCiKT7t8) | 取得 | 取得 | [字幕精読](../sources/notes/XwYKCiKT7t8.md) |
-| 40 | [【強化学習】ICM - 内発的報酬と好奇心で超絶 spaese 報酬でも OK！【ゲームAI】RL vol. 37 #237 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=5xwwIwZ9--I) | 取得 | 取得 | 未精読 |
+| 40 | [【強化学習】ICM - 内発的報酬と好奇心で超絶 spaese 報酬でも OK！【ゲームAI】RL vol. 37 #237 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=5xwwIwZ9--I) | 取得 | 取得 | [字幕精読](../sources/notes/5xwwIwZ9--I.md) |
 | 41 | [【強化学習】PPO - 現代の定番学習手法。clip で暴走を防ぎ、min で逆走を防ぐ【深層強化学習】RL vol. 38 #239 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=TneXkV82xf8) | 取得 | 取得 | 未精読 |
 | 42 | [【強化学習】Categorical DQN - 分布強化学習を活用しQ学習の不安定性を打破【深層強化学習】RL vol. 39 #241 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=3lmg849YTOU) | 取得 | 取得 | 未精読 |
 | 43 | [【強化学習】Noisy Network - パラメタにノイズを加え、探索度合いも自動調整【深層強化学習】RL vol.40 #243 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=2U4CBglQzqQ) | 取得 | 取得 | 未精読 |
