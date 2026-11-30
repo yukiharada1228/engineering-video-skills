@@ -142,6 +142,7 @@ def catalog(playlists,videos):
         '- [Q学習とSARSAの標的・探索・評価を分ける](../skills/tabular-td-control/SKILL.md): 強化学習第14〜16回。',
         '- [n-step収益とλ-returnの範囲・重みを点検する](../skills/multistep-return-check/SKILL.md): 強化学習第17〜18回。',
         '- [累積traceの更新と前方・後方の関係を点検する](../skills/eligibility-trace-check/SKILL.md): 強化学習第19〜21回（第20回は前後編）。',
+        '- [深層強化学習の近似対象と目的を対応させる](../skills/deep-rl-objective-framing/SKILL.md): 強化学習第22回。',
         '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
         '', '```sh',"npx skills add yukiharada1228/engineering-video-skills --skill factor-analysis-vs-pca",
         'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']
