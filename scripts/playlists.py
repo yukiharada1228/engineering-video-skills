@@ -160,6 +160,7 @@ def catalog(playlists,videos):
         '- [PPO-Clipの標本・分岐・更新幅](../skills/ppo-clip-update-check/SKILL.md): 強化学習第38回。',
         '- [Categorical DQNの分布標的と投影](../skills/categorical-dqn-projection-check/SKILL.md): 強化学習第39回。',
         '- [NoisyNetのパラメータ摂動と再抽選](../skills/noisy-network-exploration-check/SKILL.md): 強化学習第40回。',
+        '- [logitの差と確率の変化](../skills/logit-probability-check/SKILL.md): 解析学のsigmoid・softmax。',
         '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
         '', '```sh',"npx skills add yukiharada1228/engineering-video-skills --skill factor-analysis-vs-pca",
         'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']

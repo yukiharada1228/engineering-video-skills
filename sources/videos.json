@@ -4195,17 +4195,23 @@
     "duration": 1363,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "解析学つまみぐい",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxLRTcq54cgSKaQGAkogxsw_"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1356
+      ],
+      "reviewed_on": "2026-12-01",
+      "caption_transcript_sha256": "51740d7cbe6b5e1d98cef1ea27afc9510707d44e88874aadb0cec23790dfad82"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20181022"
@@ -4217,17 +4223,23 @@
     "duration": 1370,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "解析学つまみぐい",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxLRTcq54cgSKaQGAkogxsw_"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1363
+      ],
+      "reviewed_on": "2026-12-01",
+      "caption_transcript_sha256": "a91d9ed82133c607b4fff08c1303b91216859bab2798bd24e16f0481e236f28d"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20181029"
