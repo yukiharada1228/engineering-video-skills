@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-12-01T00:51:07+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-12-01T00:54:49+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 126/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 127/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -76,6 +76,7 @@
 - [平均報酬の方策勾配と差分価値の条件を点検する](../skills/average-reward-policy-check/SKILL.md): 強化学習第24回後半。
 - [REINFORCEの収益標的と更新を点検する](../skills/reinforce-monte-carlo-update/SKILL.md): 強化学習第25回。
 - [Actor-Criticの標的・勾配・traceを点検する](../skills/actor-critic-update-check/SKILL.md): 強化学習第26〜27回。
+- [DQNの訓練標的とデータ処理を点検する](../skills/dqn-training-check/SKILL.md): 強化学習第28回。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -275,7 +276,7 @@ python3 scripts/playlists.py catalog
 
 ## 9. 強化学習の探検
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR) / 43本 / 字幕精読 29本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR) / 43本 / 字幕精読 30本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
@@ -308,7 +309,7 @@ python3 scripts/playlists.py catalog
 | 27 | [【強化学習】REINFORCE - 【方策勾配法④】RL vol. 25 #200 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=H_cx9IZseK0) | 取得 | 取得 | [字幕精読](../sources/notes/H_cx9IZseK0.md) |
 | 28 | [【強化学習】Actor-Critic - 行動者と評価者を同時に学習！【方策勾配法⑤】RL vol. 26 #202 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=JjSlfur0GvI) | 取得 | 取得 | [字幕精読](../sources/notes/JjSlfur0GvI.md) |
 | 29 | [【強化学習】Actor-Critic と eligibility trace【方策勾配法⑥】RL vol. 27 #206 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=pXJigtsFiaA) | 取得 | 取得 | [字幕精読](../sources/notes/pXJigtsFiaA.md) |
-| 30 | [【強化学習】DQN - 深層強化学習時代の到来を告げる超すごいモデル！【Atari 攻略①】RL vol. 28 #210 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=hE2A-IxHWc4) | 取得 | 取得 | 未精読 |
+| 30 | [【強化学習】DQN - 深層強化学習時代の到来を告げる超すごいモデル！【Atari 攻略①】RL vol. 28 #210 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=hE2A-IxHWc4) | 取得 | 取得 | [字幕精読](../sources/notes/hE2A-IxHWc4.md) |
 | 31 | [【強化学習】決定論的方策勾配定理 - 連続な場合も勾配が計算できるよ！【深層強化学習】RL vol. 29-1 #211 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=tqvOn1JZRXM) | 取得 | 取得 | 未精読 |
 | 32 | [【強化学習】決定論的方策勾配定理の証明 - 一度は見てね！　気合で計算！！【深層強化学習】RL vol. 29-2 #215 #VRアカデミア #ReinforcementLearning215](https://www.youtube.com/watch?v=5SgBrP4UYgQ) | 取得 | 取得 | 未精読 |
 | 33 | [【強化学習】TRPO - 近似誤差と戦う！　KL divergence で更新幅を制限【深層強化学習】RL vol. 30 #218 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=1pw0Fgu7y60) | 取得 | 取得 | 未精読 |
