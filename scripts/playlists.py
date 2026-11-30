@@ -162,6 +162,7 @@ def catalog(playlists,videos):
         '- [NoisyNetのパラメータ摂動と再抽選](../skills/noisy-network-exploration-check/SKILL.md): 強化学習第40回。',
         '- [logitの差と確率の変化](../skills/logit-probability-check/SKILL.md): 解析学のsigmoid・softmax。',
         '- [誤差評価からε–δの証明を完成する](../skills/epsilon-delta-proof-check/SKILL.md): 解析学のε–δ論法。',
+        '- [生成対象の分布と潜在変数の整理](../skills/generative-latent-model-framing/SKILL.md): 生成モデル第1〜2回。',
         '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
         '', '```sh',"npx skills add yukiharada1228/engineering-video-skills --skill factor-analysis-vs-pca",
         'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']

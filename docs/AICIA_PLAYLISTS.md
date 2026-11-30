@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-12-01T01:53:34+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-12-01T01:58:33+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 143/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 145/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -91,6 +91,7 @@
 - [NoisyNetのパラメータ摂動と再抽選](../skills/noisy-network-exploration-check/SKILL.md): 強化学習第40回。
 - [logitの差と確率の変化](../skills/logit-probability-check/SKILL.md): 解析学のsigmoid・softmax。
 - [誤差評価からε–δの証明を完成する](../skills/epsilon-delta-proof-check/SKILL.md): 解析学のε–δ論法。
+- [生成対象の分布と潜在変数の整理](../skills/generative-latent-model-framing/SKILL.md): 生成モデル第1〜2回。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -351,12 +352,12 @@ python3 scripts/playlists.py catalog
 
 ## 11. 生成モデルに潜入
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF) / 18本 / 字幕精読 0本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF) / 18本 / 字幕精読 2本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
-| 1 | [【生成モデル】生成モデルは確率分布の創造である【この3要点をおさえるべし】GM vol. 1 #209 #VRアカデミア #GenAI #generativemodels](https://www.youtube.com/watch?v=cav2X8Zd6ps) | 取得 | 取得 | 未精読 |
-| 2 | [【生成モデル】生成と識別 - 本質担当の潜在変数を活用せよ【生成モデルのパラダイム】GM vol. 2 #212 #VRアカデミア #GenAI #generativemodels](https://www.youtube.com/watch?v=WSPhuhtlDRA) | 取得 | 取得 | 未精読 |
+| 1 | [【生成モデル】生成モデルは確率分布の創造である【この3要点をおさえるべし】GM vol. 1 #209 #VRアカデミア #GenAI #generativemodels](https://www.youtube.com/watch?v=cav2X8Zd6ps) | 取得 | 取得 | [字幕精読](../sources/notes/cav2X8Zd6ps.md) |
+| 2 | [【生成モデル】生成と識別 - 本質担当の潜在変数を活用せよ【生成モデルのパラダイム】GM vol. 2 #212 #VRアカデミア #GenAI #generativemodels](https://www.youtube.com/watch?v=WSPhuhtlDRA) | 取得 | 取得 | [字幕精読](../sources/notes/WSPhuhtlDRA.md) |
 | 3 | [【生成モデル】KL divergence - 確率分布間の距離 ← これだけ分かれば OK【Kullback-Leibler divergence】GM vol. 3 #213 #VRアカデミア](https://www.youtube.com/watch?v=TpFkU6hKU9k) | 取得 | 取得 | 未精読 |
 | 4 | [【生成モデル】変分自由エネルギー / ELBO - 不可能を可能にする神 Loss【変分下限とも言うよ】GM vol. 4 #217 #VRアカデミア](https://www.youtube.com/watch?v=shfTAx-x00c) | 取得 | 取得 | 未精読 |
 | 5 | [【生成モデル】変分自由エネルギーの5つの姿 - 変幻自在な数式変形。便利だが混乱の元凶 ← これを倒す！【変分下限と仲良くね】GM vol. 5 #219 #VRアカデミア](https://www.youtube.com/watch?v=4VgjKYFi2BI) | 取得 | 取得 | 未精読 |
