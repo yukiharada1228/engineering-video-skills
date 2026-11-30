@@ -3831,17 +3831,23 @@
     "duration": 1719,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "強化学習の探検",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1704
+      ],
+      "reviewed_on": "2026-12-01",
+      "caption_transcript_sha256": "d955f3729d90403778070d96dd45e2bed07f0ad6d3d31cf4a9d4ebeb5cc48a8b"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20251003"
@@ -3853,17 +3859,23 @@
     "duration": 2152,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "強化学習の探検",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        2142
+      ],
+      "reviewed_on": "2026-12-01",
+      "caption_transcript_sha256": "00618e84865e0fb74b0fb05f6bccf1931f4861d1210c1e164219dd9645315e41"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20251219"
