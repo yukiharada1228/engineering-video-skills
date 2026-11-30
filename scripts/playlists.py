@@ -138,6 +138,8 @@ def catalog(playlists,videos):
         '- [期待割引収益と方策の価値を点検する](../skills/discounted-policy-value-check/SKILL.md): 強化学習第6〜8回。',
         '- [ベルマン方程式の平均・最大化・境界を点検する](../skills/bellman-backup-check/SKILL.md): 強化学習第9〜10回。',
         '- [表形式のMDPを方策反復・価値反復で解く](../skills/tabular-mdp-planning/SKILL.md): 強化学習第11〜12回。',
+        '- [一段のTD更新で固定方策の価値を推定する](../skills/tabular-td-prediction/SKILL.md): 強化学習第13回。',
+        '- [Q学習とSARSAの標的・探索・評価を分ける](../skills/tabular-td-control/SKILL.md): 強化学習第14〜16回。',
         '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
         '', '```sh',"npx skills add yukiharada1228/engineering-video-skills --skill factor-analysis-vs-pca",
         'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']
