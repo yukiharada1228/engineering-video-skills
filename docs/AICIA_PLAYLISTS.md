@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-12-01T00:13:58+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-12-01T00:22:25+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 109/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 113/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -67,6 +67,8 @@
 - [期待割引収益と方策の価値を点検する](../skills/discounted-policy-value-check/SKILL.md): 強化学習第6〜8回。
 - [ベルマン方程式の平均・最大化・境界を点検する](../skills/bellman-backup-check/SKILL.md): 強化学習第9〜10回。
 - [表形式のMDPを方策反復・価値反復で解く](../skills/tabular-mdp-planning/SKILL.md): 強化学習第11〜12回。
+- [一段のTD更新で固定方策の価値を推定する](../skills/tabular-td-prediction/SKILL.md): 強化学習第13回。
+- [Q学習とSARSAの標的・探索・評価を分ける](../skills/tabular-td-control/SKILL.md): 強化学習第14〜16回。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -266,7 +268,7 @@ python3 scripts/playlists.py catalog
 
 ## 9. 強化学習の探検
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR) / 43本 / 字幕精読 12本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxI1OywfnxXCDTWGtYL2NxJR) / 43本 / 字幕精読 16本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
@@ -282,10 +284,10 @@ python3 scripts/playlists.py catalog
 | 10 | [【強化学習】ベルマン最適方程式 - 最適方策は収益が最大なのだ【強化学習の基礎方程式②】RL vol. 10 #168 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=BWcXCecwLcI) | 取得 | 取得 | [字幕精読](../sources/notes/BWcXCecwLcI.md) |
 | 11 | [【強化学習】方策反復法 - 方策評価と方策更新の繰り返しで最適方策を見つけよう！【GPIの元ネタ】RL vol. 11 #170 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=iMqByZlwHvA) | 取得 | 取得 | [字幕精読](../sources/notes/iMqByZlwHvA.md) |
 | 12 | [【強化学習】価値反復法 - いきなり最適方策を推定！【GPIの元ネタ】RL vol. 12 #172 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=BYh4uwRgNnk) | 取得 | 取得 | [字幕精読](../sources/notes/BYh4uwRgNnk.md) |
-| 13 | [【強化学習】TD法 - 期待と不安が交じるベルマン作用素のデータ近似【強化学習の基礎アルゴリズム】RL vol. 13 #174 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=Mv62VMRczUo) | 取得 | 取得 | 未精読 |
-| 14 | [【強化学習】Q学習 - データを用いて最適方策を学習【強化学習の基礎アルゴリズム】RL vol. 14 #176 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=JPt5JYmcngc) | 取得 | 取得 | 未精読 |
-| 15 | [【強化学習】SARSA - こいつもデータを用いて最適方策を学習！【強化学習の基礎アルゴリズム】RL vol. 15 #178 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=K69r80Ih544) | 取得 | 取得 | 未精読 |
-| 16 | [【強化学習】On-policy と Off-policy - 実は定義が曖昧な概念【強化学習の基礎概念】RL vol. 16 #180 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=iRhxxRB_TKI) | 取得 | 取得 | 未精読 |
+| 13 | [【強化学習】TD法 - 期待と不安が交じるベルマン作用素のデータ近似【強化学習の基礎アルゴリズム】RL vol. 13 #174 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=Mv62VMRczUo) | 取得 | 取得 | [字幕精読](../sources/notes/Mv62VMRczUo.md) |
+| 14 | [【強化学習】Q学習 - データを用いて最適方策を学習【強化学習の基礎アルゴリズム】RL vol. 14 #176 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=JPt5JYmcngc) | 取得 | 取得 | [字幕精読](../sources/notes/JPt5JYmcngc.md) |
+| 15 | [【強化学習】SARSA - こいつもデータを用いて最適方策を学習！【強化学習の基礎アルゴリズム】RL vol. 15 #178 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=K69r80Ih544) | 取得 | 取得 | [字幕精読](../sources/notes/K69r80Ih544.md) |
+| 16 | [【強化学習】On-policy と Off-policy - 実は定義が曖昧な概念【強化学習の基礎概念】RL vol. 16 #180 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=iRhxxRB_TKI) | 取得 | 取得 | [字幕精読](../sources/notes/iRhxxRB_TKI.md) |
 | 17 | [【強化学習】n-step TD 法 - 一番使われる基礎的手法だよ【強化学習の基礎アルゴリズム】RL vol. 17 #182 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=oHm0eNd1yvE) | 取得 | 取得 | 未精読 |
 | 18 | [【強化学習】TD(λ) - 短期と長期の目線の合せ技。【強化学習の基礎アルゴリズム】RL vol. 18 #185 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=TfoOugDRajM) | 取得 | 取得 | 未精読 |
 | 19 | [【強化学習】後方観測TD(λ) と eligibility trace【強化学習の基礎アルゴリズム】RL vol. 19 #187 #VRアカデミア #ReinforcementLearning](https://www.youtube.com/watch?v=uvxmmIWnJS4) | 取得 | 取得 | 未精読 |
