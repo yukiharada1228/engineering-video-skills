@@ -127,6 +127,9 @@ def catalog(playlists,videos):
         '- [伊藤積分の評価点と変数変換](../skills/ito-integral-transform/SKILL.md): 確率微分方程式第3〜4・6〜7回。',
         '- [ブラック＝ショールズのモデルと解](../skills/black-scholes-model-check/SKILL.md): 確率微分方程式第5回の導出・解法。',
         '- [漸化式を固有基底へ移して解く](../skills/linear-recurrence-eigenbasis/SKILL.md): 時系列分析第1〜2回。',
+        '- [ARMAの誤差項とショックの持続を調べる](../skills/arma-shock-dynamics/SKILL.md): 時系列分析第3回。',
+        '- [VARで条件付きの予測関係を調べる](../skills/var-predictive-causality/SKILL.md): 時系列分析第4回。',
+        '- [VARの応答とショックの識別を点検する](../skills/var-impulse-response-identification/SKILL.md): 時系列分析第5回。',
         '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
         '', '```sh',"npx skills add yukiharada1228/engineering-video-skills --skill factor-analysis-vs-pca",
         'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']
