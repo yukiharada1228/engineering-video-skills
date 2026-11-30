@@ -167,6 +167,7 @@ def catalog(playlists,videos):
         '- [ELBOの分解と学習目的の点検](../skills/elbo-objective-check/SKILL.md): 生成モデル第4〜5回。',
         '- [二値ボルツマンマシンの分布と予測の点検](../skills/boltzmann-joint-model-check/SKILL.md): 生成モデル第6回。',
         '- [ボルツマン学習の二つの相の照合](../skills/boltzmann-learning-phase-check/SKILL.md): 生成モデル第7回。',
+        '- [DBNの生成・推定・学習の点検](../skills/deep-belief-training-check/SKILL.md): 生成モデル第8回。',
         '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
         '', '```sh',"npx skills add yukiharada1228/engineering-video-skills --skill factor-analysis-vs-pca",
         'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']

@@ -4482,17 +4482,23 @@
     "duration": 1943,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "生成モデルに潜入",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1929
+      ],
+      "reviewed_on": "2026-12-01",
+      "caption_transcript_sha256": "2dcb57c12a11e2de7d241204d90d72b1e297f280b34ff4db409ce29a9981464c"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20260417"

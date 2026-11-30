@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-12-01T02:13:45+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-12-01T02:18:28+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 150/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 151/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -96,6 +96,7 @@
 - [ELBOの分解と学習目的の点検](../skills/elbo-objective-check/SKILL.md): 生成モデル第4〜5回。
 - [二値ボルツマンマシンの分布と予測の点検](../skills/boltzmann-joint-model-check/SKILL.md): 生成モデル第6回。
 - [ボルツマン学習の二つの相の照合](../skills/boltzmann-learning-phase-check/SKILL.md): 生成モデル第7回。
+- [DBNの生成・推定・学習の点検](../skills/deep-belief-training-check/SKILL.md): 生成モデル第8回。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -356,7 +357,7 @@ python3 scripts/playlists.py catalog
 
 ## 11. 生成モデルに潜入
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF) / 18本 / 字幕精読 7本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF) / 18本 / 字幕精読 8本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
@@ -367,7 +368,7 @@ python3 scripts/playlists.py catalog
 | 5 | [【生成モデル】変分自由エネルギーの5つの姿 - 変幻自在な数式変形。便利だが混乱の元凶 ← これを倒す！【変分下限と仲良くね】GM vol. 5 #219 #VRアカデミア](https://www.youtube.com/watch?v=4VgjKYFi2BI) | 取得 | 取得 | [字幕精読](../sources/notes/4VgjKYFi2BI.md) |
 | 6 | [【生成モデル】Boltzmann Machine - 概要編 - エネルギー関数に情報を埋め込め！【黎明期を探訪しよう】GM vol. 6 #222 #VRアカデミア](https://www.youtube.com/watch?v=FW2tEPyMc7A) | 取得 | 取得 | [字幕精読](../sources/notes/FW2tEPyMc7A.md) |
 | 7 | [【生成モデル】Boltzmann Machine - 学習編 - 統計力学で学習方法を導出【黎明期を探訪しよう】GM vol. 7 #224 #VRアカデミア](https://www.youtube.com/watch?v=Yv5NQMLXZe4) | 取得 | 取得 | [字幕精読](../sources/notes/Yv5NQMLXZe4.md) |
-| 8 | [【生成モデル】Deep Belief Networks - 手書き数字生成に成功！　大変な学習もガチ解説【黎明期を探訪しよう】GM vol. 8 #226 #VRアカデミア](https://www.youtube.com/watch?v=ZWhOR26jge0) | 取得 | 取得 | 未精読 |
+| 8 | [【生成モデル】Deep Belief Networks - 手書き数字生成に成功！　大変な学習もガチ解説【黎明期を探訪しよう】GM vol. 8 #226 #VRアカデミア](https://www.youtube.com/watch?v=ZWhOR26jge0) | 取得 | 取得 | [字幕精読](../sources/notes/ZWhOR26jge0.md) |
 | 9 | [【生成モデル】VAE - 現代でも活用される基礎部品！【VAE】GM vol. 9 #228 #VRアカデミア](https://www.youtube.com/watch?v=wqmSkzDVKUE) | 取得 | 取得 | 未精読 |
 | 10 | [【生成モデル】GAN - めちゃシンプルなアイデアで超高品質生成が可能に！【GAN】GM vol. 10 #229 #VRアカデミア](https://www.youtube.com/watch?v=PnwkEwccPEE) | 取得 | 取得 | 未精読 |
 | 11 | [【生成モデル】NICE - Jacobian を制御して最尤法で学習【Normalizing Flow】GM vol. 11 #231 #VRアカデミア](https://www.youtube.com/watch?v=EiUx0AyyDMU) | 取得 | 取得 | 未精読 |
