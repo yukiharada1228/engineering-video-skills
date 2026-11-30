@@ -10,7 +10,7 @@
 
 ### npx skillsで導入（推奨）
 
-Node.js / npmとGitを用意し、このprivateリポジトリを読めるGitHubアカウントでGitの認証を設定します（例: `gh auth login` の後に `gh auth setup-git`）。公開範囲はprivateのままです。
+Node.js / npmとGitがあれば導入できます。publicリポジトリのため、GitHubへのログインは不要です。
 
 ```sh
 # 利用可能なSkillを表示（インストールしない）
@@ -25,35 +25,7 @@ npx skills add yukiharada1228/engineering-video-skills --skill '*' -a codex -g
 
 `-g`を外すと実行したプロジェクトへ導入します。別のエージェントは `-a claude-code` 等を指定できます。対話なしで実行する場合は `-y`、リンクではなくファイルをコピーする場合は `--copy` を加えます。`'*'` はシェルで展開されないよう引用符で囲みます。
 
-既存の同名Skillがある場合は差分と導入先を確認してから実行してください。以下のPythonインストーラーの「既存なら停止」という保護は、`npx skills`には適用されません。既存のローカル導入を自動で移行する処理はありません。
-
-Skillは `skills/<name>/SKILL.md` から自動検出されるため、npmパッケージの公開は不要です。認証エラー時は `git ls-remote https://github.com/yukiharada1228/engineering-video-skills.git` でアクセスを確認できます。CLIの対応オプションは [skills公式リファレンス](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)を参照してください。
-
-### Pythonで導入
-
-このprivateリポジトリを読めるGitHubアカウントで認証して実行します。Python 3.11以降を使用します。動画やダウンロード用ツールはSkill導入に不要です。
-
-```sh
-gh repo clone yukiharada1228/engineering-video-skills
-cd engineering-video-skills
-python3 scripts/install.py --list
-# draftであることを了承して全Skillを導入
-python3 scripts/install.py --allow-drafts
-```
-
-既定の導入先は `$CODEX_HOME/skills`、未設定なら `~/.codex/skills`。既存の同名ディレクトリがあれば**全件の書込み前に停止**します。更新時も自動上書きしません。差分を確認し、既存版の退避や切替を行ってください。
-
-必要なものだけを導入する例:
-
-```sh
-python3 scripts/install.py --allow-drafts --skill legacy-tdd --skill functional-domain-modeling
-# Claude Code等、SKILL.md形式を読む別環境は導入先を指定
-python3 scripts/install.py --allow-drafts --target ~/.claude/skills --skill legacy-tdd
-```
-
-他クライアントでの自動発見は、そのクライアントの仕様に従ってください。Skillフォルダは参照を含めて独立しており、リポジトリ全体を実行時に必要としません。
-
-システム統合・RSCの新規3個については、[利用例と個別導入手順](docs/NOV29_SKILLS.md)を参照してください。
+既存の同名Skillがある場合は、差分と導入先を確認してから実行してください。CLIの対応オプションは [skills公式リファレンス](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)を参照してください。
 
 ## Skill一覧
 
