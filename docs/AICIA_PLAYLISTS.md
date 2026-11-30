@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-11-30T22:52:08+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-11-30T22:54:49+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 58/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 60/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -45,7 +45,7 @@
 - [文脈内の例示と評価条件を設計する](../skills/in-context-example-design/SKILL.md): GPT-3シリーズ。
 - [言語モデルの影響と介入を評価する](../skills/language-model-impact-review/SKILL.md): GPT-3シリーズ。
 - [等式制約付きの停留点と最適性を点検する](../skills/equality-constrained-stationarity/SKILL.md): 数量化理論の数理編冒頭3本。
-- [数量化II類の分散比と固有値問題を点検する](../skills/quantification-discriminant-solver/SKILL.md): 数量化理論の数理編冒頭3本。
+- [数量化II類の分散比と固有値問題を点検する](../skills/quantification-discriminant-solver/SKILL.md): 数量化II類の数理4本。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -126,7 +126,7 @@ python3 scripts/playlists.py catalog
 
 ## 3. 数量化理論
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq) / 14本 / 字幕精読 7本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq) / 14本 / 字幕精読 9本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
@@ -137,8 +137,8 @@ python3 scripts/playlists.py catalog
 | 5 | [【ラグランジュの未定乗数法】あの計算の意味、説明できますか？【幾何的イメージも解説】#094 #VRアカデミア](https://www.youtube.com/watch?v=2-E4XiHQEcM) | 取得 | 取得 | [字幕精読](../sources/notes/2-E4XiHQEcM.md) |
 | 6 | [【数量化II類の数理①】データの行列表現と共分散計算【数量化理論 - 数理編 vol. 1】 #099 #VRアカデミア](https://www.youtube.com/watch?v=7gy5jplHExI) | 取得 | 取得 | [字幕精読](../sources/notes/7gy5jplHExI.md) |
 | 7 | [【数量化II類の数理②】実践！ Lagrange の未定乗数法と固有値・固有ベクトル【数量化理論 - 数理編 vol. 2】 #100 #VRアカデミア](https://www.youtube.com/watch?v=XjirFbccIkQ) | 取得 | 取得 | [字幕精読](../sources/notes/XjirFbccIkQ.md) |
-| 8 | [【数量化II類の数理③】対称行列を直交行列で対角化する←どういう意味？【数量化理論 - 数理編 vol. 3】 #101 #VRアカデミア](https://www.youtube.com/watch?v=aXx9LScCHzY) | 取得 | 取得 | 未精読 |
-| 9 | [【数量化II類の数理④】謎の固有値問題は正規化後の比率最大化なのだ【数量化理論 - 数理編 vol. 4】 #102 #VRアカデミア](https://www.youtube.com/watch?v=GCPEMJe6epY) | 取得 | 取得 | 未精読 |
+| 8 | [【数量化II類の数理③】対称行列を直交行列で対角化する←どういう意味？【数量化理論 - 数理編 vol. 3】 #101 #VRアカデミア](https://www.youtube.com/watch?v=aXx9LScCHzY) | 取得 | 取得 | [字幕精読](../sources/notes/aXx9LScCHzY.md) |
+| 9 | [【数量化II類の数理④】謎の固有値問題は正規化後の比率最大化なのだ【数量化理論 - 数理編 vol. 4】 #102 #VRアカデミア](https://www.youtube.com/watch?v=GCPEMJe6epY) | 取得 | 取得 | [字幕精読](../sources/notes/GCPEMJe6epY.md) |
 | 10 | [【数量化III類の数理①】相関係数を選好行列から計算する - 線形代数の演舞！【数量化理論 - 数理編 vol. 5】 #116 #VRアカデミア](https://www.youtube.com/watch?v=49-dUOnzyTo) | 取得 | 取得 | 未精読 |
 | 11 | [【数量化III類の数理②】Lagrange の未定乗数法による最適化【数量化理論 - 数理編 vol. 6】 #117 #VRアカデミア](https://www.youtube.com/watch?v=Adm9vv61mjg) | 取得 | 取得 | 未精読 |
 | 12 | [【数量化III類の数理③】特異値分解とはなにか【数量化理論 - 数理編 vol. 7】 #120 #VRアカデミア](https://www.youtube.com/watch?v=dWSdlX8-YMc) | 取得 | 取得 | 未精読 |
@@ -223,7 +223,7 @@ python3 scripts/playlists.py catalog
 
 ## 8. 線型代数つまみぐい
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1) / 15本 / 字幕精読 2本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1) / 15本 / 字幕精読 4本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
@@ -231,8 +231,8 @@ python3 scripts/playlists.py catalog
 | 2 | [【時系列分析②】漸化式と線型代数その2  ~固有値、固有ベクトル、対角化を攻略！~【めざせ線型代数マスター！】 #VRアカデミア #024](https://www.youtube.com/watch?v=P_204LIcsFk) | 取得 | 取得 | 未精読 |
 | 3 | [【数量化II類の数理①】データの行列表現と共分散計算【数量化理論 - 数理編 vol. 1】 #099 #VRアカデミア](https://www.youtube.com/watch?v=7gy5jplHExI) | 取得 | 取得 | [字幕精読](../sources/notes/7gy5jplHExI.md) |
 | 4 | [【数量化II類の数理②】実践！ Lagrange の未定乗数法と固有値・固有ベクトル【数量化理論 - 数理編 vol. 2】 #100 #VRアカデミア](https://www.youtube.com/watch?v=XjirFbccIkQ) | 取得 | 取得 | [字幕精読](../sources/notes/XjirFbccIkQ.md) |
-| 5 | [【数量化II類の数理③】対称行列を直交行列で対角化する←どういう意味？【数量化理論 - 数理編 vol. 3】 #101 #VRアカデミア](https://www.youtube.com/watch?v=aXx9LScCHzY) | 取得 | 取得 | 未精読 |
-| 6 | [【数量化II類の数理④】謎の固有値問題は正規化後の比率最大化なのだ【数量化理論 - 数理編 vol. 4】 #102 #VRアカデミア](https://www.youtube.com/watch?v=GCPEMJe6epY) | 取得 | 取得 | 未精読 |
+| 5 | [【数量化II類の数理③】対称行列を直交行列で対角化する←どういう意味？【数量化理論 - 数理編 vol. 3】 #101 #VRアカデミア](https://www.youtube.com/watch?v=aXx9LScCHzY) | 取得 | 取得 | [字幕精読](../sources/notes/aXx9LScCHzY.md) |
+| 6 | [【数量化II類の数理④】謎の固有値問題は正規化後の比率最大化なのだ【数量化理論 - 数理編 vol. 4】 #102 #VRアカデミア](https://www.youtube.com/watch?v=GCPEMJe6epY) | 取得 | 取得 | [字幕精読](../sources/notes/GCPEMJe6epY.md) |
 | 7 | [【行列の積の意味】行列とベクトルの積は電車の乗り継ぎ【行列②行列とベクトルの積】 #131 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=xM_fYlreWCU) | 取得 | 取得 | 未精読 |
 | 8 | [【Axは内積なのだ】Deep Learning や数理統計の観点【行列③行列とベクトルの積と内積】 #132 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=eZWh8jMSlZM) | 取得 | 取得 | 未精読 |
 | 9 | [【逆行列①攻略！】逆行列は縦ベクトルを1に戻すんです【行列④逆行列の基本公式】 #133 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=Sw9ph4465dg) | 取得 | 取得 | 未精読 |
