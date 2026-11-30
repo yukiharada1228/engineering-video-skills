@@ -119,3 +119,7 @@ skills CLI 1.9.1でGitHubのprivateリポジトリを直接指定し、`--list`�
 ## 2026-11-30 自然言語処理の未確認4本
 
 58 Skills・183 sourcesの参照検査、追加2件のquick_validate、既存unittest 2件、diffチェックが成功。READMEはGitHub Markdown APIで1表・59行。manifestでNLP全所属の精読と全体74本を確認。概念式のBM25の飽和・長さ・b=0・k1=0を検算した。隔離したuv環境のSacreBLEU 2.6.0、tok:none・smooth:none・eff:noで、複数参照のn-gram別クリップ、反復語、参照長の同距離時の短い方の採用、空出力を確認。corpus BLEU約73.4889と文単位平均50の差を独立計算と照合。検索クラスタ・実データの品質・翻訳モデル学習は未検証。
+
+## 2026-11-30 確率微分方程式第1〜2回
+
+59 Skills・183 sourcesの参照検査、追加Skillのquick_validate、既存unittest 2件、diffチェックが成功。READMEはGitHub Markdown APIで1表・60行、manifest精読数76本を確認。NumPyの1.5万軌道・512刻みで標準Brownianの終端平均/分散をMonte Carlo誤差内で確認し、二次変分の平均二乗誤差は64刻み約0.03117、512刻み約0.00384。幾何ブラウン運動の厳密解と同じ増分を使うEuler近似の終端平均絶対誤差は16/64/256刻みで約0.07483/0.03800/0.01912。対数モーメントと粗いEulerが負になり得る例も検算した。これは生成データの小例で、収束の証明や実データのモデル適合ではない。著者コードは未実行。
