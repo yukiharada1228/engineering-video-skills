@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-12-01T02:22:32+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-12-01T02:26:30+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 152/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 153/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -98,6 +98,7 @@
 - [ボルツマン学習の二つの相の照合](../skills/boltzmann-learning-phase-check/SKILL.md): 生成モデル第7回。
 - [DBNの生成・推定・学習の点検](../skills/deep-belief-training-check/SKILL.md): 生成モデル第8回。
 - [VAEの損失と再パラメータ化の点検](../skills/vae-reparameterization-check/SKILL.md): 生成モデル第9回。
+- [GANの目的関数と交互更新の点検](../skills/gan-alternating-update-check/SKILL.md): 生成モデル第10回。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -358,7 +359,7 @@ python3 scripts/playlists.py catalog
 
 ## 11. 生成モデルに潜入
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF) / 18本 / 字幕精読 9本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF) / 18本 / 字幕精読 10本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
@@ -371,7 +372,7 @@ python3 scripts/playlists.py catalog
 | 7 | [【生成モデル】Boltzmann Machine - 学習編 - 統計力学で学習方法を導出【黎明期を探訪しよう】GM vol. 7 #224 #VRアカデミア](https://www.youtube.com/watch?v=Yv5NQMLXZe4) | 取得 | 取得 | [字幕精読](../sources/notes/Yv5NQMLXZe4.md) |
 | 8 | [【生成モデル】Deep Belief Networks - 手書き数字生成に成功！　大変な学習もガチ解説【黎明期を探訪しよう】GM vol. 8 #226 #VRアカデミア](https://www.youtube.com/watch?v=ZWhOR26jge0) | 取得 | 取得 | [字幕精読](../sources/notes/ZWhOR26jge0.md) |
 | 9 | [【生成モデル】VAE - 現代でも活用される基礎部品！【VAE】GM vol. 9 #228 #VRアカデミア](https://www.youtube.com/watch?v=wqmSkzDVKUE) | 取得 | 取得 | [字幕精読](../sources/notes/wqmSkzDVKUE.md) |
-| 10 | [【生成モデル】GAN - めちゃシンプルなアイデアで超高品質生成が可能に！【GAN】GM vol. 10 #229 #VRアカデミア](https://www.youtube.com/watch?v=PnwkEwccPEE) | 取得 | 取得 | 未精読 |
+| 10 | [【生成モデル】GAN - めちゃシンプルなアイデアで超高品質生成が可能に！【GAN】GM vol. 10 #229 #VRアカデミア](https://www.youtube.com/watch?v=PnwkEwccPEE) | 取得 | 取得 | [字幕精読](../sources/notes/PnwkEwccPEE.md) |
 | 11 | [【生成モデル】NICE - Jacobian を制御して最尤法で学習【Normalizing Flow】GM vol. 11 #231 #VRアカデミア](https://www.youtube.com/watch?v=EiUx0AyyDMU) | 取得 | 取得 | 未精読 |
 | 12 | [【生成モデル】拡散モデル - 非平衡統計力学にアイデアを得た、ノイズ除去の生成モデル！【Diffusion Models】GM vol. 12 #232 #VRアカデミア](https://www.youtube.com/watch?v=BP8jnfFUD3E) | 取得 | 取得 | 未精読 |
 | 13 | [【生成モデル】拡散モデルの学習 - あの計算も、数式の気持ちに寄り添えば分かる！【Diffusion Models】GM vol. 13 #234 #VRアカデミア](https://www.youtube.com/watch?v=qecFyYS9qcI) | 取得 | 取得 | 未精読 |
