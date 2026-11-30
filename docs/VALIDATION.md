@@ -95,3 +95,7 @@ skills CLI 1.9.1でGitHubのprivateリポジトリを直接指定し、`--list`�
 ## 2026-11-30 GPT-3シリーズ
 
 50 Skills・183 sourcesの参照検査、新規3 Skillsのquick_validate、既存unittest 2件、diffチェックが成功。READMEはGitHub Markdown APIで1表・51行を確認。字幕全文と原論文を参照したが、モデルの生成・学習実験や速度・電力量測定は未実施。
+
+## 2026-11-30 数量化理論の数理編冒頭3本
+
+52 Skills・183 sourcesの参照検査、新規2 Skillsのquick_validate、既存unittest 2件、diffチェックが成功。READMEはGitHub Markdown APIで1表・53行を確認。NumPyの小例で群内/群間分散分解、白色化を経由した一般化固有方程式の残差・V正規化・固有値と分散比の一致、Wが特異でも解けることを検算した。ローカルにSciPyがなくSciPy呼出し自体の実行検証は未実施。著者コード・実データの分析は未実施。
