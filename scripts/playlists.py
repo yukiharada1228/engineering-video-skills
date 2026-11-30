@@ -124,6 +124,7 @@ def catalog(playlists,videos):
         '- [語の頻度と長さから検索順位を診断する](../skills/lexical-search-ranking-diagnosis/SKILL.md): 自然言語処理の検索3本。',
         '- [BLEUを再現可能な条件で比較する](../skills/bleu-evaluation-protocol/SKILL.md): BLEU解説1本。',
         '- [ブラウン運動とSDEの時間刻み](../skills/brownian-sde-simulation/SKILL.md): 確率微分方程式第1〜2回。',
+        '- [伊藤積分の評価点と変数変換](../skills/ito-integral-transform/SKILL.md): 確率微分方程式第3〜4回。',
         '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
         '', '```sh',"npx skills add yukiharada1228/engineering-video-skills --skill factor-analysis-vs-pca",
         'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']
