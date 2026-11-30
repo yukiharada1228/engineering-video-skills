@@ -98,3 +98,7 @@
 ## 2026-11-30 AIciaの未完了分を再開
 
 提示順でDeep Learning第22〜24回の字幕全文を精読。word-embedding-objectivesに数理編を追加し、document-vector-inferenceとattention-alignment-designを新設。精読36/161本、残り125本。アナロジーの議論の限界、未知文書の推定、Attentionの評価条件を出典・独自補足に分けた。音声付き全編視聴・コード実行は未実施。
+
+## 2026-11-30 Deep Learning第25〜27回
+
+fastText・GNMT・SCDVの字幕全文を提示順で精読し、subword-embedding-check、translation-decoding-tradeoffs、sparse-document-vector-designを追加。精読39/161本、残り122本。GNMTの長さ補正の式とBLEUの単一参照、報酬改善と人手評価の違いは原論文と照合して補足。SCDVの集約後の変化を語の出現ごとの文脈化と区別した。音声付き全編視聴・モデル実行は未実施。

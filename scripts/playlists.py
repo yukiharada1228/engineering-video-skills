@@ -99,6 +99,9 @@ def catalog(playlists,videos):
         '- [単語埋め込みの目的](../skills/word-embedding-objectives/SKILL.md): 21〜22本目。',
         '- [文書ベクトルの推定](../skills/document-vector-inference/SKILL.md): 23本目。',
         '- [系列間のAttention](../skills/attention-alignment-design/SKILL.md): 24本目。',
+        '- [文字n-gramによる単語表現を点検する](../skills/subword-embedding-check/SKILL.md): 25本目。',
+        '- [翻訳の品質とデコードの負担を評価する](../skills/translation-decoding-tradeoffs/SKILL.md): 26本目。',
+        '- [クラスタ別の疎な文書表現を設計する](../skills/sparse-document-vector-design/SKILL.md): 27本目。',
         '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
         '', '```sh',"npx skills add yukiharada1228/engineering-video-skills --skill factor-analysis-vs-pca",
         'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']
