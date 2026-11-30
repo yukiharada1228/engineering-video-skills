@@ -107,3 +107,7 @@ skills CLI 1.9.1でGitHubのprivateリポジトリを直接指定し、`--list`�
 ## 2026-11-30 数量化III類の数理4本
 
 53 Skills・183 sourcesの参照検査、新規Skillのquick_validate、既存unittest 2件、diffチェックが成功。READMEはGitHub Markdown APIで1表・54行。NumPyの選好表3例でSVD再構成、周辺重み付き平均0・分散1・直交性、相関=特異値、往復行列の固有値=特異値の二乗を確認した。rank不足で非連結な表では非自明な相関1が残り、全成分1の表では正の非自明な軸がないことも検算。実データ・著者コードの検証ではない。
+
+## 2026-11-30 数量化IV類・ベイズ統計第2〜3回
+
+55 Skills・183 sourcesの参照検査、新規2 Skillsのquick_validate、既存unittest 2件、diffチェックが成功。READMEはGitHub Markdown APIで1表・56行。manifestで数量化理論全14本の精読状態と全体67本を照合した。NumPyで非対称Sの二重和と二次形式、平均0の固有軸、非連結と負重みの例を検算。Beta密度の数値積分で正規化・平均・分散・MAPを確認し、事前を変えると例の順位が反転すること、Dirichlet要約の正規化を検算した。実データ分析・著者コード実行は未実施。
