@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-11-30T23:27:11+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-11-30T23:30:54+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 83/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 85/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -55,6 +55,7 @@
 - [ブラウン運動とSDEの時間刻み](../skills/brownian-sde-simulation/SKILL.md): 確率微分方程式第1〜2回。
 - [伊藤積分の評価点と変数変換](../skills/ito-integral-transform/SKILL.md): 確率微分方程式第3〜4・6〜7回。
 - [ブラック＝ショールズのモデルと解](../skills/black-scholes-model-check/SKILL.md): 確率微分方程式第5回の導出・解法。
+- [漸化式を固有基底へ移して解く](../skills/linear-recurrence-eigenbasis/SKILL.md): 時系列分析第1〜2回。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -220,24 +221,24 @@ python3 scripts/playlists.py catalog
 
 ## 7. 時系列分析
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxJV9Az0hJs0Ralu2N81mO8R) / 5本 / 字幕精読 0本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxJV9Az0hJs0Ralu2N81mO8R) / 5本 / 字幕精読 2本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
-| 1 | [【時系列分析①】漸化式と線型代数その1【特性方程式の謎を解く！】 #VRアカデミア #023](https://www.youtube.com/watch?v=d0EGcXZlpJ4) | 取得 | 取得 | 未精読 |
-| 2 | [【時系列分析②】漸化式と線型代数その2  ~固有値、固有ベクトル、対角化を攻略！~【めざせ線型代数マスター！】 #VRアカデミア #024](https://www.youtube.com/watch?v=P_204LIcsFk) | 取得 | 取得 | 未精読 |
+| 1 | [【時系列分析①】漸化式と線型代数その1【特性方程式の謎を解く！】 #VRアカデミア #023](https://www.youtube.com/watch?v=d0EGcXZlpJ4) | 取得 | 取得 | [字幕精読](../sources/notes/d0EGcXZlpJ4.md) |
+| 2 | [【時系列分析②】漸化式と線型代数その2  ~固有値、固有ベクトル、対角化を攻略！~【めざせ線型代数マスター！】 #VRアカデミア #024](https://www.youtube.com/watch?v=P_204LIcsFk) | 取得 | 取得 | [字幕精読](../sources/notes/P_204LIcsFk.md) |
 | 3 | [【時系列分析③】ARMA過程と誤差項の意味【ついに時系列の始まり！】 #VRアカデミア #033](https://www.youtube.com/watch?v=Ja7OZzu1s7w) | 取得 | 取得 | 未精読 |
 | 4 | [【時系列分析④】VAR過程と因果について【Granger 因果検定】 #VRアカデミア #036](https://www.youtube.com/watch?v=fTql4nO8Dnw) | 取得 | 取得 | 未精読 |
 | 5 | [【時系列分析⑤】インパルス応答関数を用いて時系列データの関係を定量的に求める #VRアカデミア #038](https://www.youtube.com/watch?v=e3bcZQzSuIc) | 取得 | 取得 | 未精読 |
 
 ## 8. 線型代数つまみぐい
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1) / 15本 / 字幕精読 4本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1) / 15本 / 字幕精読 6本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
-| 1 | [【時系列分析①】漸化式と線型代数その1【特性方程式の謎を解く！】 #VRアカデミア #023](https://www.youtube.com/watch?v=d0EGcXZlpJ4) | 取得 | 取得 | 未精読 |
-| 2 | [【時系列分析②】漸化式と線型代数その2  ~固有値、固有ベクトル、対角化を攻略！~【めざせ線型代数マスター！】 #VRアカデミア #024](https://www.youtube.com/watch?v=P_204LIcsFk) | 取得 | 取得 | 未精読 |
+| 1 | [【時系列分析①】漸化式と線型代数その1【特性方程式の謎を解く！】 #VRアカデミア #023](https://www.youtube.com/watch?v=d0EGcXZlpJ4) | 取得 | 取得 | [字幕精読](../sources/notes/d0EGcXZlpJ4.md) |
+| 2 | [【時系列分析②】漸化式と線型代数その2  ~固有値、固有ベクトル、対角化を攻略！~【めざせ線型代数マスター！】 #VRアカデミア #024](https://www.youtube.com/watch?v=P_204LIcsFk) | 取得 | 取得 | [字幕精読](../sources/notes/P_204LIcsFk.md) |
 | 3 | [【数量化II類の数理①】データの行列表現と共分散計算【数量化理論 - 数理編 vol. 1】 #099 #VRアカデミア](https://www.youtube.com/watch?v=7gy5jplHExI) | 取得 | 取得 | [字幕精読](../sources/notes/7gy5jplHExI.md) |
 | 4 | [【数量化II類の数理②】実践！ Lagrange の未定乗数法と固有値・固有ベクトル【数量化理論 - 数理編 vol. 2】 #100 #VRアカデミア](https://www.youtube.com/watch?v=XjirFbccIkQ) | 取得 | 取得 | [字幕精読](../sources/notes/XjirFbccIkQ.md) |
 | 5 | [【数量化II類の数理③】対称行列を直交行列で対角化する←どういう意味？【数量化理論 - 数理編 vol. 3】 #101 #VRアカデミア](https://www.youtube.com/watch?v=aXx9LScCHzY) | 取得 | 取得 | [字幕精読](../sources/notes/aXx9LScCHzY.md) |
