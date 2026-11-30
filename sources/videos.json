@@ -1867,18 +1867,24 @@
     "duration": 1642,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "数量化理論",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq",
       "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1632
+      ],
+      "reviewed_on": "2026-11-30",
+      "caption_transcript_sha256": "8c0804f8319bc88645cee4273dd011e32a3439d040cd908f0c040ec5d450a06d"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20210507"
@@ -1890,18 +1896,24 @@
     "duration": 1410,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "数量化理論",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxLWGdDoO02yntwGaVJHR5oq",
       "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1404
+      ],
+      "reviewed_on": "2026-11-30",
+      "caption_transcript_sha256": "6ac6920ffa4688aeb530c3175d113eac2f7d2c07dc7f23102e30870c9c357df2"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20210514"

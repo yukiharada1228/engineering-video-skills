@@ -99,3 +99,7 @@ skills CLI 1.9.1でGitHubのprivateリポジトリを直接指定し、`--list`�
 ## 2026-11-30 数量化理論の数理編冒頭3本
 
 52 Skills・183 sourcesの参照検査、新規2 Skillsのquick_validate、既存unittest 2件、diffチェックが成功。READMEはGitHub Markdown APIで1表・53行を確認。NumPyの小例で群内/群間分散分解、白色化を経由した一般化固有方程式の残差・V正規化・固有値と分散比の一致、Wが特異でも解けることを検算した。ローカルにSciPyがなくSciPy呼出し自体の実行検証は未実施。著者コード・実データの分析は未実施。
+
+## 2026-11-30 数量化II類の対角化・球面化
+
+52 Skills・183 sourcesの参照検査、更新Skillのquick_validate、既存unittest 2件、diffチェックが成功。READMEはGitHub Markdown APIで1表・53行。NumPyで非対角の正定値Vと半正定値Wを構成し、Cの対称性、V⁻¹Wの非対称性、固有値の一致、得点復元、V直交性、元の目的値と制約の一致、100個の単位方向で最大値を超えないことを検算した。実データや著者コードの検証ではない。
