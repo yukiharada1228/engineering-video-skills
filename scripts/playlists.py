@@ -158,6 +158,7 @@ def catalog(playlists,videos):
         '- [A3Cの局所学習と共有更新](../skills/a3c-worker-update-check/SKILL.md): 強化学習第36回。',
         '- [ICMの予測・報酬・勾配](../skills/intrinsic-curiosity-check/SKILL.md): 強化学習第37回。',
         '- [PPO-Clipの標本・分岐・更新幅](../skills/ppo-clip-update-check/SKILL.md): 強化学習第38回。',
+        '- [Categorical DQNの分布標的と投影](../skills/categorical-dqn-projection-check/SKILL.md): 強化学習第39回。',
         '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
         '', '```sh',"npx skills add yukiharada1228/engineering-video-skills --skill factor-analysis-vs-pca",
         'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']
