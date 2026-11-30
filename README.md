@@ -2,9 +2,9 @@
 
 日本語の技術・プレゼン動画22本に基づく19個のAgent Skillsに、AIcia Solid Projectの数学・機械学習11再生リストを追加しています。独自に再構成した資料であり、登壇者による公式・監修済みのSkillsではありません。
 
-**現在は全93個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
+**現在は全94個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
 
-今回追加した11リストは延べ196本、重複を除いて161本・約67時間です。全件の出典と日本語字幕を取得しました。先頭の「いろんな分析シリーズ」11本と「Deep Learning の世界」全43本、数量化理論の数理編10本、ベイズ統計の全6本、自然言語処理の追加4本、確率微分方程式の全9本、時系列分析の全5本、線型代数の追加9本、強化学習の冒頭40本の合計137本を字幕全文で精読し、74個の追加Skillに整理しました。精読済みの動画だけを根拠にしています。**161本全体のSkill化は未完了です。** 動画本体と字幕は161本すべて取得済みです。[数学シリーズ一覧と確認状況](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)を参照してください。
+今回追加した11リストは延べ196本、重複を除いて161本・約67時間です。全件の出典と日本語字幕を取得しました。先頭の「いろんな分析シリーズ」11本と「Deep Learning の世界」全43本、数量化理論の数理編10本、ベイズ統計の全6本、自然言語処理の追加4本、確率微分方程式の全9本、時系列分析の全5本、線型代数の追加9本、強化学習の冒頭41本の合計138本を字幕全文で精読し、75個の追加Skillに整理しました。精読済みの動画だけを根拠にしています。**161本全体のSkill化は未完了です。** 動画本体と字幕は161本すべて取得済みです。[数学シリーズ一覧と確認状況](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)を参照してください。
 
 ## 導入
 
@@ -19,7 +19,7 @@ npx skills add yukiharada1228/engineering-video-skills --list
 # 必要なSkillをCodexのユーザー領域へ導入
 npx skills add yukiharada1228/engineering-video-skills --skill presentation-story-rehearsal -a codex -g
 
-# 全93個をCodexへ導入（全件DRAFT）
+# 全94個をCodexへ導入（全件DRAFT）
 npx skills add yukiharada1228/engineering-video-skills --skill '*' -a codex -g
 ```
 
@@ -115,6 +115,7 @@ npx skills add yukiharada1228/engineering-video-skills --skill '*' -a codex -g
 | [policy-value-mcts-check](skills/policy-value-mcts-check/SKILL.md) | 方策・価値MCTS、符号付きbackupとvirtual loss | AIcia 強化学習 第35回 |
 | [a3c-worker-update-check](skills/a3c-worker-update-check/SKILL.md) | A3Cの局所return・共有更新・entropyと遅れ | AIcia 強化学習 第36回 |
 | [intrinsic-curiosity-check](skills/intrinsic-curiosity-check/SKILL.md) | ICMの順逆モデル・内発報酬・ノイズと課題目的 | AIcia 強化学習 第37回 |
+| [ppo-clip-update-check](skills/ppo-clip-update-check/SKILL.md) | PPO-Clipの旧方策・両符号の分岐・GAEと更新幅 | AIcia 強化学習 第38回 |
 | [sql-antipattern-review](skills/sql-antipattern-review/SKILL.md) | 関連の格納、NULL、制約、文脈と例外 | 和田卓人 SQLアンチパターン第2版 |
 | [local-app-security-testing](skills/local-app-security-testing/SKILL.md) | ZAPの範囲・認証、SAST、検出結果の判定 | Kyohei DAST・SAST実演 |
 | [frontend-performance-investigation](skills/frontend-performance-investigation/SKILL.md) | クリティカルパス、通信・CPU、遮断・差替え | mizchi LAPRAS公開調査 |
