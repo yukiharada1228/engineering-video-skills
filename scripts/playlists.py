@@ -112,6 +112,9 @@ def catalog(playlists,videos):
         '- [パラメータ共有の効果とコストを比較する](../skills/shared-parameter-model-design/SKILL.md): 37本目。',
         '- [言語タスクをテキスト入出力へ揃える](../skills/text-to-text-task-design/SKILL.md): 38本目。',
         '- [言語モデルの規模と計算予算を検討する](../skills/language-model-scaling-plan/SKILL.md): 39本目。',
+        '- [疎なAttentionの接続と実行コストを点検する](../skills/sparse-attention-tradeoffs/SKILL.md): GPT-3シリーズ。',
+        '- [文脈内の例示と評価条件を設計する](../skills/in-context-example-design/SKILL.md): GPT-3シリーズ。',
+        '- [言語モデルの影響と介入を評価する](../skills/language-model-impact-review/SKILL.md): GPT-3シリーズ。',
         '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
         '', '```sh',"npx skills add yukiharada1228/engineering-video-skills --skill factor-analysis-vs-pca",
         'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']

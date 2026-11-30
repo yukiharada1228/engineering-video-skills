@@ -91,3 +91,7 @@ skills CLI 1.9.1でGitHubのprivateリポジトリを直接指定し、`--list`�
 ## 2026-11-30 T5・Scaling Law
 
 47 Skills・183 sourcesの参照検査、新規2 Skillsのquick_validate、既存unittest 2件、diffチェックが成功。READMEはGitHub Markdown APIで1表・48行を確認。原論文と照合したが、モデルの学習・推論実験やスケーリング曲線の再現実験は未実施。
+
+## 2026-11-30 GPT-3シリーズ
+
+50 Skills・183 sourcesの参照検査、新規3 Skillsのquick_validate、既存unittest 2件、diffチェックが成功。READMEはGitHub Markdown APIで1表・51行を確認。字幕全文と原論文を参照したが、モデルの生成・学習実験や速度・電力量測定は未実施。
