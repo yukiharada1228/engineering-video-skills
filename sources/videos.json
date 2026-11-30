@@ -2457,17 +2457,23 @@
     "duration": 2093,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "確率微分方程式",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxIhf-iRKYTVOSXPqDGgfRFP"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        2089
+      ],
+      "reviewed_on": "2026-11-30",
+      "caption_transcript_sha256": "c1bc2f72cef7c337fba9ac5885bf55c37da807ee6e543671f4c9f36aa96ce51d"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200222"
@@ -2479,17 +2485,23 @@
     "duration": 2550,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "確率微分方程式",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxIhf-iRKYTVOSXPqDGgfRFP"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        2547
+      ],
+      "reviewed_on": "2026-11-30",
+      "caption_transcript_sha256": "faa1447d5e32449dc097eb0aa404ec8304774aeb55bf9c1d476c2dff87488fe1"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200308"
