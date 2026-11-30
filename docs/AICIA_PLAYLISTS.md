@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-11-30T23:37:12+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-11-30T23:42:16+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 88/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 92/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -59,6 +59,8 @@
 - [ARMAの誤差項とショックの持続を調べる](../skills/arma-shock-dynamics/SKILL.md): 時系列分析第3回。
 - [VARで条件付きの予測関係を調べる](../skills/var-predictive-causality/SKILL.md): 時系列分析第4回。
 - [VARの応答とショックの識別を点検する](../skills/var-impulse-response-identification/SKILL.md): 時系列分析第5回。
+- [行列積の列・行・形状を対応させる](../skills/matrix-vector-interpretation/SKILL.md): 行列第2〜3回。
+- [列ベクトルの係数を連立方程式で取り出す](../skills/basis-coordinate-recovery/SKILL.md): 行列第4〜5回。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -236,7 +238,7 @@ python3 scripts/playlists.py catalog
 
 ## 8. 線型代数つまみぐい
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1) / 15本 / 字幕精読 6本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1) / 15本 / 字幕精読 10本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
@@ -246,10 +248,10 @@ python3 scripts/playlists.py catalog
 | 4 | [【数量化II類の数理②】実践！ Lagrange の未定乗数法と固有値・固有ベクトル【数量化理論 - 数理編 vol. 2】 #100 #VRアカデミア](https://www.youtube.com/watch?v=XjirFbccIkQ) | 取得 | 取得 | [字幕精読](../sources/notes/XjirFbccIkQ.md) |
 | 5 | [【数量化II類の数理③】対称行列を直交行列で対角化する←どういう意味？【数量化理論 - 数理編 vol. 3】 #101 #VRアカデミア](https://www.youtube.com/watch?v=aXx9LScCHzY) | 取得 | 取得 | [字幕精読](../sources/notes/aXx9LScCHzY.md) |
 | 6 | [【数量化II類の数理④】謎の固有値問題は正規化後の比率最大化なのだ【数量化理論 - 数理編 vol. 4】 #102 #VRアカデミア](https://www.youtube.com/watch?v=GCPEMJe6epY) | 取得 | 取得 | [字幕精読](../sources/notes/GCPEMJe6epY.md) |
-| 7 | [【行列の積の意味】行列とベクトルの積は電車の乗り継ぎ【行列②行列とベクトルの積】 #131 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=xM_fYlreWCU) | 取得 | 取得 | 未精読 |
-| 8 | [【Axは内積なのだ】Deep Learning や数理統計の観点【行列③行列とベクトルの積と内積】 #132 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=eZWh8jMSlZM) | 取得 | 取得 | 未精読 |
-| 9 | [【逆行列①攻略！】逆行列は縦ベクトルを1に戻すんです【行列④逆行列の基本公式】 #133 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=Sw9ph4465dg) | 取得 | 取得 | 未精読 |
-| 10 | [【逆行列②】逆行列は成分抽出なのです【行列⑤逆行列の真髄】 #134 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=5dJAh9EzpV0) | 取得 | 取得 | 未精読 |
+| 7 | [【行列の積の意味】行列とベクトルの積は電車の乗り継ぎ【行列②行列とベクトルの積】 #131 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=xM_fYlreWCU) | 取得 | 取得 | [字幕精読](../sources/notes/xM_fYlreWCU.md) |
+| 8 | [【Axは内積なのだ】Deep Learning や数理統計の観点【行列③行列とベクトルの積と内積】 #132 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=eZWh8jMSlZM) | 取得 | 取得 | [字幕精読](../sources/notes/eZWh8jMSlZM.md) |
+| 9 | [【逆行列①攻略！】逆行列は縦ベクトルを1に戻すんです【行列④逆行列の基本公式】 #133 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=Sw9ph4465dg) | 取得 | 取得 | [字幕精読](../sources/notes/Sw9ph4465dg.md) |
+| 10 | [【逆行列②】逆行列は成分抽出なのです【行列⑤逆行列の真髄】 #134 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=5dJAh9EzpV0) | 取得 | 取得 | [字幕精読](../sources/notes/5dJAh9EzpV0.md) |
 | 11 | [【対角化①】対角化は変換の表現技法なのです【行列⑥対角化】 #135 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=2FHmdkEl-jQ) | 取得 | 取得 | 未精読 |
 | 12 | [【対角化②】Aはpiをλi倍するのです - 哲学の次は計算を学ぼう【行列⑦対角化】 #136 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=G_5qattH6Bw) | 取得 | 取得 | 未精読 |
 | 13 | [【線形代数シリーズ開始！】行列の理解はまずここから！【行列①単位ベクトルの行き先】 #130 #VRアカデミア #線型代数入門](https://www.youtube.com/watch?v=wVipLySksnE) | 取得 | 取得 | 未精読 |
