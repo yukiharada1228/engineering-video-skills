@@ -87,3 +87,7 @@ skills CLI 1.9.1でGitHubのprivateリポジトリを直接指定し、`--list`�
 ## 2026-11-30 RoBERTa・ALBERT
 
 45 Skills・183 sourcesの参照検査、新規2 Skillsのquick_validate、既存unittest 2件、diffチェックが成功。READMEはGitHub Markdown APIで1表・46行を確認。モデルの学習・推論実験は未実施。
+
+## 2026-11-30 T5・Scaling Law
+
+47 Skills・183 sourcesの参照検査、新規2 Skillsのquick_validate、既存unittest 2件、diffチェックが成功。READMEはGitHub Markdown APIで1表・48行を確認。原論文と照合したが、モデルの学習・推論実験やスケーリング曲線の再現実験は未実施。

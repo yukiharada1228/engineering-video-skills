@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-11-30T22:41:56+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-11-30T22:44:32+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 49/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 51/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -39,6 +39,8 @@
 - [順序を変える事前学習と系列メモリを整理する](../skills/permutation-memory-pretraining/SKILL.md): 34〜35本目。
 - [事前学習の改善要因を切り分ける](../skills/pretraining-comparison-design/SKILL.md): 36本目。
 - [パラメータ共有の効果とコストを比較する](../skills/shared-parameter-model-design/SKILL.md): 37本目。
+- [言語タスクをテキスト入出力へ揃える](../skills/text-to-text-task-design/SKILL.md): 38本目。
+- [言語モデルの規模と計算予算を検討する](../skills/language-model-scaling-plan/SKILL.md): 39本目。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -69,7 +71,7 @@ python3 scripts/playlists.py catalog
 
 ## 2. Deep Learning の世界
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP) / 43本 / 字幕精読 37本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxKXf__soUoAEOrbLAOnVHCP) / 43本 / 字幕精読 39本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
@@ -110,8 +112,8 @@ python3 scripts/playlists.py catalog
 | 35 | [【深層学習】XLNet 後編 - 事前学習と推論時のモデルの違いを押さえよう【ディープラーニングの世界vol.34-2】#115 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=tG-WI9qMluE) | 取得 | 取得 | [字幕精読](../sources/notes/tG-WI9qMluE.md) |
 | 36 | [【深層学習】RoBERTa - データと学習方法だけで XLNet を超えたモデル【ディープラーニングの世界vol.35】#118 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=T7nbrIJtYlE) | 取得 | 取得 | [字幕精読](../sources/notes/T7nbrIJtYlE.md) |
 | 37 | [【深層学習】ALBERT - BERT の軽量版！Multi-Head Attention の新たな可能性【ディープラーニングの世界vol.36】#119 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=du-hz9SVjj8) | 取得 | 取得 | [字幕精読](../sources/notes/du-hz9SVjj8.md) |
-| 38 | [【深層学習】T5 - 入出力をテキストにする Transformer の新利用法【ディープラーニングの世界vol.37】#122 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=-x08lNz3Qfo) | 取得 | 取得 | 未精読 |
-| 39 | [【深層学習】Scaling Law - 大きい Transformer は強い【ディープラーニングの世界vol.38】#123 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=n1QYofU3_hY) | 取得 | 取得 | 未精読 |
+| 38 | [【深層学習】T5 - 入出力をテキストにする Transformer の新利用法【ディープラーニングの世界vol.37】#122 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=-x08lNz3Qfo) | 取得 | 取得 | [字幕精読](../sources/notes/-x08lNz3Qfo.md) |
+| 39 | [【深層学習】Scaling Law - 大きい Transformer は強い【ディープラーニングの世界vol.38】#123 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=n1QYofU3_hY) | 取得 | 取得 | [字幕精読](../sources/notes/n1QYofU3_hY.md) |
 | 40 | [【深層学習】GPT-3 ①-1 モデルと Sparse Transformer について【ディープラーニングの世界vol.39】#124 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=CBZWzQVcXE4) | 取得 | 取得 | 未精読 |
 | 41 | [【深層学習】GPT-3 ①-2 追加学習なしでタスクに対応する仕組み【ディープラーニングの世界vol.39-2】#125 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=hMQG-oF9pgw) | 取得 | 取得 | 未精読 |
 | 42 | [【深層学習】GPT-3 ② 限界と今後の研究テーマ【ディープラーニングの世界vol.40】#126 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=-rI5n5M8oSg) | 取得 | 取得 | 未精読 |
@@ -153,7 +155,7 @@ python3 scripts/playlists.py catalog
 
 ## 5. 自然言語処理シリーズ
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR) / 28本 / 字幕精読 18本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR) / 28本 / 字幕精読 20本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
@@ -179,8 +181,8 @@ python3 scripts/playlists.py catalog
 | 20 | [【深層学習】XLNet 後編 - 事前学習と推論時のモデルの違いを押さえよう【ディープラーニングの世界vol.34-2】#115 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=tG-WI9qMluE) | 取得 | 取得 | [字幕精読](../sources/notes/tG-WI9qMluE.md) |
 | 21 | [【深層学習】RoBERTa - データと学習方法だけで XLNet を超えたモデル【ディープラーニングの世界vol.35】#118 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=T7nbrIJtYlE) | 取得 | 取得 | [字幕精読](../sources/notes/T7nbrIJtYlE.md) |
 | 22 | [【深層学習】ALBERT - BERT の軽量版！Multi-Head Attention の新たな可能性【ディープラーニングの世界vol.36】#119 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=du-hz9SVjj8) | 取得 | 取得 | [字幕精読](../sources/notes/du-hz9SVjj8.md) |
-| 23 | [【深層学習】T5 - 入出力をテキストにする Transformer の新利用法【ディープラーニングの世界vol.37】#122 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=-x08lNz3Qfo) | 取得 | 取得 | 未精読 |
-| 24 | [【深層学習】Scaling Law - 大きい Transformer は強い【ディープラーニングの世界vol.38】#123 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=n1QYofU3_hY) | 取得 | 取得 | 未精読 |
+| 23 | [【深層学習】T5 - 入出力をテキストにする Transformer の新利用法【ディープラーニングの世界vol.37】#122 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=-x08lNz3Qfo) | 取得 | 取得 | [字幕精読](../sources/notes/-x08lNz3Qfo.md) |
+| 24 | [【深層学習】Scaling Law - 大きい Transformer は強い【ディープラーニングの世界vol.38】#123 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=n1QYofU3_hY) | 取得 | 取得 | [字幕精読](../sources/notes/n1QYofU3_hY.md) |
 | 25 | [【深層学習】GPT-3 ①-1 モデルと Sparse Transformer について【ディープラーニングの世界vol.39】#124 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=CBZWzQVcXE4) | 取得 | 取得 | 未精読 |
 | 26 | [【深層学習】GPT-3 ①-2 追加学習なしでタスクに対応する仕組み【ディープラーニングの世界vol.39-2】#125 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=hMQG-oF9pgw) | 取得 | 取得 | 未精読 |
 | 27 | [【深層学習】GPT-3 ② 限界と今後の研究テーマ【ディープラーニングの世界vol.40】#126 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=-rI5n5M8oSg) | 取得 | 取得 | 未精読 |
