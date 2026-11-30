@@ -110,3 +110,7 @@ Transformer詳細編・短縮編、ELMo、GPT初代の4本を字幕全文で精�
 ## 2026-11-30 Deep Learning第32〜34回（XLNet前後編）
 
 BERT・GPT-2・XLNet前後編の4本を提示順で字幕全文精読。bert-task-adaptation、zero-shot-language-evaluation、permutation-memory-pretrainingを追加。精読47/161本・残り114本。MLMの置換規則、単一文の特殊token、順列とtoken位置、two-streamの対象情報、著者実装の末尾CLSを照合した。音声付き全編視聴・モデル実行は未実施。
+
+## 2026-11-30 RoBERTa・ALBERT
+
+提示順で2本を字幕全文精読。pretraining-comparison-designとshared-parameter-model-designを追加し、精読49/161本・残り112本。構造と学習条件の交絡、動的maskとNSP、埋め込み分解、層間共有とSOPを整理。LayerNormの学習パラメータの扱いと、重み削減が演算削減と同じではないことを補足。音声付き全編視聴・モデル実行は未実施。
