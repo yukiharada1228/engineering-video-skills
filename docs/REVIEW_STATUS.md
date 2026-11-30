@@ -142,3 +142,7 @@ BERT・GPT-2・XLNet前後編の4本を提示順で字幕全文精読。bert-tas
 ## 2026-11-30 ベイズ統計第4〜6回
 
 3本を提示順に字幕全文精読し、beta-binomial-estimationへ共役・擬似カウント・正規化を追加、hierarchical-rate-estimationを新設。ベイズ統計全6本が確認済みとなり、全体70/161本・残り91本。成功数の二項分布と単試行のBernoulliを区別し、観測率と潜在率の分散分解、母パラメータの実行可能域、MCMC診断・予測検査を補った。音声付き全編視聴・MCMC・著者コード・実データ分析は未実施。
+
+## 2026-11-30 自然言語処理の未確認4本
+
+提示順にTF-IDF・BM25・Luceneの旧スコア式・BLEUを字幕全文精読し、lexical-search-ranking-diagnosisとbleu-evaluation-protocolを追加。自然言語処理の全所属動画が確認済みとなり、AIcia全体は74/161本・残り87本。現在のBM25と歴史的Classicの違い、BLEUのn-gramごとのクリップ、コーパス集計、意味の正しさへの限界を補足。音声付き全編視聴・検索クラスタ実行・実データの品質検証は未実施。

@@ -1,9 +1,9 @@
 # AIcia Solid Project 追加記録
 
-2026-11-30T23:06:10+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-11-30T23:10:18+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
 11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 70/161。
+日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 74/161。
 
 取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。
 
@@ -50,6 +50,8 @@
 - [類似度から数量化IV類の配置を点検する](../skills/similarity-spectral-layout/SKILL.md): 数量化IV類の数理1本。
 - [少数回の成功率を尤度と事後分布で評価する](../skills/beta-binomial-estimation/SKILL.md): ベイズ統計第2〜5回。
 - [成功率の個体差と観測誤差](../skills/hierarchical-rate-estimation/SKILL.md): ベイズ統計第6回。
+- [語の頻度と長さから検索順位を診断する](../skills/lexical-search-ranking-diagnosis/SKILL.md): 自然言語処理の検索3本。
+- [BLEUを再現可能な条件で比較する](../skills/bleu-evaluation-protocol/SKILL.md): BLEU解説1本。
 
 いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。
 
@@ -164,13 +166,13 @@ python3 scripts/playlists.py catalog
 
 ## 5. 自然言語処理シリーズ
 
-[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR) / 28本 / 字幕精読 24本
+[再生リスト](https://www.youtube.com/playlist?list=PLhDAH9aTfnxL4XdCRjUCC0_flR00A6tJR) / 28本 / 字幕精読 28本
 
 | 順 | 動画 | 字幕 | 本体 | 内容確認 |
 |---:|---|---|---|---|
-| 1 | [【自然言語処理】tf-idf 単語の情報量を加味した類似度分析【Elasticsearch への道①】#084 #VRアカデミア](https://www.youtube.com/watch?v=nsEbfO3U2pY) | 取得 | 取得 | 未精読 |
-| 2 | [【自然言語処理】BM25 - tf-idfの進化系の実践類似度分析【Elasticsearch への道②】#085 #VRアカデミア](https://www.youtube.com/watch?v=_HSOX0oh2ns) | 取得 | 取得 | 未精読 |
-| 3 | [【自然言語処理】Elasticsearch 徹底解説 - スコアリングのロジックについて【Elasticsearch への道③】#086 #VRアカデミア](https://www.youtube.com/watch?v=V7WVdlUSOco) | 取得 | 取得 | 未精読 |
+| 1 | [【自然言語処理】tf-idf 単語の情報量を加味した類似度分析【Elasticsearch への道①】#084 #VRアカデミア](https://www.youtube.com/watch?v=nsEbfO3U2pY) | 取得 | 取得 | [字幕精読](../sources/notes/nsEbfO3U2pY.md) |
+| 2 | [【自然言語処理】BM25 - tf-idfの進化系の実践類似度分析【Elasticsearch への道②】#085 #VRアカデミア](https://www.youtube.com/watch?v=_HSOX0oh2ns) | 取得 | 取得 | [字幕精読](../sources/notes/_HSOX0oh2ns.md) |
+| 3 | [【自然言語処理】Elasticsearch 徹底解説 - スコアリングのロジックについて【Elasticsearch への道③】#086 #VRアカデミア](https://www.youtube.com/watch?v=V7WVdlUSOco) | 取得 | 取得 | [字幕精読](../sources/notes/V7WVdlUSOco.md) |
 | 4 | [【深層学習】RNNLM - 自然言語処理に革命を起こした RNN について【ディープラーニングの世界 vol. 20】#087 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=__-vWa8jyVc) | 取得 | 取得 | [字幕精読](../sources/notes/__-vWa8jyVc.md) |
 | 5 | [【深層学習】word2vec - 単語の意味を機械が理解する仕組み【ディープラーニングの世界 vol. 21】#089 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=0CXCqxQAKKQ) | 取得 | 取得 | [字幕精読](../sources/notes/0CXCqxQAKKQ.md) |
 | 6 | [【深層学習】word2vec の数理 - なぜ単語の計算が可能なのか【ディープラーニングの世界 vol. 22】#090 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=jlmt4nY0-o0) | 取得 | 取得 | [字幕精読](../sources/notes/jlmt4nY0-o0.md) |
@@ -179,7 +181,7 @@ python3 scripts/playlists.py catalog
 | 9 | [【深層学習】fasttext - 単語の内部構造を利用した版 word2vec 【ディープラーニングの世界 vol. 25】#097 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=3YUq_wTOo68) | 取得 | 取得 | [字幕精読](../sources/notes/3YUq_wTOo68.md) |
 | 10 | [【深層学習】GNMT - Google翻訳の中身を解説！(2016)【ディープラーニングの世界 vol. 26】#103 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=AByKltWQMl8) | 取得 | 取得 | [字幕精読](../sources/notes/AByKltWQMl8.md) |
 | 11 | [【深層学習】SCDV - 文章ベクトルをソフトクラスタとスパース化で精度アップ！【ディープラーニングの世界 vol. 27】#104 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=gnnnB3gd_0U) | 取得 | 取得 | [字幕精読](../sources/notes/gnnnB3gd_0U.md) |
-| 12 | [【自然言語処理】BLEU - 定義は？どういう意味？何で利用されてるの？【機械翻訳の評価指標】#105 #VRアカデミア](https://www.youtube.com/watch?v=aZJAizFSTWg) | 取得 | 取得 | 未精読 |
+| 12 | [【自然言語処理】BLEU - 定義は？どういう意味？何で利用されてるの？【機械翻訳の評価指標】#105 #VRアカデミア](https://www.youtube.com/watch?v=aZJAizFSTWg) | 取得 | 取得 | [字幕精読](../sources/notes/aZJAizFSTWg.md) |
 | 13 | [【深層学習】Transformer - Multi-Head Attentionを理解してやろうじゃないの【ディープラーニングの世界vol.28】#106 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=50XvMaWhiTY) | 取得 | 取得 | [字幕精読](../sources/notes/50XvMaWhiTY.md) |
 | 14 | [【深層学習】忙しい人のための Transformer と Multi-Head Attention【ディープラーニングの世界 vol.29 】#107 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=FFoLqib6u-0) | 取得 | 取得 | [字幕精読](../sources/notes/FFoLqib6u-0.md) |
 | 15 | [【深層学習】ELMo - 複数粒度の文脈情報を持つ単語ベクトルで広範囲のタスク性能改善【ディープラーニングの世界vol.30】#108 #VRアカデミア #DeepLearning](https://www.youtube.com/watch?v=hMrOcH5dcGM) | 取得 | 取得 | [字幕精読](../sources/notes/hMrOcH5dcGM.md) |
