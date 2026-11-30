@@ -755,7 +755,9 @@
         0,
         975
       ],
-      "reviewed_on": "2026-11-25"
+      "reviewed_on": "2026-11-25",
+      "caption_transcript_sha256": "2b1a31b297ed288ad631e4bebd5cf1ce2dd18349887e390d036b16c541ed377e",
+      "caption_hash_audited_on": "2026-12-01"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200619"
@@ -782,7 +784,9 @@
         0,
         746
       ],
-      "reviewed_on": "2026-11-25"
+      "reviewed_on": "2026-11-25",
+      "caption_transcript_sha256": "1ec200b80235ebf3786b28663639ccadc3da338628eb82807a2211243d7fa2d1",
+      "caption_hash_audited_on": "2026-12-01"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20200703"
@@ -4734,17 +4738,23 @@
     "duration": 1513,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "生成モデルに潜入",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1509
+      ],
+      "reviewed_on": "2026-12-01",
+      "caption_transcript_sha256": "5546cc644138611a411ca2764e3d8848f3c5a16e15943e0993054d6c1ec71386"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20261031"
@@ -4756,17 +4766,23 @@
     "duration": 2710,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "生成モデルに潜入",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxK8oE2MV-9_OUL2Row_C0bF"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        2703
+      ],
+      "reviewed_on": "2026-12-01",
+      "caption_transcript_sha256": "9d939df8d9538ac7c436acffc4ec618a7b37514497bac3c7f4594686fcddbb6a"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20261122"

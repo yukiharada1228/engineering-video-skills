@@ -80,7 +80,7 @@ def catalog(playlists,videos):
         f"{datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).isoformat(timespec='seconds')}時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。",
         '',f"{len(playlists)}再生リスト、延べ{sum(len(p['entries']) for p in playlists)}本、重複除外{len(selected)}本。実メタデータの総尺は約{sum(v.get('duration') or 0 for v in selected)/3600:.2f}時間。",
         f"日本語字幕取得: {count('automatic_japanese_captions_downloaded')}/{len(selected)}。本体取得: {count('media_downloaded')}/{len(selected)}。字幕精読: {reviewed}/{len(selected)}。",
-        '', '取得済みは精読済みではない。未精読動画のタイトルだけからSkillを生成しない。全動画のSkill化は未完了。元動画・全文字幕はGitに含めない。',
+        '', ('登録動画すべての字幕精読を完了。動画ごとのSkillとの対応は[対応監査](AICIA_COVERAGE.md)を参照。' if selected and reviewed==len(selected) else '未精読の登録動画が残っている。取得済みは精読済みではなく、タイトルだけからSkillを生成しない。')+'元動画・全文字幕はGitに含めない。',
         '', '## 処理する順序','',
         'ユーザー指定により下記の提示順で内容を確認する。取得処理は先行してよい。同じ動画は一度確認し、複数のシリーズから参照する。ベイズ第1回は順序指定前に先行確認した。',
         '', '## 導入可能な追加Skill','',
@@ -176,6 +176,8 @@ def catalog(playlists,videos):
         '- [画素の自己回帰生成の点検](../skills/pixel-autoregressive-check/SKILL.md): 生成モデル第14回。',
         '- [アフィン結合の密度の点検](../skills/affine-coupling-density-check/SKILL.md): 生成モデル第15回。',
         '- [変分Flowの事後分布の点検](../skills/variational-flow-posterior-check/SKILL.md): 生成モデル第16回。',
+        '- [最適輸送による分布の距離の点検](../skills/optimal-transport-distance-check/SKILL.md): 生成モデル第17回。',
+        '- [Wasserstein criticの学習の点検](../skills/wasserstein-critic-training-check/SKILL.md): 生成モデル第18回。',
         '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
         '', '```sh',"npx skills add yukiharada1228/engineering-video-skills --skill factor-analysis-vs-pca",
         'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']
