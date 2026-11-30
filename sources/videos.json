@@ -2851,17 +2851,23 @@
     "duration": 1561,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "線型代数つまみぐい",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1552
+      ],
+      "reviewed_on": "2026-11-30",
+      "caption_transcript_sha256": "00b5315a55b7fea580964992009e6a28ea3fc9dc72647b45d479a0398dac7ac4"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20220610"
@@ -2873,17 +2879,23 @@
     "duration": 736,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "線型代数つまみぐい",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        726
+      ],
+      "reviewed_on": "2026-11-30",
+      "caption_transcript_sha256": "c7bb763b78b60f51ef4341eaa22b5b9d890d04b7384638017cfff92448afb34d"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20220624"
@@ -2895,17 +2907,23 @@
     "duration": 689,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "線型代数つまみぐい",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        685
+      ],
+      "reviewed_on": "2026-11-30",
+      "caption_transcript_sha256": "dbe4d7aee2e2331f0eb522077c7ce96309f6b5ce025ab8b38293339645c3a40f"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20220311"
@@ -2917,17 +2935,23 @@
     "duration": 1289,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "線型代数つまみぐい",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1282
+      ],
+      "reviewed_on": "2026-11-30",
+      "caption_transcript_sha256": "e0a344b8a461775a3483a9fb04c051336fd182165e5a720ebf0b9e46f95744c0"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20231103"
@@ -2939,17 +2963,23 @@
     "duration": 2240,
     "requested_speaker": "AIcia Solid Project",
     "requested_topic": "線型代数つまみぐい",
-    "status": "pending",
+    "status": "caption-reviewed-draft",
     "playlist_ids": [
       "PLhDAH9aTfnxKW4fdRvBu3P3cMPpxSXEu1"
     ],
     "review": {
-      "caption_analysis": "pending",
+      "caption_analysis": "reviewed",
       "full_audiovisual_review": false,
       "automatic_japanese_captions_downloaded": true,
       "media_downloaded": true,
       "metadata_downloaded": true,
-      "last_acquisition_returncode": 0
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        2238
+      ],
+      "reviewed_on": "2026-11-30",
+      "caption_transcript_sha256": "9e7a05a57c02de0aee1fbb5fe393203b9c005bf95b75827825afaf539088d262"
     },
     "channel": "AIcia Solid Project",
     "upload_date": "20240119"

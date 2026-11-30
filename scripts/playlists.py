@@ -130,8 +130,10 @@ def catalog(playlists,videos):
         '- [ARMAの誤差項とショックの持続を調べる](../skills/arma-shock-dynamics/SKILL.md): 時系列分析第3回。',
         '- [VARで条件付きの予測関係を調べる](../skills/var-predictive-causality/SKILL.md): 時系列分析第4回。',
         '- [VARの応答とショックの識別を点検する](../skills/var-impulse-response-identification/SKILL.md): 時系列分析第5回。',
-        '- [行列積の列・行・形状を対応させる](../skills/matrix-vector-interpretation/SKILL.md): 行列第2〜3回。',
+        '- [行列積の列・行・形状を対応させる](../skills/matrix-vector-interpretation/SKILL.md): 行列第1〜3回。',
         '- [列ベクトルの係数を連立方程式で取り出す](../skills/basis-coordinate-recovery/SKILL.md): 行列第4〜5回。',
+        '- [固有基底で線形変換と反復計算を点検する](../skills/eigenbasis-operator-check/SKILL.md): 行列第6〜7回。',
+        '- [対称行列の二次形式を直交方向へ分解する](../skills/symmetric-quadratic-decomposition/SKILL.md): 行列第19・22回。',
         '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
         '', '```sh',"npx skills add yukiharada1228/engineering-video-skills --skill factor-analysis-vs-pca",
         'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']
