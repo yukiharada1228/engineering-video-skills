@@ -94,3 +94,7 @@
 ## 2026-11-30 プレゼンSkillへの修正
 
 ユーザーの意図に合わせ、誤って作成した learning-experience-validation を削除し、[presentation-story-rehearsal](../skills/presentation-story-rehearsal/SKILL.md)へ置換。[同じ動画の字幕全文](../sources/notes/cbmThPKfwpM.md)をプレゼンの観点で再読し、構成、審査員による同期の評価、発表者が述べた録画練習、質疑の論点を整理した。音声付き全編視聴・視覚演出の照合・同期の実測は未実施。動画数・AIciaの確認状況は変更なし。
+
+## 2026-11-30 AIciaの未完了分を再開
+
+提示順でDeep Learning第22〜24回の字幕全文を精読。word-embedding-objectivesに数理編を追加し、document-vector-inferenceとattention-alignment-designを新設。精読36/161本、残り125本。アナロジーの議論の限界、未知文書の推定、Attentionの評価条件を出典・独自補足に分けた。音声付き全編視聴・コード実行は未実施。

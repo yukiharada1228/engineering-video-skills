@@ -67,3 +67,7 @@ React/Next.js/SWRの一次資料と実行境界・キャッシュAPIを照合。
 ## 2026-11-30 npx skills導入
 
 skills CLI 1.9.1でGitHubのprivateリポジトリを直接指定し、`--list`で32個の検出を確認。一時プロジェクトで `npx --yes skills add yukiharada1228/engineering-video-skills --skill '*' --agent codex --copy --yes` が終了コード0。導入された全32 Skillsのファイルと同梱参照がリポジトリとバイト単位で一致することを確認。既存のユーザー領域は変更していない。READMEへ導入・認証・選択・スコープの手順を追加。
+
+## 2026-11-30 AIcia第22〜24回
+
+34 Skills・183 sourcesの参照・時刻・配布物検査が成功。新規2 Skillsのquick_validateと既存unittest 2件が成功。word2vecの内積関係が全方向の差分一致を保証しないこと、doc2vecの未知文書推定とPV方式、Attentionの対象と評価条件を確認。モデル実行や実案件の動作確認は未実施。
