@@ -348,3 +348,7 @@ sigmoidの331行、softmaxの343行の字幕全文を精読し、logit-probabili
 ## 2026-12-02 OIDCフェデレーション
 
 zh1OXLbLZuwの動画本体・日本語自動字幕・メタデータを取得し、字幕1〜911秒・419行を全文精読。oidc-workload-federation-checkを追加。発行元・交換先・API、JWTの検証、信頼条件と操作権限、元トークンと交換済みセッションの期限、未対応APIのキー管理を整理。サービスごとの対応は公式資料で確認する手順とし、動画の対応表を普遍的な判定として採用しない。GitHub・AWSとRFCの該当本文で補足照合。音声付き全編視聴・映像照合・実クラウドでの認証とキー移行は未実施。全体116 Skills・185出典、全件DRAFT。AIciaの範囲は変更なし。
+
+## 2026-12-02 Next.jsのデータ境界と認可
+
+LolugLiLhHsの動画本体・日本語自動字幕・メタデータを取得し、字幕0〜952秒・365行を全文精読。next-app-router-data-securityを追加。ClientへのDTOの実体の投影、Server Actionsの実行者と操作対象、データに近い認証・認可を整理。2024年のMiddlewareの制約と現行Node.js/Proxyを分け、レンダーの順番を一律に仮定せずlayoutだけへ認可を任せない手順へ補正した。Next.js公式資料の該当部分を照合。音声付き全編視聴・映像照合・実ビルドでのRSC通信や直接POSTの再現は未実施。全体117 Skills・186出典、全件DRAFT。AIciaの範囲は変更なし。

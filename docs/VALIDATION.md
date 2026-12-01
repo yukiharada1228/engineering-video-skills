@@ -534,3 +534,9 @@ Kingma–Welling原論文§2.2式(1)〜(3)と、FristonらDEM論文の式(1)直�
 字幕419行とSHA-256、出典メモと同梱referenceの一致を確認。ffprobeの915.014秒と登録尺915秒を照合。Git対象外のローカル環境でjose6.2.19と合成したRS256鍵・JWTを使い、成功4件・拒否21件の計25件を検算。許可したsubject、audience配列、immutable形式のsubject、同じbearerの有効期間内の再利用、発行者・aud・別repo/branch/PR/environment、欠落claim、期限・nbf・設定した発行時刻の制約、不正鍵・署名改変・none・異なるアルゴリズム・形式の拒否を対象にした。生の鍵・トークンは出力していない。検算はJWTライブラリのローカルな検証条件であり、GitHub/AWSの実認証やIAMポリシーの実効性の証明ではない。
 
 116 Skills・185出典の配布検証、新Skillのquick_validate、既存5テスト、AIciaの全件対応監査、diff検査に合格。npxのローカル一覧で116個と追加Skillを検出。GitHub Markdown APIでREADMEの1表・117行を確認。
+
+## 2026-12-02 Next.jsのデータ境界と認可
+
+字幕365行とSHA-256、同梱referenceと出典メモの一致を確認。ffprobe953.634秒と登録尺954秒を照合。TypeScript7.0.2のstrictで独立した小さいヘルパー例をコンパイルし22ケースを実行。戻り値のPick型注釈だけでは秘密フィールドが残り、実際の投影で除かれる例、本人の読み取り・更新、同tenantの管理者による対象ID付き更新、未認証・失効・別利用者・別tenant・不明な対象の拒否、余計な更新属性・不正な名前の拒否、拒否後のデータと書込み履歴の非変更を確認した。sessionはサーバー由来としてstubしたもので実認証ではなく、Next.jsの実ビルド・RSC payload・直接POST・UI遷移の再現やアプリ全体の安全性の検査は未実施。
+
+117 Skills・186出典の配布検証、新Skillのquick_validate、既存5テスト、AIcia全件対応監査、diff検査に合格。npxのローカル一覧で117個と新Skillを検出。GitHub Markdown APIでREADMEの1表・118行を確認。
