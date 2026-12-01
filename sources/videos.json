@@ -5044,5 +5044,29 @@
       "reviewed_on": "2026-12-01",
       "caption_transcript_sha256": "139d2b30265224f01d5a0003b25e38bbf93056d338dbc77e0b0174b12d044a2e"
     }
+  },
+  {
+    "id": "zh1OXLbLZuw",
+    "requested_topic": "OIDCフェデレーションと短命な認証情報",
+    "requested_speaker": "ムーザルちゃんねる",
+    "url": "https://www.youtube.com/watch?v=zh1OXLbLZuw",
+    "status": "caption-reviewed-draft",
+    "title": "APIキーではない選択、漏洩と管理地獄を終わらせるOIDCフェデレーション",
+    "duration": 915,
+    "channel": "ムーザルちゃんねる",
+    "upload_date": "20261201",
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "caption_review_range_seconds": [
+        1,
+        911
+      ],
+      "reviewed_on": "2026-12-02",
+      "caption_transcript_sha256": "f37b06c03cc63ebd024611fa9ba155cf2ab7a88aa9177a1242b2230eb27074eb"
+    }
   }
 ]

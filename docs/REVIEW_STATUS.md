@@ -344,3 +344,7 @@ sigmoidの331行、softmaxの343行の字幕全文を精読し、logit-probabili
 ## 2026-12-01 TypeScriptの型契約と入力境界
 
 新規指定の5iwZbRdCTLUの動画・メタデータ・日本語自動字幕を取得し、字幕1〜3312秒・1446行を全文精読。typescript-boundary-contract-checkを追加。既存functional-domain-modelingとの重複を避け、unknownからの解析、解析出力と内部型、anyの段階削減、実行する型検査と型の複雑さの計測に絞った。歴史上の普及・特定企業の移行や性能に関する強い表現は、独立に裏付けた保証として採用しない。TypeScriptとZodの公式資料でassertion、網羅性、移行、parserの該当部分を照合。音声付き全編視聴・代表映像と全図表の照合は未実施。AIcia161/161本・95 Skillsは変更なし。全体は115 Skills・184出典、全件DRAFT。
+
+## 2026-12-02 OIDCフェデレーション
+
+zh1OXLbLZuwの動画本体・日本語自動字幕・メタデータを取得し、字幕1〜911秒・419行を全文精読。oidc-workload-federation-checkを追加。発行元・交換先・API、JWTの検証、信頼条件と操作権限、元トークンと交換済みセッションの期限、未対応APIのキー管理を整理。サービスごとの対応は公式資料で確認する手順とし、動画の対応表を普遍的な判定として採用しない。GitHub・AWSとRFCの該当本文で補足照合。音声付き全編視聴・映像照合・実クラウドでの認証とキー移行は未実施。全体116 Skills・185出典、全件DRAFT。AIciaの範囲は変更なし。
