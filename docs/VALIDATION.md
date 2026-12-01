@@ -520,3 +520,11 @@ Kingma–Welling原論文§2.2式(1)〜(3)と、FristonらDEM論文の式(1)直�
 再利用できるscripts/coverage_audit.pyと3件の回帰テストを追加。参照経路の欠落、同梱メモのずれ、字幕の改変と再構成の不一致、未確認の開始字幕を検出する。既存2件と合わせ5テスト合格。public環境での監査もCIへ追加し、localなしで原字幕の配布を必要としない。
 
 全114 Skillsのquick_validate、183出典の配布検証、全件対応監査、diff検査に合格。npx skills add . --listで114個を検出し、実インストールは行っていない。GitHub Markdown APIでREADMEの1表115行、対応表の1表162行、再生リスト一覧の11表207行を確認。全件DRAFTを維持。
+
+## 2026-12-01 TypeScriptの型契約と入力境界
+
+字幕1446行とSHA-256、出典メモと同梱referenceの一致を確認。ffprobeの3314.754秒とメタデータ3315秒が一致。TypeScript7.0.2・Zod4.6.7をGit対象外の一時プロジェクトへ導入し、正例をstrict/noEmitOnErrorでコンパイル。不正な金額・欠損・null等の拒否、parserの変換出力と元入力の区別、余分なキーの処理、assertionによる誤入力の実行時失敗、文字列連結、状態の処理の17ケースを実行。さらに文字列の誤引数、unknownの未検証利用、必須データの欠落、neverによる分岐漏れ、異なるbrandの代入の5件がコンパイラに拒否されることを確認。strictでも明示的anyは許される例もコンパイルした。
+
+検算ドライバの初回はTypeScript7の公開APIに旧来のScriptTargetがなく失敗したため、実際のtsc CLIを呼び出す検査へ変更して再実行・合格。元動画のコード再現、型検査の速度改善や実サービスの改修は未実施。
+
+115 Skills・184出典の配布検証、新Skillのquick_validate、AIcia全件対応監査、既存5テスト、diff検査に合格。npx skills add . --listで115個と新Skillの検出を確認。GitHub Markdown APIでREADMEの表1個・116行を確認。
