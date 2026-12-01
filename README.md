@@ -1,10 +1,10 @@
 # Engineering Video Skills
 
-日本語の技術・プレゼン動画22本に基づく19個のAgent Skillsに、AIcia Solid Projectの数学・機械学習11再生リストを追加しています。独自に再構成した資料であり、登壇者による公式・監修済みのSkillsではありません。
+日本語の技術・プレゼン動画23本に基づく20個のAgent Skillsに、AIcia Solid Projectの数学・機械学習11再生リストを追加しています。独自に再構成した資料であり、登壇者による公式・監修済みのSkillsではありません。
 
-**現在は全114個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
+**現在は全115個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
 
-AIcia追加分は11リスト・延べ196本、重複を除いて161本・約67時間です。**全161本の字幕全文を精読し、95個のSkillへ整理しました。今回依頼された範囲のSkill化は完了しています。** 既存19個と合わせて全114個です。動画本体と日本語字幕も全161本取得済みです。
+AIcia追加分は11リスト・延べ196本、重複を除いて161本・約67時間です。**全161本の字幕全文を精読し、95個のSkillへ整理しました。今回依頼された範囲のSkill化は完了しています。** 既存20個と合わせて全115個です。動画本体と日本語字幕も全161本取得済みです。
 
 [動画ごとのSkill対応と監査結果](docs/AICIA_COVERAGE.md)、[再生リスト一覧](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)から出典と確認範囲を辿れます。全件DRAFTを維持し、音声付き全編視聴・全図表の照合・各モデルの学習性能の再現を完了したとはしていません。
 
@@ -21,7 +21,7 @@ npx skills add yukiharada1228/engineering-video-skills --list
 # 必要なSkillをCodexのユーザー領域へ導入
 npx skills add yukiharada1228/engineering-video-skills --skill presentation-story-rehearsal -a codex -g
 
-# 全114個をCodexへ導入（全件DRAFT）
+# 全115個をCodexへ導入（全件DRAFT）
 npx skills add yukiharada1228/engineering-video-skills --skill '*' -a codex -g
 ```
 
@@ -146,6 +146,7 @@ npx skills add yukiharada1228/engineering-video-skills --skill '*' -a codex -g
 | [react-server-component-boundaries](skills/react-server-component-boundaries/SKILL.md) | Server/Client境界、Context、ライブラリの配置 | ふろらぼ RSC概要・実践編 |
 | [next-cache-revalidation](skills/next-cache-revalidation/SKILL.md) | パス・タグの再検証、即時失効、SWR | ふろらぼ RSCキャッシュ編 |
 | [event-sourcing-consistency](skills/event-sourcing-consistency/SKILL.md) | Saga・Outbox・CQRS、イベント保存・再構築と並行更新 | 成瀬允宣 イベントソーシング |
+| [typescript-boundary-contract-check](skills/typescript-boundary-contract-check/SKILL.md) | TypeScriptの境界解析・unknown・段階移行と型検査 | アルゴリズムの誤算 型システム |
 | [presentation-story-rehearsal](skills/presentation-story-rehearsal/SKILL.md) | プレゼン構成、話と表示の同期、録画練習、質疑 | リ レウォン 漢字ミッションの発表 |
 
 $factor-analysis-vs-pca は潜在構造の解釈と圧縮を選び分ける場面、$bayes-conditioning は逆確率の計算に使えます。

@@ -5020,5 +5020,29 @@
       "reviewed_on": "2026-11-30",
       "caption_transcript_sha256": "2561c353dc97756a0e7e04c7ea7fb6bee4d76b74a999e00320e01e7aa74930d3"
     }
+  },
+  {
+    "id": "5iwZbRdCTLU",
+    "requested_topic": "型システム・漸進的型付けと境界検証",
+    "requested_speaker": "アルゴリズムの誤算",
+    "url": "https://www.youtube.com/watch?v=5iwZbRdCTLU",
+    "status": "caption-reviewed-draft",
+    "title": "なぜ人類は静的型に平伏したのか｜動的型の熱狂からTypeScript・Rustの制圧まで、型システム半世紀の歴史",
+    "duration": 3315,
+    "channel": "アルゴリズムの誤算",
+    "upload_date": "20261125",
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "caption_review_range_seconds": [
+        1,
+        3312
+      ],
+      "reviewed_on": "2026-12-01",
+      "caption_transcript_sha256": "139d2b30265224f01d5a0003b25e38bbf93056d338dbc77e0b0174b12d044a2e"
+    }
   }
 ]
