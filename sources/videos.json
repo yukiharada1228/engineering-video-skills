@@ -5068,5 +5068,29 @@
       "reviewed_on": "2026-12-02",
       "caption_transcript_sha256": "f37b06c03cc63ebd024611fa9ba155cf2ab7a88aa9177a1242b2230eb27074eb"
     }
+  },
+  {
+    "id": "LolugLiLhHs",
+    "requested_topic": "Next.js App Routerのセキュリティ境界",
+    "requested_speaker": "ムーザルちゃんねる",
+    "url": "https://www.youtube.com/watch?v=LolugLiLhHs",
+    "status": "caption-reviewed-draft",
+    "title": "知らないとあぶない？Next.jsセキュリティの話",
+    "duration": 954,
+    "channel": "ムーザルちゃんねる",
+    "upload_date": "20240628",
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "caption_review_range_seconds": [
+        0,
+        952
+      ],
+      "reviewed_on": "2026-12-02",
+      "caption_transcript_sha256": "7bfd043dda49e83671ec97835a2390389e9899711a960422d508fc36485322c0"
+    }
   }
 ]
