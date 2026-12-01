@@ -528,3 +528,9 @@ Kingma–Welling原論文§2.2式(1)〜(3)と、FristonらDEM論文の式(1)直�
 検算ドライバの初回はTypeScript7の公開APIに旧来のScriptTargetがなく失敗したため、実際のtsc CLIを呼び出す検査へ変更して再実行・合格。元動画のコード再現、型検査の速度改善や実サービスの改修は未実施。
 
 115 Skills・184出典の配布検証、新Skillのquick_validate、AIcia全件対応監査、既存5テスト、diff検査に合格。npx skills add . --listで115個と新Skillの検出を確認。GitHub Markdown APIでREADMEの表1個・116行を確認。
+
+## 2026-12-02 OIDCフェデレーション
+
+字幕419行とSHA-256、出典メモと同梱referenceの一致を確認。ffprobeの915.014秒と登録尺915秒を照合。Git対象外のローカル環境でjose6.2.19と合成したRS256鍵・JWTを使い、成功4件・拒否21件の計25件を検算。許可したsubject、audience配列、immutable形式のsubject、同じbearerの有効期間内の再利用、発行者・aud・別repo/branch/PR/environment、欠落claim、期限・nbf・設定した発行時刻の制約、不正鍵・署名改変・none・異なるアルゴリズム・形式の拒否を対象にした。生の鍵・トークンは出力していない。検算はJWTライブラリのローカルな検証条件であり、GitHub/AWSの実認証やIAMポリシーの実効性の証明ではない。
+
+116 Skills・185出典の配布検証、新Skillのquick_validate、既存5テスト、AIciaの全件対応監査、diff検査に合格。npxのローカル一覧で116個と追加Skillを検出。GitHub Markdown APIでREADMEの1表・117行を確認。
