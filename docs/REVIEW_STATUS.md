@@ -352,3 +352,7 @@ zh1OXLbLZuwの動画本体・日本語自動字幕・メタデータを取得し
 ## 2026-12-02 Next.jsのデータ境界と認可
 
 LolugLiLhHsの動画本体・日本語自動字幕・メタデータを取得し、字幕0〜952秒・365行を全文精読。next-app-router-data-securityを追加。ClientへのDTOの実体の投影、Server Actionsの実行者と操作対象、データに近い認証・認可を整理。2024年のMiddlewareの制約と現行Node.js/Proxyを分け、レンダーの順番を一律に仮定せずlayoutだけへ認可を任せない手順へ補正した。Next.js公式資料の該当部分を照合。音声付き全編視聴・映像照合・実ビルドでのRSC通信や直接POSTの再現は未実施。全体117 Skills・186出典、全件DRAFT。AIciaの範囲は変更なし。
+
+## 2026-12-03 可逆な開発ワークフロー
+
+IQ7lDefJLtkの動画本体・メタデータ・日本語自動字幕を取得し、0〜2440秒・949行を全文精読。reversible-development-workflowを追加。症状と原因仮説、技術検証と価値の増分、戻せる範囲、Git・テスト・チケットをつなぐ手順に整理。Git revert、Parallel Change、Conventional Commitsの一次資料で補足照合し、共有履歴の破棄や失敗CIの恒常化を推奨しない形へ整理。音声付き全編視聴・映像照合・講演の実装や配備の再現は未実施。全体118 Skills・187出典、全件DRAFT。AIciaの範囲は変更なし。

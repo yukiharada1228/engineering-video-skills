@@ -5092,5 +5092,29 @@
       "reviewed_on": "2026-12-02",
       "caption_transcript_sha256": "7bfd043dda49e83671ec97835a2390389e9899711a960422d508fc36485322c0"
     }
+  },
+  {
+    "id": "IQ7lDefJLtk",
+    "requested_topic": "開発ワークフロー",
+    "requested_speaker": "和田 卓人",
+    "url": "https://www.youtube.com/watch?v=IQ7lDefJLtk",
+    "status": "caption-reviewed-draft",
+    "title": "基調講演: 私の開発ワークフロー (和田 卓人) - REDMINE JAPAN Vol.2",
+    "duration": 2443,
+    "channel": "Redmine Japan",
+    "upload_date": "20220326",
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": true,
+      "metadata_downloaded": true,
+      "caption_review_range_seconds": [
+        0,
+        2440
+      ],
+      "reviewed_on": "2026-12-03",
+      "caption_transcript_sha256": "6d57682f67640913ae081e71ea8b9ae8c37b91493f0538bb7f7b15d345272e01"
+    }
   }
 ]

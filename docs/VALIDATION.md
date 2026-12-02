@@ -540,3 +540,7 @@ Kingma–Welling原論文§2.2式(1)〜(3)と、FristonらDEM論文の式(1)直�
 字幕365行とSHA-256、同梱referenceと出典メモの一致を確認。ffprobe953.634秒と登録尺954秒を照合。TypeScript7.0.2のstrictで独立した小さいヘルパー例をコンパイルし22ケースを実行。戻り値のPick型注釈だけでは秘密フィールドが残り、実際の投影で除かれる例、本人の読み取り・更新、同tenantの管理者による対象ID付き更新、未認証・失効・別利用者・別tenant・不明な対象の拒否、余計な更新属性・不正な名前の拒否、拒否後のデータと書込み履歴の非変更を確認した。sessionはサーバー由来としてstubしたもので実認証ではなく、Next.jsの実ビルド・RSC payload・直接POST・UI遷移の再現やアプリ全体の安全性の検査は未実施。
 
 117 Skills・186出典の配布検証、新Skillのquick_validate、既存5テスト、AIcia全件対応監査、diff検査に合格。npxのローカル一覧で117個と新Skillを検出。GitHub Markdown APIでREADMEの1表・118行を確認。
+
+## 2026-12-03 可逆な開発ワークフロー
+
+字幕949行の全文確認範囲0〜2440秒とSHA-256、出典メモと同梱referenceの一致を確認。ffprobe2442.934秒と登録尺2443秒を照合。118 Skills・187出典の配布検証、新Skillのquick_validate、AIcia全件対応監査、既存5テスト、diff検査に合格。npxのローカル一覧で118個と新Skillを検出。GitHub Markdown APIでREADMEの1表・119行を確認。内容は開発判断の手順であり、講演の画面コードやDB競合処理・Git取消操作・配備を再現する実行テストは追加していない。音声付き全編視聴・映像照合も未実施。
